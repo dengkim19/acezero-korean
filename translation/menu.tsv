@@ -1,0 +1,1611 @@
+pause_data_ntsc.fhm|0|0	일반 조작과 초보자 조작을 전환합니다.
+pause_data_ntsc.fhm|0|1	레이더와 무기 전환의 조작 방식을 설정합니다.
+pause_data_ntsc.fhm|0|2	왼쪽 스틱의 상승/하강 조작을 설정합니다.
+pause_data_ntsc.fhm|0|3	오른쪽 스틱의 시점 조작을 설정합니다.
+pause_data_ntsc.fhm|0|4	컨트롤러 진동을 켜거나 끕니다.
+pause_data_ntsc.fhm|0|5	요기 지시 표시를 설정합니다.
+pause_data_ntsc.fhm|0|6	HUD 표시를 설정합니다.
+pause_data_ntsc.fhm|0|7	기본 설정에서는 왼쪽 스틱으로 피치와 롤,\nLB와 RB로 요를 조작합니다.
+pause_data_ntsc.fhm|0|8	왼쪽 스틱을 좌우로 움직이기만 하면 선회합니다.
+pause_data_ntsc.fhm|0|9	레이더와 무기 전환을 기본 방식으로 조작합니다.
+pause_data_ntsc.fhm|0|10	레이더와 무기 전환의 버튼을 서로 바꿉니다.
+pause_data_ntsc.fhm|0|11	$ 버튼을 누를 때마다 지도가 확대/축소됩니다.
+pause_data_ntsc.fhm|0|12	왼쪽 스틱 위: 하강\n왼쪽 스틱 아래: 상승
+pause_data_ntsc.fhm|0|13	왼쪽 스틱 위: 상승\n왼쪽 스틱 아래: 하강
+pause_data_ntsc.fhm|0|14	오른쪽 스틱 위: 위를 봄\n오른쪽 스틱 아래: 아래를 봄
+pause_data_ntsc.fhm|0|15	오른쪽 스틱 위: 아래를 봄\n오른쪽 스틱 아래: 위를 봄
+pause_data_ntsc.fhm|0|16	진동을 켭니다.
+pause_data_ntsc.fhm|0|17	진동을 끕니다.
+pause_data_ntsc.fhm|0|18	방향 패드를 누르면 지시 목록이 표시됩니다.\n한 번 더 누르면 지시가 결정됩니다.
+pause_data_ntsc.fhm|0|19	지시 목록을 표시하지 않고, 방향 패드를\n한 번 누르면 바로 지시합니다.
+pause_data_ntsc.fhm|0|20	HUD를 표시합니다.
+pause_data_ntsc.fhm|0|21	HUD를 숨깁니다.
+pause_data_ntsc.fhm|0|22	스로틀과 요를 기본 방식으로 조작합니다.
+pause_data_ntsc.fhm|0|23	스로틀과 요의 버튼을 서로 바꿉니다.
+pause_data_ntsc.fhm|0|24	스로틀과 요의 조작 방식을 설정합니다.
+supply_data_ntsc.fhm|0|0	보급을 마치고 이륙합니다.
+supply_data_ntsc.fhm|0|1	자기 기체의 특수 병기를 교체합니다.
+supply_data_ntsc.fhm|0|2	요기의 특수 병기를 교체합니다.
+supply_data_ntsc.fhm|0|3	유도 장치가 없는 투하형 소형 폭탄.\n착탄 지점 가까이의 지상 목표에\n피해를 준다.
+supply_data_ntsc.fhm|0|4	유도 장치가 없는 투하형 대형 폭탄.\n착탄 지점을 중심으로 넓은 범위의\n지상 목표에 큰 피해를 준다.
+supply_data_ntsc.fhm|0|5	록온한 지상 목표를 향해 유도되며\n떨어지는 폭탄. 폭발 범위는 좁지만\n파괴력이 강하다.
+supply_data_ntsc.fhm|0|6	낙하 중 분열해 무수한 파편을 뿌리는\n무유도 폭탄. 충분한 고도에서 투하하면\n매우 넓은 범위를 제압할 수 있다.
+supply_data_ntsc.fhm|0|7	착탄 지점에 휘발성 연료를 살포해 대폭발을\n일으키는 무유도 폭탄. 매우 넓은 범위의\n지상 목표에 피해를 준다.
+supply_data_ntsc.fhm|0|8	무수한 소형 폭탄을 연속으로 뿌려\n비행 방향을 따라 긴 띠 모양 범위의\n지상 목표에 피해를 준다.
+supply_data_ntsc.fhm|0|9	무유도 투하형 폭탄. 가연물을 살포해\n불태우며, 비행 방향을 따라 띠 모양 범위의\n지상 목표에 피해를 준다.
+supply_data_ntsc.fhm|0|10	로켓 추진 무유도탄을 연속으로 발사하는 병기.\n각 탄두가 착탄 시 폭발해 주변 목표에 피해를 준다.
+supply_data_ntsc.fhm|0|11	록온한 지상 목표 위로 유도되는 비행체에서\n무수한 소형 폭탄을 살포하는 병기.\n띠 모양 범위에 효과적이다.
+supply_data_ntsc.fhm|0|12	공격력이 높고 사거리가 매우 긴\n공대함 미사일. 특히 함선에 절대적인\n위력을 발휘한다.
+supply_data_ntsc.fhm|0|13	사거리가 매우 긴 공대지 미사일.\n넓은 범위의 목표에 피해를 준다.
+supply_data_ntsc.fhm|0|14	최대 4개의 지상 목표를 록온해\n동시에 공격할 수 있는 공대지 미사일.
+supply_data_ntsc.fhm|0|15	사거리가 매우 긴 공대공 미사일.\n최대 4개의 공중 목표를 동시에 공격할 수 있다.
+supply_data_ntsc.fhm|0|16	사거리가 긴 공대공 미사일.\n최대 4개의 공중 목표를 동시에 공격할 수 있다.
+supply_data_ntsc.fhm|0|17	유도 성능이 높고 사거리가 긴 공대공 미사일.\n발사한 뒤에는 화면 중앙의 원 안에\n목표를 계속 잡아 두어야 한다.
+supply_data_ntsc.fhm|0|18	목표가 뒤쪽으로 돌아가도 계속 추적하는\n공대공 미사일. 유도 성능이 높다.
+supply_data_ntsc.fhm|0|19	방해 전파를 내보내 효과 범위 안에 있는\n적의 목표 포착 능력을 일시적으로\n떨어뜨리는 방어용 병기.
+supply_data_ntsc.fhm|0|20	고출력 레이저를 목표에 쏘아 큰 피해를\n주는 병기. 발사와 명중 사이에 시간차가\n없어 피하기 어렵다.
+supply_data_ntsc.fhm|0|21	록온한 목표에 접근하면 터지는 산탄 미사일.\n주변을 휩쓰는 넓은 범위 공격이 가능하다.
+select.msa|0|0	다음
+select.msa|0|1	밝기 단계
+select.msa|0|9	사운드
+select.msa|0|10	배경음 음량
+select.msa|0|11	음성 음량
+select.msa|0|12	게임 효과음 음량
+select.msa|0|13	시스템 효과음 음량
+select.msa|0|14	모노
+select.msa|0|15	스테레오
+select.msa|0|16	서라운드
+select.msa|0|33	플레이어:
+select.msa|0|34	픽시:
+select.msa|0|35	PJ:
+select.msa|0|36	01: 미션 01 / 얼어붙은 하늘의 사냥개
+select.msa|0|37	02: 미션 02 / 171호선 탈환
+select.msa|0|38	03: 미션 03A / B7R
+select.msa|0|39	04: 미션 03B / 접촉
+select.msa|0|40	05: 미션 04 / 전역 공세 작전 계획 4101
+select.msa|0|41	06: 미션 05 / 창공에 춤추는 희망
+select.msa|0|42	07: 미션 06A / 해방의 종소리
+select.msa|0|43	08: 미션 06B / 겔프
+select.msa|0|44	09: 미션 07 / 글라티상
+select.msa|0|45	10: 미션 08A / 공중 회랑
+select.msa|0|46	11: 미션 08B / 예상 밖
+select.msa|0|47	12: 미션 09 / 엑스칼리버
+select.msa|0|48	13: 미션 10A / B7R 제공전
+select.msa|0|49	14: 미션 10B / 원탁
+select.msa|0|50	15: 미션 11 / 불길
+select.msa|0|51	16: 미션 12A / 발트라이히산맥
+select.msa|0|52	17: 미션 12B / 임계점
+select.msa|0|53	18: 미션 13 / 숨어든 땅
+select.msa|0|54	19: 미션 14 / 종국의 서곡
+select.msa|0|55	20: 미션 15A / 흐레스벨그(도입)
+select.msa|0|56	21: 미션 15B / 흐레스벨그
+select.msa|0|57	22: 미션 16 / 원탁의 귀신
+select.msa|0|58	23: 미션 17A / 왕의 계곡
+select.msa|0|59	24: 미션 17B / 아발론
+select.msa|0|60	25: 미션 18 / ZERO
+select.msa|0|61	26: 결과
+select.msa|0|62	27: 대전 스테이지 01 / 하늘을 찢고
+select.msa|0|63	28: 대전 스테이지 02 / 널 쓰러뜨린다
+select.msa|0|64	29: 대전 스테이지 03 / 소립자 2
+select.msa|0|65	30: 대전 스테이지 04 / 부서진 하늘
+select.msa|0|66	31: 대전 스테이지 05 / 번개를 잡아라
+select.msa|0|67	32: 대전 스테이지 06 / 드높이 날아
+select.msa|0|68	33: 대전 스테이지 07 / 죽기 아니면 살기
+select.msa|0|69	34: 캠페인 메뉴
+select.msa|0|70	35: 출격 I
+select.msa|0|71	36: 출격 II
+select.msa|0|72	37: 출격 III
+select.msa|0|73	38: 출격 IV
+select.msa|0|74	39: 브리핑 I
+select.msa|0|75	40: 브리핑 II
+select.msa|0|76	41: 브리핑 III
+select.msa|0|77	42: 격납고
+select.msa|0|92	전우 /1
+select.msa|0|93	벨카 전쟁의 기록
+select.msa|0|94	우스티오 해방
+select.msa|0|95	귀신
+select.msa|0|96	긍지에 사는 파일럿 /1
+select.msa|0|97	전략가 /1
+select.msa|0|98	명예를 지키는 남자 /1
+select.msa|0|99	몰락한 자 /1M
+select.msa|0|100	몰락한 자 /1S
+select.msa|0|101	몰락한 자 /1K
+select.msa|0|102	죽음을 부르는 자 /1
+select.msa|0|103	전투에 산 남자 /1
+select.msa|0|104	되살아난 노병 /1
+select.msa|0|105	전우 /2M
+select.msa|0|106	전우 /2S
+select.msa|0|107	전우 /2K
+select.msa|0|108	일곱 개의 기둥
+select.msa|0|109	공백의 6개월
+select.msa|0|110	에필로그
+select.msa|0|111	긍지에 사는 파일럿 /2
+select.msa|0|112	전략가 /2
+select.msa|0|113	명예를 지키는 남자 /1
+select.msa|0|114	몰락한 자 /2
+select.msa|0|115	죽음을 부르는 자 /2
+select.msa|0|116	전투에 산 남자 /2
+select.msa|0|117	되살아난 노병 /2
+select.msa|0|118	굽히지 않는 신념의 여자 /1M
+select.msa|0|119	굽히지 않는 신념의 여자 /1S
+select.msa|0|120	굽히지 않는 신념의 여자 /1K
+select.msa|0|121	목격자
+select.msa|0|122	수호자
+select.msa|0|123	혁명가
+select.msa|0|124	전우 /3
+select.msa|0|128	델라루스 국경의 마을
+select.msa|0|132	벨카, 딘스마르크 대학
+select.msa|0|133	벨카, 수덴토르
+select.msa|0|134	벨카, 리히텐부르크
+select.msa|0|135	우스티오, 디렉투스
+select.msa|0|136	우스티오, 디렉투스
+select.msa|0|137	우스티오, 디렉투스
+select.msa|0|138	오시아, 오레드
+select.msa|0|139	오시아, 잭슨 힐
+select.msa|0|140	벨카, 비르네하임
+select.msa|0|141	델라루스 국경의 마을
+select.msa|0|142	델라루스 국경의 마을
+select.msa|0|143	델라루스 국경의 마을
+select.msa|0|147	벨카, 딘스마르크 대학
+select.msa|0|148	벨카, 수덴토르
+select.msa|0|149	벨카, 리히텐부르크
+select.msa|0|150	우스티오, 디렉투스
+select.msa|0|151	오시아, 오레드
+select.msa|0|152	오시아, 잭슨 힐
+select.msa|0|153	벨카, 비르네하임
+select.msa|0|154	사핀, 그란 루히도
+select.msa|0|155	사핀, 그란 루히도
+select.msa|0|156	사핀, 그란 루히도
+select.msa|0|157	오시아, 오레드
+select.msa|0|158	벨카, 홀츠 공동묘지
+select.msa|0|159	오시아, 랜드 포드
+select.msa|0|160	델라루스 국경의 마을
+select.msa|0|164	2005년 11월 25일
+select.msa|0|168	2005년 10월 12일
+select.msa|0|169	2005년 10월 15일
+select.msa|0|170	2005년 10월 10일
+select.msa|0|171	2005년 9월 13일
+select.msa|0|172	2005년 9월 13일
+select.msa|0|173	2005년 9월 13일
+select.msa|0|174	2005년 9월 22일
+select.msa|0|175	2005년 9월 7일
+select.msa|0|176	2005년 9월 24일
+select.msa|0|177	2005년 11월 25일
+select.msa|0|178	2005년 11월 25일
+select.msa|0|179	2005년 11월 25일
+select.msa|0|183	2005년 10월 12일
+select.msa|0|184	2005년 10월 15일
+select.msa|0|185	2005년 10월 10일
+select.msa|0|186	2005년 9월 13일
+select.msa|0|187	2005년 9월 22일
+select.msa|0|188	2005년 9월 7일
+select.msa|0|189	2005년 9월 24일
+select.msa|0|190	2005년 10월 20일
+select.msa|0|191	2005년 10월 20일
+select.msa|0|192	2005년 10월 20일
+select.msa|0|193	2005년 10월 31일
+select.msa|0|194	2005년 10월 25일
+select.msa|0|195	2005년 11월 11일
+select.msa|0|196	2005년 11월 25일
+select.msa|0|219	연승:
+select.msa|0|220	승:
+select.msa|0|221	패:
+select.msa|0|222	무:
+select.msa|0|223	플레이어 1:
+select.msa|0|224	플레이어 2:
+select.msa|0|225	컨트롤러
+select.msa|0|226	플라이트 스틱
+select.msa|0|227	플라이트 스틱
+select.msa|0|228	불명
+select.msa|0|229	대전 스테이지 01
+select.msa|0|230	대전 스테이지 02
+select.msa|0|231	대전 스테이지 03
+select.msa|0|232	대전 스테이지 04
+select.msa|0|233	대전 스테이지 05
+select.msa|0|234	대전 스테이지 06
+select.msa|0|235	대전 스테이지 07
+select.msa|0|236	낮음
+select.msa|0|237	중간
+select.msa|0|238	높음
+select.msa|0|239	짧게
+select.msa|0|240	중간
+select.msa|0|241	길게
+select.msa|0|242	랭크:-
+select.msa|0|243	랭크:C
+select.msa|0|244	랭크:B
+select.msa|0|245	랭크:A
+select.msa|0|246	랭크:S
+select.msa|0|250	점
+select.msa|0|251	01M/얼어붙은 하늘의 사냥개
+select.msa|0|252	01S/얼어붙은 하늘의 사냥개
+select.msa|0|253	01K/얼어붙은 하늘의 사냥개
+select.msa|0|254	02M/171호선 탈환
+select.msa|0|255	02S/171호선 탈환
+select.msa|0|256	02K/171호선 탈환
+select.msa|0|257	03M/원탁
+select.msa|0|258	03S/원탁
+select.msa|0|259	03K/원탁
+select.msa|0|260	04A/전역 공세 작전 계획 4101
+select.msa|0|261	04B/전역 공세 작전 계획 4101
+select.msa|0|262	04C/전역 공세 작전 계획 4101
+select.msa|0|263	05M/창공에 춤추는 희망
+select.msa|0|264	05S/창공에 춤추는 희망
+select.msa|0|265	05K/창공에 춤추는 희망
+select.msa|0|266	06M/해방의 종소리
+select.msa|0|267	06S/해방의 종소리
+select.msa|0|268	06K/해방의 종소리
+select.msa|0|269	07M/하드리안 라인 공략
+select.msa|0|270	07S/하드리안 라인 공략
+select.msa|0|271	07K/하드리안 라인 공략
+select.msa|0|272	08A/공중 회랑
+select.msa|0|273	08B/공중 회랑
+select.msa|0|274	08C/공중 회랑
+select.msa|0|275	09M/거신의 검
+select.msa|0|276	09S/거신의 검
+select.msa|0|277	09K/거신의 검
+select.msa|0|278	10M/B7R 제공전
+select.msa|0|279	10S/B7R 제공전
+select.msa|0|280	10K/B7R 제공전
+select.msa|0|281	11M/불길
+select.msa|0|282	11S/불길
+select.msa|0|283	11K/불길
+select.msa|0|284	12M/임계점
+select.msa|0|285	12S/임계점
+select.msa|0|286	12K/임계점
+select.msa|0|287	13M/숨어든 땅
+select.msa|0|288	13S/숨어든 땅
+select.msa|0|289	13K/숨어든 땅
+select.msa|0|290	14A/종국의 서곡
+select.msa|0|291	14B/종국의 서곡
+select.msa|0|292	14C/종국의 서곡
+select.msa|0|293	15M/강철의 거대한 새
+select.msa|0|294	15S/강철의 거대한 새
+select.msa|0|295	15K/강철의 거대한 새
+select.msa|0|296	16M/원탁의 귀신
+select.msa|0|297	16S/원탁의 귀신
+select.msa|0|298	16K/원탁의 귀신
+select.msa|0|299	17M/왕의 계곡
+select.msa|0|300	17S/왕의 계곡
+select.msa|0|301	17K/왕의 계곡
+select.msa|0|302	18M/ZERO
+select.msa|0|303	18S/ZERO
+select.msa|0|304	18K/ZERO
+select.msa|0|305	SP/더 건틀릿
+select.msa|0|306	*SP 새 게임
+select.msa|0|307	*자유 미션
+select.msa|0|308	*장면 감상
+select.msa|0|309	*음악 감상
+select.msa|0|310	*전문가
+select.msa|0|311	*에이스
+select.msa|0|312	*더 건틀릿
+select.msa|0|313	*머서너리
+select.msa|0|314	*솔저
+select.msa|0|315	*나이트
+select.msa|0|352	*해방의 종
+select.msa|0|353	*수호자
+select.msa|0|354	*부러진 검
+select.msa|0|355	*라그나로크
+select.msa|0|356	*안눈의 황금
+select.msa|0|357	*브론즈 에이스
+select.msa|0|358	*실버 에이스
+select.msa|0|359	*골드 에이스
+select.msa|0|360	*사격수
+select.msa|0|361	*명사수
+select.msa|0|362	*특등사수
+select.msa|0|363	*나이트 에이스
+select.msa|0|364	*솔저 에이스
+select.msa|0|365	*머서너리 에이스
+select.msa|0|366	*슈프림 나이트
+select.msa|0|367	*슈프림 솔저
+select.msa|0|368	*슈프림 머서너리
+select.msa|0|369	*브론즈 윙
+select.msa|0|370	*실버 윙
+select.msa|0|371	*골드 윙
+select.msa|0|372	얼어붙은 하늘의 사냥개
+select.msa|0|373	171호선 탈환
+select.msa|0|374	원탁
+select.msa|0|375	전역 공세 작전 계획 4101
+select.msa|0|376	창공에 춤추는 희망
+select.msa|0|377	해방의 종소리
+select.msa|0|378	하드리안 라인 공략
+select.msa|0|379	공중 회랑
+select.msa|0|380	거신의 검
+select.msa|0|381	B7R 제공전
+select.msa|0|382	불길
+select.msa|0|383	임계점
+select.msa|0|384	숨어든 땅
+select.msa|0|385	종국의 서곡
+select.msa|0|386	강철의 거대한 새
+select.msa|0|387	원탁의 귀신
+select.msa|0|388	왕의 계곡
+select.msa|0|389	ZERO
+select.msa|0|390	플레이어
+select.msa|0|391	요기
+select.msa|0|392	대기
+select.msa|0|393	사용률:
+select.msa|0|394	출격 횟수:
+select.msa|0|395	격파 수:
+select.msa|0|434	공대공
+select.msa|0|435	공대지
+select.msa|0|436	유도
+select.msa|0|437	다중 목표
+select.msa|0|438	확산 폭탄
+select.msa|0|439	미사일
+select.msa|0|591	무유도 폭탄
+select.msa|0|592	무유도 폭탄 (대형)
+select.msa|0|593	유도 관통 폭탄
+select.msa|0|594	자기단조 파편 자탄
+select.msa|0|595	기화 폭탄
+select.msa|0|596	소형 폭탄 디스펜서
+select.msa|0|597	네이팜탄
+select.msa|0|598	로켓 발사기
+select.msa|0|599	스탠드오프 디스펜서
+select.msa|0|600	장거리 공대함 미사일
+select.msa|0|601	장거리 공대지 미사일
+select.msa|0|602	고성능 공대지 미사일
+select.msa|0|603	고성능 장거리 공대공 미사일
+select.msa|0|604	고성능 중거리 공대공 미사일
+select.msa|0|605	반능동 공대공 미사일
+select.msa|0|606	고기동 공대공 미사일
+select.msa|0|607	전자 방해 장치 포드
+select.msa|0|608	전술 레이저 시스템
+select.msa|0|609	다목적 산탄 미사일
+select.msa|0|718	파일 01
+select.msa|0|719	파일 02
+select.msa|0|720	파일 03
+select.msa|0|721	매우 쉬움
+select.msa|0|722	쉬움
+select.msa|0|723	보통
+select.msa|0|724	어려움
+select.msa|0|725	전문가
+select.msa|0|726	에이스
+select.msa|0|728	01/얼어붙은 하늘의 사냥개
+select.msa|0|729	02/171호선 탈환
+select.msa|0|730	03/원탁
+select.msa|0|731	04/전역 공세 작전 계획 4101
+select.msa|0|732	05/창공에 춤추는 희망
+select.msa|0|733	06/해방의 종소리
+select.msa|0|734	07/하드리안 라인 공략
+select.msa|0|735	08/공중 회랑
+select.msa|0|736	09/거신의 검
+select.msa|0|737	10/B7R 제공전
+select.msa|0|738	11/불길
+select.msa|0|739	12/임계점
+select.msa|0|740	13/숨어든 땅
+select.msa|0|741	14/종국의 서곡
+select.msa|0|742	15/강철의 거대한 새
+select.msa|0|743	16/원탁의 귀신
+select.msa|0|744	17/왕의 계곡
+select.msa|0|745	18/ZERO
+select.msa|0|801	프랑크 프리드리히
+select.msa|0|802	펠릭스 뵈슈
+select.msa|0|803	루디 칼츠
+select.msa|0|804	오스발트 베어만
+select.msa|0|805	카를하인츠 리트바르스키
+select.msa|0|806	게르트 포크츠
+select.msa|0|807	로타어 핑크
+select.msa|0|808	요한 브레스
+select.msa|0|809	만프레트 네처
+select.msa|0|810	헤리크 엥겔
+select.msa|0|811	데틀레프 플라이셔
+select.msa|0|812	위르겐 마이어
+select.msa|0|813	헬무트 슈넬링어
+select.msa|0|814	카를하인츠 자머
+select.msa|0|815	오토 하버
+select.msa|0|816	베른하르트 슈미트
+select.msa|0|817	파비안 로스트
+select.msa|0|818	울프 숄
+select.msa|0|819	프리츠 푀르스터
+select.msa|0|820	아르네 바벨
+select.msa|0|821	마이크 바우만
+select.msa|0|822	디미트리 하인리히
+select.msa|0|823	베르티 베켄바우어
+select.msa|0|824	마티아스 오버라트
+select.msa|0|825	프란츠 브라이트너
+select.msa|0|826	엘마어 한
+select.msa|0|827	모니카 슈타르케
+select.msa|0|828	하이코 레크
+select.msa|0|829	프레디 슈타르케
+select.msa|0|830	후고 파르참
+select.msa|0|831	마르쿠스 슈스터
+select.msa|0|832	마르코 메첼더
+select.msa|0|833	외르크 레만
+select.msa|0|834	루돌프 하버
+select.msa|0|835	다니엘 비로프카
+select.msa|0|836	디트마어 볼프
+select.msa|0|837	카를 에크만
+select.msa|0|838	클라우스 에크만
+select.msa|0|839	알브레히트 클로스
+select.msa|0|840	귄터 뮐러
+select.msa|0|841	토마스 하인
+select.msa|0|842	로베르트 글로덴
+select.msa|0|843	하인리히 쾨니히
+select.msa|0|844	악셀 라이헤르트
+select.msa|0|845	라이너 알트만
+select.msa|0|846	오르베르트 예거
+select.msa|0|847	다비트 하르트만
+select.msa|0|848	라마르 치머만
+select.msa|0|849	게랄트 베셀스
+select.msa|0|850	다리우스 헤르치
+select.msa|0|851	베른트 링케
+select.msa|0|852	카르스텐 노보트니
+select.msa|0|853	루돌프 자이페르트
+select.msa|0|854	롤라 조머
+select.msa|0|855	베르트 에서
+select.msa|0|856	에렌 치글러
+select.msa|0|857	하리만 라인하르트
+select.msa|0|858	크레버 루트비히
+select.msa|0|859	에밀 빌헬름
+select.msa|0|860	토르벤 레머
+select.msa|0|861	다니엘 루트비히
+select.msa|0|862	스벤 로이터
+select.msa|0|863	에른스트 블룸
+select.msa|0|864	게르하르트 루트비히
+select.msa|0|865	헬무트 슈마허
+select.msa|0|866	지크발트 엔텐만
+select.msa|0|867	루카 볼프룸
+select.msa|0|868	옌스 톤
+select.msa|0|869	울리히 슈테켈렌부르크
+select.msa|0|870	도미니크 주보프
+select.msa|0|871	세르게이 카르코프
+select.msa|0|872	하랄트 브레메
+select.msa|0|873	제프 본호프
+select.msa|0|874	헬거 콜린스
+select.msa|0|875	라파엘 바텐베르크
+select.msa|0|876	알렉산더 로샤르트
+select.msa|0|877	막시밀리안 베르너
+select.msa|0|878	볼프강 부흐너
+select.msa|0|879	안네 츠바이크
+select.msa|0|880	바스티안 슈나이더
+select.msa|0|881	에두아르트 자이츠
+select.msa|0|882	레오폴트 클라인
+select.msa|0|883	슈테펜 치게
+select.msa|0|884	애슐리 버니츠
+select.msa|0|885	에리히 힐렌베란트
+select.msa|0|886	루디 코흐
+select.msa|0|887	로알트 플리셔
+select.msa|0|888	카를하인츠 파스빈더
+select.msa|0|889	하르트비히 브레머
+select.msa|0|890	젤리히 슈탈
+select.msa|0|891	한노 엥케
+select.msa|0|892	비비아네 라르스
+select.msa|0|893	미하엘 하이메로트
+select.msa|0|894	디트리히 켈러만
+select.msa|0|895	루퍼트 애플링
+select.msa|0|896	슈테판 엔더스
+select.msa|0|897	스벤 브루틀라크
+select.msa|0|898	제바스티안 하켄베르크
+select.msa|0|899	플로리안 헤어초크
+select.msa|0|900	마인라트 그림
+select.msa|0|901	얀 폴러
+select.msa|0|902	에리히 클린스만
+select.msa|0|903	윈스턴 페티그루
+select.msa|0|904	레온 하스
+select.msa|0|905	루트비히 리히터
+select.msa|0|906	크리스토프 호른
+select.msa|0|907	야샤 크라스노프
+select.msa|0|908	콘라트 노이만
+select.msa|0|909	벤야민 핑겔
+select.msa|0|910	에타 슐타이스
+select.msa|0|911	아들러 브라운
+select.msa|0|912	데드리크 에베르트
+select.msa|0|913	한스 프라이
+select.msa|0|914	람베르트 부허
+select.msa|0|915	뤼디거 슈미트
+select.msa|0|916	하비 라이카우프
+select.msa|0|917	프리드리히 노바크
+select.msa|0|918	졸탄 켈
+select.msa|0|919	데니스 폰 베버
+select.msa|0|920	마르코 파바차
+select.msa|0|921	미로슬라프 가이거
+select.msa|0|922	토르스텐 발터
+select.msa|0|923	베르티 포크트
+select.msa|0|924	야코프 파이퍼
+select.msa|0|925	테오도어 잔더
+select.msa|0|926	페터 크라우스
+select.msa|0|927	리나 디트리히
+select.msa|0|928	마르셀라 바스케스
+select.msa|0|929	알베르토 로페스
+select.msa|0|930	안드레아스 라이스케
+select.msa|0|931	제프리 보가드
+select.msa|0|932	라모스 곤살레스
+select.msa|0|933	리카르도 메히아
+select.msa|0|934	유리 다시코프
+select.msa|0|935	루슬란 톨스토이
+select.msa|0|936	울리히 바그너
+select.msa|0|937	에이미 피트
+select.msa|0|938	앤서니 파머
+select.msa|0|939	대런 놀스
+select.msa|0|940	그레고리 브라운
+select.msa|0|941	오스틴 윈터스
+select.msa|0|942	마리오 발데스
+select.msa|0|943	스티븐 에드먼즈
+select.msa|0|944	찰스 앤드루스
+select.msa|0|945	토드 배리
+select.msa|0|946	안톤 쿱첸코
+select.msa|0|947	프란츠 슈파이델
+select.msa|0|948	그리스볼트 바이저
+select.msa|0|949	앤드루 배리
+select.msa|0|950	에곤 슈트라우스
+select.msa|0|951	브루노 와츠
+select.msa|0|952	로렌츠 리델
+select.msa|0|953	페르난도 페레스
+select.msa|0|954	조슈아 브리스토
+select.msa|0|955	카를로스 호아킨
+select.msa|0|956	루시오 모리엔테스
+select.msa|0|957	이오시프 벨레츠키
+select.msa|0|958	에번 케리
+select.msa|0|959	이선 버튼
+select.msa|0|960	케빈 쇼어
+select.msa|0|961	제이 포터
+select.msa|0|962	블레어 윈스럽
+select.msa|0|963	파울 루메니게
+select.msa|0|964	라이너 발터
+select.msa|0|965	빅토르 메틀레프
+select.msa|0|966	키라 알레힌
+select.msa|0|967	야코프 사이풀린
+select.msa|0|968	라르스 마테우스
+select.msa|0|969	래리 폴크
+select.msa|0|971	티거
+select.msa|0|972	블리츠
+select.msa|0|973	드리아데
+select.msa|0|974	레겐
+select.msa|0|975	발
+select.msa|0|976	글뤼크
+select.msa|0|977	크리티커
+select.msa|0|978	슈토르히
+select.msa|0|979	뷔르펠
+select.msa|0|980	하르푸네
+select.msa|0|981	로트 1
+select.msa|0|982	로트 2
+select.msa|0|983	로트 3
+select.msa|0|984	로트 4
+select.msa|0|985	타우젠트
+select.msa|0|986	그륀 1
+select.msa|0|987	그륀 2
+select.msa|0|988	그륀 3
+select.msa|0|989	그륀 4
+select.msa|0|990	그라우팔케 1
+select.msa|0|991	그라우팔케 2
+select.msa|0|992	인디고 1
+select.msa|0|993	인디고 2
+select.msa|0|994	인디고 3
+select.msa|0|995	인디고 4
+select.msa|0|996	암젤
+select.msa|0|997	바흐슈텔체
+select.msa|0|998	가벨 1
+select.msa|0|999	가벨 2
+select.msa|0|1000	뫼베
+select.msa|0|1001	엘히
+select.msa|0|1002	샤칼 1
+select.msa|0|1003	샤칼 2
+select.msa|0|1004	훈데르트
+select.msa|0|1005	베터한
+select.msa|0|1006	압젠더
+select.msa|0|1007	포스틀러 1
+select.msa|0|1008	포스틀러 2
+select.msa|0|1009	피셔
+select.msa|0|1010	트링커
+select.msa|0|1011	디히터
+select.msa|0|1012	슈필러
+select.msa|0|1013	안발트
+select.msa|0|1014	슈반
+select.msa|0|1015	겔프 2
+select.msa|0|1016	겔프 1
+select.msa|0|1017	이비스
+select.msa|0|1018	볼켄메어
+select.msa|0|1019	빌트간스
+select.msa|0|1020	뷔르거
+select.msa|0|1021	슈푸크
+select.msa|0|1022	밤피르 1
+select.msa|0|1023	밤피르 2
+select.msa|0|1024	이리스
+select.msa|0|1025	무미에
+select.msa|0|1026	아르티스트
+select.msa|0|1027	비네
+select.msa|0|1028	슈트롬
+select.msa|0|1029	추크포겔
+select.msa|0|1030	팔터
+select.msa|0|1031	크벨레
+select.msa|0|1032	플라밍고
+select.msa|0|1033	콜리브리
+select.msa|0|1034	보게
+select.msa|0|1035	롤러
+select.msa|0|1036	하비히트
+select.msa|0|1037	플리게
+select.msa|0|1038	라베
+select.msa|0|1039	베르크네벨
+select.msa|0|1040	슈바르체 리더
+select.msa|0|1041	슈바르체 2
+select.msa|0|1042	슈바르체 3
+select.msa|0|1043	슈바르체 4
+select.msa|0|1044	슈바르체 5
+select.msa|0|1045	슈바르체 6
+select.msa|0|1046	슈바르체 7
+select.msa|0|1047	슈바르체 8
+select.msa|0|1048	후케바인
+select.msa|0|1049	나흐티갈
+select.msa|0|1050	그라우베스페 1
+select.msa|0|1051	그라우베스페 2
+select.msa|0|1052	그라우베스페 3
+select.msa|0|1053	그라우베스페 4
+select.msa|0|1054	그라바크
+select.msa|0|1055	슈네 1
+select.msa|0|1056	슈네 2
+select.msa|0|1057	슈네 3
+select.msa|0|1058	슈네 4
+select.msa|0|1059	슈네 5
+select.msa|0|1060	베르크포겔
+select.msa|0|1061	그라우카터
+select.msa|0|1062	그라우카체
+select.msa|0|1063	오프니르
+select.msa|0|1064	질버 1
+select.msa|0|1065	질버 2
+select.msa|0|1066	질버 3
+select.msa|0|1067	질버 4
+select.msa|0|1068	질버 5
+select.msa|0|1069	그라우오르카 1
+select.msa|0|1070	그라우오르카 2
+select.msa|0|1071	베르크타우베
+select.msa|0|1072	라이어
+select.msa|0|1073	파우
+select.msa|0|1074	샤우어
+select.msa|0|1075	펠리칸
+select.msa|0|1076	볼켄반트
+select.msa|0|1077	슈테른헨
+select.msa|0|1078	슈파츠
+select.msa|0|1079	링크스 1
+select.msa|0|1080	링크스 2
+select.msa|0|1081	네벨방크
+select.msa|0|1082	트롬베
+select.msa|0|1083	리제
+select.msa|0|1084	베오
+select.msa|0|1085	몬틀리히트
+select.msa|0|1086	그라니
+select.msa|0|1087	샤텐
+select.msa|0|1088	바이에
+select.msa|0|1089	메서 1
+select.msa|0|1090	메서 2
+select.msa|0|1091	크라니히
+select.msa|0|1092	란체
+select.msa|0|1093	알바트로스
+select.msa|0|1094	아들러
+select.msa|0|1095	아이젠테
+select.msa|0|1096	파인하이트
+select.msa|0|1097	릴리에
+select.msa|0|1098	에스파다 2
+select.msa|0|1099	에스파다 1
+select.msa|0|1100	아이스포겔 1
+select.msa|0|1101	아이스포겔 2
+select.msa|0|1102	수에르테 1
+select.msa|0|1103	수에르테 2
+select.msa|0|1104	코메타 1
+select.msa|0|1105	코메타 2
+select.msa|0|1106	불칸
+select.msa|0|1107	펠젠
+select.msa|0|1108	소서러 1
+select.msa|0|1109	소서러 2
+select.msa|0|1110	소서러 3
+select.msa|0|1111	소서러 4
+select.msa|0|1112	소서러 5
+select.msa|0|1113	소서러 6
+select.msa|0|1114	소서러 7
+select.msa|0|1115	소서러 8
+select.msa|0|1116	골트 1
+select.msa|0|1117	골트 2
+select.msa|0|1118	골트 3
+select.msa|0|1119	골트 4
+select.msa|0|1120	골트 5
+select.msa|0|1121	골트 6
+select.msa|0|1122	골트 7
+select.msa|0|1123	골트 8
+select.msa|0|1124	위저드 1
+select.msa|0|1125	위저드 2
+select.msa|0|1126	위저드 3
+select.msa|0|1127	위저드 4
+select.msa|0|1128	위저드 5
+select.msa|0|1129	위저드 6
+select.msa|0|1130	위저드 7
+select.msa|0|1131	위저드 8
+select.msa|0|1132	투름
+select.msa|0|1133	바우어
+select.msa|0|1134	리터
+select.msa|0|1135	슬론
+select.msa|0|1136	페시카
+select.msa|0|1137	콘
+select.msa|0|1138	슈프링어\n
+select.msa|0|1139	픽시
+select.msa|0|1311	위도
+select.msa|0|1312	경도
+select.msa|0|1321	머서너리
+select.msa|0|1322	솔저
+select.msa|0|1323	나이트
+select.msa|0|1324	크로스보우
+select.msa|0|1325	로젤라인
+select.msa|0|1326	초커 원
+select.msa|0|1327	전역 공세 작전 계획 4101호
+select.msa|0|1328	전역 공세 작전 계획 4101호
+select.msa|0|1329	전역 공세 작전 계획 4101호
+select.msa|0|1330	바시티
+select.msa|0|1331	콘스탄틴
+select.msa|0|1332	헬바운드
+select.msa|0|1333	다이나모
+select.msa|0|1334	다이나모
+select.msa|0|1335	다이나모
+select.msa|0|1336	저지먼트
+select.msa|0|1337	배틀액스
+select.msa|0|1338	캐니벌
+select.msa|0|1339	래비지
+select.msa|0|1340	스톤 에이지
+select.msa|0|1341	브룸
+select.msa|0|1342	브룸
+select.msa|0|1343	브룸
+select.msa|0|1344	발키리
+select.msa|0|1345	썬더볼트
+select.msa|0|1346	포인트 블랭크
+select.msa|0|1393	발레 공군 기지
+select.msa|0|1394	아를롱
+select.msa|0|1396	푸투로 운하
+select.msa|0|1397	푸투로 운하
+select.msa|0|1398	푸투로 운하
+select.msa|0|1399	솔리스 오르투스
+select.msa|0|1400	디렉투스
+select.msa|0|1401	이브레아산
+select.msa|0|1402	샤이네 평원
+select.msa|0|1403	샤이네 평원
+select.msa|0|1404	샤이네 평원
+select.msa|0|1405	타우베르크
+select.msa|0|1407	호프눙
+select.msa|0|1408	발트라이히
+select.msa|0|1409	시름산
+select.msa|0|1410	안팡
+select.msa|0|1411	안팡
+select.msa|0|1412	안팡
+select.msa|0|1415	아발론 댐
+select.msa|1|0	확인\\    취소
+select.msa|1|1	확인\\    취소     \\    표시       \\    설명
+select.msa|1|2	확인\\    취소     \\    표시
+select.msa|1|3	  색상 변경
+select.msa|1|4	확대       \\    축소         \\    애니메이션   \\    취소
+select.msa|1|5	확대       \\    축소         \\    취소
+select.msa|1|6	확인
+select.msa|1|7	취소      \\     다음 페이지   \\     이전 페이지
+select.msa|1|8	확인\\    취소     \\    기본값
+select.msa|1|9	취소
+select.msa|1|10	재생  \\    정지  \\    취소
+select.msa|1|11	재생  \\    취소
+select.msa|1|12	확인\\    표시
+select.msa|1|14	전투기
+select.msa|1|15	전투기
+select.msa|1|16	공격기
+select.msa|1|17	전투기
+select.msa|1|18	전투기
+select.msa|1|19	전투기
+select.msa|1|20	전투기
+select.msa|1|21	전투기
+select.msa|1|22	멀티롤
+select.msa|1|23	공격기
+select.msa|1|24	전투기
+select.msa|1|25	공격기
+select.msa|1|26	전자전기
+select.msa|1|27	전투기
+select.msa|1|28	전투기
+select.msa|1|29	전투기
+select.msa|1|30	전투기
+select.msa|1|31	멀티롤
+select.msa|1|32	공격기
+select.msa|1|33	공격기
+select.msa|1|34	공격기
+select.msa|1|35	공격기
+select.msa|1|36	공격기
+select.msa|1|37	멀티롤
+select.msa|1|38	전자전기
+select.msa|1|39	멀티롤
+select.msa|1|40	전투기
+select.msa|1|41	공격기
+select.msa|1|42	전투기
+select.msa|1|43	전투기
+select.msa|1|44	전투기
+select.msa|1|45	전투기
+select.msa|1|46	전투기
+select.msa|1|47	멀티롤
+select.msa|1|48	전투기
+select.msa|1|49	전투기
+select.msa|1|50	예
+select.msa|1|51	아니요
+select.msa|1|52	확인
+select.msa|1|53	취소
+select.msa|1|54	켜기
+select.msa|1|55	끄기
+select.msa|1|56	겔니코스
+select.msa|1|57	라운드 해머
+select.msa|1|58	코스트너
+select.msa|1|59	알파 대
+select.msa|1|60	베타 대
+select.msa|1|61	세타 대
+select.msa|1|62	마스 공격부대
+select.msa|1|63	머큐리 공격부대
+select.msa|1|64	주피터 공격부대
+select.msa|2|1	캠페인
+select.msa|2|2	대전 모드
+select.msa|2|3	옵션
+select.msa|2|4	새 게임
+select.msa|2|5	SP 새 게임
+select.msa|2|6	이어하기
+select.msa|2|7	자유 미션
+select.msa|2|8	에이스 스타일
+select.msa|2|9	게임 데이터
+select.msa|2|10	매우 쉬움
+select.msa|2|11	쉬움
+select.msa|2|12	보통
+select.msa|2|13	어려움
+select.msa|2|14	전문가
+select.msa|2|15	에이스
+select.msa|2|16	자유 비행
+select.msa|2|17	보통
+select.msa|2|18	초보자
+select.msa|2|19	일본어
+select.msa|2|20	영어
+select.msa|2|21	일본어
+select.msa|2|23	자막 없음
+select.msa|2|24	저장
+select.msa|2|25	불러오기
+select.msa|2|26	미션 시작
+select.msa|2|27	격납고
+select.msa|2|28	브리핑
+select.msa|2|29	미션 종료
+select.msa|2|30	미션 종료
+select.msa|2|31	예
+select.msa|2|32	취소
+select.msa|2|33	컨트롤러 설정
+select.msa|2|34	언어 설정
+select.msa|2|35	표시 설정
+select.msa|2|36	사운드 설정
+select.msa|2|37	화면 설정
+select.msa|2|38	조작 방식
+select.msa|2|39	왼쪽 스틱 설정
+select.msa|2|40	오른쪽 스틱 설정
+select.msa|2|41	진동
+select.msa|2|42	보정
+select.msa|2|43	버튼 배치
+select.msa|2|44	보통
+select.msa|2|45	반전
+select.msa|2|46	켜기
+select.msa|2|47	끄기
+select.msa|2|48	ZERO
+select.msa|2|51	일본어
+select.msa|2|52	영어
+select.msa|2|53	자막 없음
+select.msa|2|55	자막 없음
+select.msa|2|56	빠른 선택
+select.msa|2|57	요기 지시
+select.msa|2|59	HUD 단위
+select.msa|2|60	켜기
+select.msa|2|61	끄기
+select.msa|2|62	켜기
+select.msa|2|63	끄기
+select.msa|2|64	켜기
+select.msa|2|65	끄기
+select.msa|2|66	노트/피트
+select.msa|2|67	km/h/미터
+select.msa|2|68	화면 위치
+select.msa|2|69	밝기
+select.msa|2|70	화면 비율
+select.msa|2|73	비행 데이터
+select.msa|2|74	갤러리
+select.msa|2|75	기체 데이터
+select.msa|2|76	전적
+select.msa|2|77	어설트 레코드
+select.msa|2|78	훈장
+select.msa|2|79	장면 감상
+select.msa|2|80	음악 감상
+select.msa|2|81	미션 시작
+select.msa|2|82	1P 기체
+select.msa|2|83	2P 기체
+select.msa|2|84	1P 컨트롤러 설정
+select.msa|2|85	2P 컨트롤러 설정
+select.msa|2|86	승리 점수
+select.msa|2|87	시간 설정
+select.msa|2|88	낮음
+select.msa|2|89	중간
+select.msa|2|90	높음
+select.msa|2|91	짧게
+select.msa|2|92	중간
+select.msa|2|93	길게
+select.msa|2|94	다음
+select.msa|2|95	재도전
+select.msa|2|96	저장
+select.msa|2|97	타이틀
+select.msa|2|98	구입 [기체]
+select.msa|2|99	판매 [기체]
+select.msa|2|100	구입 [특수 병기]
+select.msa|2|101	판매 [특수 병기]
+select.msa|2|118	한국어
+select.msa|2|119	영어(영국)
+select.msa|2|120	독일어
+select.msa|2|121	프랑스어
+select.msa|2|122	이탈리아어
+select.msa|2|123	스페인어
+select.msa|2|124	음성 언어
+select.msa|2|125	자막 언어
+select.msa|2|126	레이더/무기 전환
+select.msa|2|127	가속/요
+select.msa|2|128	보통
+select.msa|2|129	반전
+select.msa|2|130	일본어
+select.msa|2|131	영어
+select.msa|2|132	자막 없음
+select.msa|2|133	일본어
+select.msa|2|134	한국어
+select.msa|2|135	영어(영국)
+select.msa|2|136	독일어
+select.msa|2|137	프랑스어
+select.msa|2|138	이탈리아어
+select.msa|2|139	스페인어
+select.msa|4|0	스토리를 따라 게임을 진행합니다.
+select.msa|4|1	다른 플레이어와 대전합니다.
+select.msa|4|2	각종 설정을 조정합니다.
+select.msa|4|3	새 캠페인을 시작합니다.
+select.msa|4|4	새 캠페인을 시작합니다.\n지금까지 얻은 기체, 소지금, 해금한 모드가\n모두 이어집니다.
+select.msa|4|5	진행 중인 미션을 이어서 합니다.
+select.msa|4|6	캠페인에서 클리어한 미션을 자유롭게 플레이합니다.\n에이스 스타일 게이지의 변화는 반영되지 않습니다.
+select.msa|4|7	비행 데이터, 에이스 스타일, 훈장,\n격추한 에이스의 정보를 확인합니다.
+select.msa|4|8	데이터를 저장하거나 불러옵니다.
+select.msa|4|9	새 캠페인을 시작합니다.\n보유 기체, 소지금, 해금한 모드가\n모두 초기 상태로 돌아갑니다.
+select.msa|4|10	처음 하는 분에게 알맞은\n난이도입니다.
+select.msa|4|11	초보자에게 알맞은\n난이도입니다.
+select.msa|4|12	표준 난이도입니다.
+select.msa|4|13	숙련자에게 알맞은\n난이도입니다.
+select.msa|4|14	전문가에게 알맞은\n난이도입니다.
+select.msa|4|15	진정한 에이스를 위한\n최고 난이도입니다.
+select.msa|4|16	적이 없는 스테이지를 자유롭게 비행합니다.
+select.msa|4|17	표준 조작 방식입니다. 기본 설정은 왼쪽 스틱으로 피치와 롤,\nLB와 RB로 요를 조작합니다. 기체를 사실적이고 세밀하게\n조종할 수 있습니다. 처음이라면 먼저 이 방식을 써 보세요.
+select.msa|4|18	간단한 조작 방식입니다. 왼쪽 스틱을 좌우로\n움직이기만 하면 선회합니다. 일반 조작이\n어려운 분에게 권장합니다.
+select.msa|4|19	일본어 음성을 사용합니다.
+select.msa|4|20	영어 음성을 사용합니다.
+select.msa|4|21	일본어 자막을 표시합니다.
+select.msa|4|23	자막을 표시하지 않습니다.
+select.msa|4|24	게임을 저장합니다.
+select.msa|4|25	게임을 불러옵니다.
+select.msa|4|26	미션을 시작합니다.
+select.msa|4|27	기체와 특수 병기를 사고팝니다.
+select.msa|4|28	미션 내용을 확인합니다.
+select.msa|4|29	미션을 종료합니다.
+select.msa|4|30	미션을 종료합니다.
+select.msa|4|31	취소합니다.
+select.msa|4|32	조작을 설정합니다.
+select.msa|4|33	언어를 설정합니다.
+select.msa|4|34	게임 화면 표시를 설정합니다.
+select.msa|4|35	사운드를 설정합니다.
+select.msa|4|36	화면을 설정합니다.
+select.msa|4|37	일반 조작과 초보자 조작을 전환합니다.
+select.msa|4|38	왼쪽 스틱의 상승/하강 조작을 설정합니다.
+select.msa|4|39	오른쪽 스틱의 시점 조작을 설정합니다.
+select.msa|4|40	컨트롤러 진동을 켜거나 끕니다.
+select.msa|4|41	플라이트 스틱을 보정합니다.
+select.msa|4|42	SELECT 버튼과 $ 버튼의 배치를 설정합니다.
+select.msa|4|43	기본 조작입니다.\n왼쪽 스틱 위: 하강\n왼쪽 스틱 아래: 상승
+select.msa|4|44	반전 조작입니다.\n왼쪽 스틱 위: 상승\n왼쪽 스틱 아래: 하강
+select.msa|4|45	기본 조작입니다.\n오른쪽 스틱 위: 위를 봄\n오른쪽 스틱 아래: 아래를 봄
+select.msa|4|46	반전 조작입니다.\n오른쪽 스틱 위: 아래를 봄\n오른쪽 스틱 아래: 위를 봄
+select.msa|4|47	진동을 켭니다.
+select.msa|4|48	진동을 끕니다.
+select.msa|4|49	새로운 배치입니다. SELECT 버튼은 지도,\n$ 버튼은 미사일 전환에 사용합니다.
+select.msa|4|50	에이스 컴뱃 5와 같은 배치입니다.\n$ 버튼을 누르는 세기에 따라 지도가 확대/축소됩니다.
+select.msa|4|51	에이스 컴뱃 5와 같은 버튼 배치입니다.\n$ 버튼을 누를 때마다 지도가 확대/축소됩니다.
+select.msa|4|52	조종간을 중앙에 놓고\n06번 버튼을 누르세요.
+select.msa|4|53	조종간을 상하좌우 끝까지 움직인 뒤\n06번 버튼을 누르세요.
+select.msa|4|54	스로틀을 위아래 끝까지 움직인 뒤\n06번 버튼을 누르세요.
+select.msa|4|55	트위스트 핸들을 중앙에 놓고\n06번 버튼을 누르세요.
+select.msa|4|56	트위스트 핸들을 좌우 끝까지 비튼 뒤\n06번 버튼을 누르세요.
+select.msa|4|57	포스 피드백 켜기/끄기를 선택한 뒤\n06번 버튼을 누르세요.
+select.msa|4|58	플라이트 스틱이 USB 단자에\n연결되어 있지 않습니다.
+select.msa|4|59	이 플라이트 스틱에서는\n선택할 수 없습니다.
+select.msa|4|60	영어 음성 / 영어 자막
+select.msa|4|62	영어 음성 / 자막 없음
+select.msa|4|64	설명:\n자막 없음
+select.msa|4|65	기체 선택 화면의 표시를 설정합니다.
+select.msa|4|66	요기 지시 표시를 설정합니다.
+select.msa|4|67	HUD 표시를 설정합니다.
+select.msa|4|68	HUD에 표시할 속도와 고도의 단위를 설정합니다.
+select.msa|4|69	간단한 기체 선택 화면으로 전환합니다.
+select.msa|4|70	일반 설정입니다. 기체의 모습을 보면서 선택합니다.
+select.msa|4|71	방향 패드를 누르면 지시 목록이 표시됩니다.\n한 번 더 누르면 지시가 결정됩니다.
+select.msa|4|72	지시 목록을 표시하지 않고, 방향 패드를\n한 번 누르면 바로 지시합니다.
+select.msa|4|73	HUD를 표시합니다.
+select.msa|4|74	HUD를 숨깁니다.
+select.msa|4|75	속도를 노트, 고도를 피트로\n표시합니다.
+select.msa|4|76	속도를 시속 킬로미터,\n고도를 미터로 표시합니다.
+select.msa|4|77	화면 위치를 조정합니다.
+select.msa|4|78	화면 밝기를 조정합니다.
+select.msa|4|79	화면 비율을 변경합니다.
+select.msa|4|80	왼쪽 스틱으로 화면 위치를 조정합니다.
+select.msa|4|81	왼쪽 스틱으로 화면 밝기를 조정합니다.
+select.msa|4|82	일반 TV에 알맞은 설정입니다.
+select.msa|4|83	와이드 TV에 알맞은 설정입니다.
+select.msa|4|84	왼쪽 스틱으로 모노, 스테레오, 서라운드를\n전환합니다.
+select.msa|4|85	왼쪽 스틱으로 배경음 음량을 조정합니다.\n[0]: 음소거   [15]: 최대 음량\n일부 장면에는 적용되지 않습니다.
+select.msa|4|86	왼쪽 스틱으로 무전 음량을 조정합니다.\n[0]: 음소거   [15]: 최대 음량\n일부 장면에는 적용되지 않습니다.
+select.msa|4|87	왼쪽 스틱으로 게임 효과음 음량을 조정합니다.\n[0]: 음소거   [15]: 최대 음량\n일부 장면에는 적용되지 않습니다.
+select.msa|4|88	왼쪽 스틱으로 시스템 효과음 음량을 조정합니다.\n[0]: 음소거   [15]: 최대 음량\n일부 장면에는 적용되지 않습니다.
+select.msa|4|89	자기 기체와 요기의 비행 데이터를 확인합니다.
+select.msa|4|90	격추한 에이스와 획득한 훈장을\n확인합니다.
+select.msa|4|91	기체의 비행 데이터를 확인합니다.
+select.msa|4|92	비행대의 비행 데이터를 확인합니다.
+select.msa|4|93	격추한 에이스의 정보를 확인합니다.
+select.msa|4|94	전투에서 얻은 훈장을 확인합니다.
+select.msa|4|95	영상 장면을 감상합니다.
+select.msa|4|96	배경음악을 감상합니다.
+select.msa|4|97	현재 캠페인 미션:\n미션 01 - "얼어붙은 하늘의 사냥개"
+select.msa|4|98	현재 캠페인 미션:\n미션 02 - "171호선 탈환"
+select.msa|4|99	현재 캠페인 미션:\n미션 03 - "원탁"
+select.msa|4|100	현재 캠페인 미션:\n미션 04 - "전역 공세 작전 계획 4101"
+select.msa|4|101	현재 캠페인 미션:\n미션 05 - "창공에 춤추는 희망"
+select.msa|4|102	현재 캠페인 미션:\n미션 06 - "해방의 종소리"
+select.msa|4|103	현재 캠페인 미션:\n미션 07 - "하드리안 라인 공략"
+select.msa|4|104	현재 캠페인 미션:\n미션 08 - "공중 회랑"
+select.msa|4|105	현재 캠페인 미션:\n미션 09 - "거신의 검"
+select.msa|4|106	현재 캠페인 미션:\n미션 10 - "B7R 제공전"
+select.msa|4|107	현재 캠페인 미션:\n미션 11 - "불길"
+select.msa|4|108	현재 캠페인 미션:\n미션 12 - "임계점"
+select.msa|4|109	현재 캠페인 미션:\n미션 13 - "숨어든 땅"
+select.msa|4|110	현재 캠페인 미션:\n미션 14 - "종국의 서곡"
+select.msa|4|111	현재 캠페인 미션:\n미션 15 - "강철의 거대한 새"
+select.msa|4|112	현재 캠페인 미션:\n미션 16 - "원탁의 귀신"
+select.msa|4|113	현재 캠페인 미션:\n미션 17 - "왕의 계곡"
+select.msa|4|114	현재 캠페인 미션:\n미션 18 - "ZERO"
+select.msa|4|115	우스티오 공화국의 수도를 해방한 자에게\n수여되는 훈장.
+select.msa|4|116	공수부대를 훌륭히 엄호한 자에게\n수여되는 훈장.
+select.msa|4|117	전설의 성검을 뽑아낸 자에게\n수여되는 훈장.
+select.msa|4|118	거대한 새를 쏘아 떨어뜨린 자에게\n수여되는 훈장.
+select.msa|4|119	전설의 왕이 잠든 섬을 파괴한 자에게\n수여되는 훈장.
+select.msa|4|120	적 전력에 많은 피해를 준 자에게\n수여되는 훈장.
+select.msa|4|121	적 전력에 막대한 피해를 준 자에게\n수여되는 훈장.
+select.msa|4|122	적 전력에 괴멸적인 피해를 준 자에게\n수여되는 훈장.
+select.msa|4|123	기관포 실력을 증명한 자에게\n수여되는 훈장.
+select.msa|4|124	기관포의 명수에게\n수여되는 훈장.
+select.msa|4|125	기관포를 통달한 자에게\n수여되는 훈장.
+select.msa|4|126	긍지에 산 에이스에게 수여되는 훈장.
+select.msa|4|127	상황에 맞춰 싸워 낸 에이스에게\n수여되는 훈장.
+select.msa|4|128	불꽃처럼 활약한 에이스에게\n수여되는 훈장.
+select.msa|4|129	언제나 기사도를 지키며 긍지에 산\n에이스에게 수여되는 훈장.
+select.msa|4|130	규칙에 얽매이지 않고 전황에 맞춰\n임기응변으로 싸워 낸 에이스에게\n수여되는 훈장.
+select.msa|4|131	모든 것을 집어삼키는 맹렬한 불길처럼\n활약한 에이스에게\n수여되는 훈장.
+select.msa|4|132	모든 미션을 최고의 전적으로 마친 자에게\n수여되는 훈장.
+select.msa|4|133	어려운 상황에서 모든 미션을\n최고의 전적으로 마친 자에게\n수여되는 훈장.
+select.msa|4|134	더욱 혹독한 상황에서 모든 미션을\n최고의 전적으로 마친 자에게\n수여되는 훈장.
+select.msa|4|135	아직 획득하지 못했습니다.
+select.msa|4|136	우스티오의 수도를 벨카군에게서\n해방한 공로로 수여되었다.
+select.msa|4|137	공수부대를 훌륭히 엄호해 피해를\n최소한으로 줄인 공로로 수여되었다.
+select.msa|4|138	레이저 병기 엑스칼리버와 주변 시설을\n완전히 파괴한 공로로 수여되었다.
+select.msa|4|139	중순항관제기 XB-0을 신속히 파괴해\n쿠데타 진압에 크게 공헌한\n공로로 수여되었다.
+select.msa|4|140	아발론의 요새 시설을 완전히 파괴한\n공로로 수여되었다.
+select.msa|4|141	적 전력 200을 격파한 공로로 수여되었다.
+select.msa|4|142	적 전력 500을 격파한 공로로 수여되었다.
+select.msa|4|143	적 전력 1000을 격파한 공로로 수여되었다.
+select.msa|4|144	적기 5기를 기관포로 격추한\n공로로 수여되었다.
+select.msa|4|145	적기 15기를 기관포로 격추한\n공로로 수여되었다.
+select.msa|4|146	적기 50기를 기관포로 격추한\n공로로 수여되었다.
+select.msa|4|147	기사도를 지키며 적대 전력만을 제거한\n공적을 '나이트 에이스'로 기려\n수여되었다.
+select.msa|4|148	전황에 맞춰 임기응변으로 싸운 공적을\n'솔저 에이스'로 기려 수여되었다.
+select.msa|4|149	불꽃 같은 활약으로 적에게 막대한\n피해를 준 공적을 '머서너리 에이스'로\n기려 수여되었다.
+select.msa|4|150	언제나 기사도를 지키며 적대 전력만을\n제거한 공적을 진정한 '나이트 에이스'로\n기려 수여되었다.
+select.msa|4|151	전황에 맞춰 싸워 낸 큰 공적을 진정한\n'솔저 에이스'로 기려 수여되었다.
+select.msa|4|152	맹렬한 활약으로 적에게 막대한 피해를 준\n공적을 진정한 '머서너리 에이스'로\n기려 수여되었다.
+select.msa|4|153	모든 캠페인 미션을 난이도 '보통'에서\nS랭크로 클리어해 수여되었다.
+select.msa|4|154	모든 캠페인 미션을 난이도 '어려움'에서\nS랭크로 클리어해 수여되었다.
+select.msa|4|155	모든 캠페인 미션을 난이도 '전문가'에서\nS랭크로 클리어해 수여되었다.
+select.msa|4|156	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|157	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|158	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|159	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|160	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|161	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|162	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|163	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|164	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|165	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|166	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|167	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|168	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|169	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|170	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|171	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|172	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|173	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|174	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|175	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|176	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|177	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|178	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|179	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|180	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|181	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|182	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|183	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|184	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|185	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|186	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|187	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|188	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|189	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|190	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|191	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|192	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|193	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|194	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|195	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|196	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|197	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|198	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|199	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|200	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|201	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|202	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|203	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|204	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|205	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|206	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|207	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|208	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|209	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|210	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|211	왼쪽 스틱으로 곡을 선택합니다.
+select.msa|4|212	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|213	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|214	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|215	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|216	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|217	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|218	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|219	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|220	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|221	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|222	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|223	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|224	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|225	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|226	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|227	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|228	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|229	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|230	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|231	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|232	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|233	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|234	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|235	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|236	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|237	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|238	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|239	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|240	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|241	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|242	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|243	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|244	왼쪽 스틱으로 장면을 선택합니다.
+select.msa|4|247	데이터가 잠겨 있습니다.
+select.msa|4|248	적을 격파해 더 높은 점수를 겨룹니다.\n나타나는 깃발을 쏘면 더 많은 점수를\n얻습니다.
+select.msa|4|249	순수한 도그파이트를 즐기는 스테이지입니다.
+select.msa|4|250	사실성을 중시한 스테이지입니다.\n모든 무장의 탑재 수가 제한됩니다.
+select.msa|4|251	연이어 나타나는 링을 먼저 통과하는 쪽이\n승리합니다.
+select.msa|4|252	두 플레이어가 적 에이스기를\n경쟁하며 격추합니다.
+select.msa|4|253	일부 구역에서는 전파 방해로 레이더가 약해집니다.\n협곡보다 높이 날면 대공 방어망의 공격을 받습니다.
+select.msa|4|254	각자 자기 편대와 함께 싸우는\n대규모 공중전 스테이지입니다.
+select.msa|4|255	대전을 시작합니다.
+select.msa|4|256	플레이어 1의 기체와 특수 병기를 선택합니다.
+select.msa|4|257	플레이어 2의 기체와 특수 병기를 선택합니다.
+select.msa|4|258	플레이어 1의 조작을 설정합니다.
+select.msa|4|259	플레이어 2의 조작을 설정합니다.
+select.msa|4|260	승리에 필요한 점수를\n설정합니다.
+select.msa|4|261	제한 시간을 설정합니다.
+select.msa|4|262	승리 점수를 선택하세요.
+select.msa|4|263	대전 시간을 선택하세요.
+select.msa|4|264	미션 01 / 얼어붙은 하늘의 사냥개\n에이스 스타일: 머서너리
+select.msa|4|265	미션 01 / 얼어붙은 하늘의 사냥개\n에이스 스타일: 솔저
+select.msa|4|266	미션 01 / 얼어붙은 하늘의 사냥개\n에이스 스타일: 나이트
+select.msa|4|267	미션 02 / 171호선 탈환\n에이스 스타일: 머서너리
+select.msa|4|268	미션 02 / 171호선 탈환\n에이스 스타일: 솔저
+select.msa|4|269	미션 02 / 171호선 탈환\n에이스 스타일: 나이트
+select.msa|4|270	미션 03 / 원탁\n상대 에이스: 로트 대
+select.msa|4|271	미션 03 / 원탁\n상대 에이스: 그륀 대
+select.msa|4|272	미션 03 / 원탁\n상대 에이스: 인디고 대
+select.msa|4|273	미션 04 / 전역 공세 작전 계획 4101\n겔니코스 작전
+select.msa|4|274	미션 04 / 전역 공세 작전 계획 4101\n라운드 해머 작전
+select.msa|4|275	미션 04 / 전역 공세 작전 계획 4101\n코스트너 작전
+select.msa|4|276	미션 05 / 창공에 춤추는 희망\n에이스 스타일: 머서너리
+select.msa|4|277	미션 05 / 창공에 춤추는 희망\n에이스 스타일: 솔저
+select.msa|4|278	미션 05 / 창공에 춤추는 희망\n에이스 스타일: 나이트
+select.msa|4|279	미션 06 / 해방의 종소리\n상대 에이스: 겔프 대\n에이스 스타일: 머서너리
+select.msa|4|280	미션 06 / 해방의 종소리\n상대 에이스: 겔프 대\n에이스 스타일: 솔저
+select.msa|4|281	미션 06 / 해방의 종소리\n상대 에이스: 겔프 대\n에이스 스타일: 나이트
+select.msa|4|282	미션 07 / 하드리안 라인 공략\n에이스 스타일: 머서너리
+select.msa|4|283	미션 07 / 하드리안 라인 공략\n에이스 스타일: 솔저
+select.msa|4|284	미션 07 / 하드리안 라인 공략\n에이스 스타일: 나이트
+select.msa|4|285	미션 08 / 공중 회랑\n알파 대
+select.msa|4|286	미션 08 / 공중 회랑\n베타 대
+select.msa|4|287	미션 08 / 공중 회랑\n세타 대
+select.msa|4|288	미션 09 / 거신의 검\n에이스 스타일: 머서너리
+select.msa|4|289	미션 09 / 거신의 검\n에이스 스타일: 솔저
+select.msa|4|290	미션 09 / 거신의 검\n에이스 스타일: 나이트
+select.msa|4|291	미션 10 / B7R 제공전\n상대 에이스: 슈바르체 대
+select.msa|4|292	미션 10 / B7R 제공전\n상대 에이스: 슈네 대
+select.msa|4|293	미션 10 / B7R 제공전\n상대 에이스: 질버 대
+select.msa|4|294	미션 11 / 불길\n에이스 스타일: 머서너리
+select.msa|4|295	미션 11 / 불길\n에이스 스타일: 솔저
+select.msa|4|296	미션 11 / 불길\n에이스 스타일: 나이트
+select.msa|4|297	미션 12 / 임계점\n에이스 스타일: 머서너리
+select.msa|4|298	미션 12 / 임계점\n에이스 스타일: 솔저
+select.msa|4|299	미션 12 / 임계점\n에이스 스타일: 나이트
+select.msa|4|300	미션 13 / 숨어든 땅\n에이스 스타일: 머서너리
+select.msa|4|301	미션 13 / 숨어든 땅\n에이스 스타일: 솔저
+select.msa|4|302	미션 13 / 숨어든 땅\n에이스 스타일: 나이트
+select.msa|4|303	미션 14 / 종국의 서곡\n마스 공격부대
+select.msa|4|304	미션 14 / 종국의 서곡\n머큐리 공격부대
+select.msa|4|305	미션 14 / 종국의 서곡\n주피터 공격부대
+select.msa|4|306	미션 15 / 강철의 거대한 새\n상대 에이스: 에스파다 대\n에이스 스타일: 머서너리
+select.msa|4|307	미션 15 / 강철의 거대한 새\n상대 에이스: 에스파다 대\n에이스 스타일: 솔저
+select.msa|4|308	미션 15 / 강철의 거대한 새\n상대 에이스: 에스파다 대\n에이스 스타일: 나이트
+select.msa|4|309	미션 16 / 원탁의 귀신\n상대 에이스: 소서러 대
+select.msa|4|310	미션 16 / 원탁의 귀신\n상대 에이스: 골트 대
+select.msa|4|311	미션 16 / 원탁의 귀신\n상대 에이스: 위저드 대
+select.msa|4|312	미션 17 / 왕의 계곡\n에이스 스타일: 머서너리
+select.msa|4|313	미션 17 / 왕의 계곡\n에이스 스타일: 솔저
+select.msa|4|314	미션 17 / 왕의 계곡\n에이스 스타일: 나이트
+select.msa|4|315	미션 18 / ZERO\n에이스 스타일: 머서너리
+select.msa|4|316	미션 18 / ZERO\n에이스 스타일: 솔저
+select.msa|4|317	미션 18 / ZERO\n에이스 스타일: 나이트
+select.msa|4|318	미션 SP / 더 건틀릿
+select.msa|4|319	데이터가 잠겨 있습니다.
+select.msa|4|320	다음 미션으로 진행합니다.
+select.msa|4|321	미션에 다시 도전합니다.\n데이터는 미션 시작 전으로 돌아갑니다.
+select.msa|4|322	저장하고 다음 미션으로 진행합니다.
+select.msa|4|323	저장하고 미션을 종료합니다.
+select.msa|4|324	타이틀 화면으로 돌아갑니다.
+select.msa|4|325	다시 도전하시겠습니까?
+select.msa|4|326	캠페인 모드에 SP 새 게임이 추가되었습니다.\n
+select.msa|4|327	캠페인 모드에 자유 미션이 추가되었습니다.
+select.msa|4|328	갤러리에 장면 감상이 추가되었습니다.
+select.msa|4|329	갤러리에 음악 감상이 추가되었습니다.
+select.msa|4|330	난이도 '전문가'가 해금되었습니다.
+select.msa|4|331	난이도 '에이스'가 해금되었습니다.
+select.msa|4|332	자유 미션에 '더 건틀릿'이 추가되었습니다.
+select.msa|4|333	새 기체를 구입할 수 있게 되었습니다.
+select.msa|4|334	에루지아 군사 기록에서 새 기체를\n획득했습니다.
+select.msa|4|335	벨카 군사 기록에서 새 기체를\n획득했습니다.
+select.msa|4|337	모든 기체의 머서너리 색상을 획득했습니다.
+select.msa|4|338	모든 기체의 솔저 색상을 획득했습니다.
+select.msa|4|339	모든 기체의 나이트 색상을 획득했습니다.
+select.msa|4|340	SP 색상이 해금되었습니다.
+select.msa|4|341	새 훈장을 받았습니다.
+select.msa|4|342	축하합니다! 모든 훈장을 획득했습니다.
+select.msa|4|343	어설트 레코드가 갱신되었습니다.
+select.msa|4|344	축하합니다! 어설트 레코드를 완성했습니다.
+select.msa|4|345	모든 것을 초월한 힘은 때로 귀신이 되고,\n때로 신이 된다.\n-볼프강 부흐너-
+select.msa|4|347	왼쪽 스틱으로 롤,\nL2와 R2 버튼으로 요를 조작합니다.
+select.msa|4|348	왼쪽 스틱만으로 롤 없이\n선회합니다.
+select.msa|4|349	일반 조작과 초보자 조작을 전환합니다.
+select.msa|4|350	기체 조작의 일반/반전을\n전환합니다.
+select.msa|4|351	시점 조작의 일반/반전을\n전환합니다.
+select.msa|4|352	진동을 켜거나 끕니다.
+select.msa|4|353	SELECT 버튼과 $ 버튼의 배치를 설정합니다.
+select.msa|4|354	왼쪽 스틱 위: 하강\n왼쪽 스틱 아래: 상승
+select.msa|4|355	왼쪽 스틱 위: 상승\n왼쪽 스틱 아래: 하강
+select.msa|4|356	오른쪽 스틱 위: 위를 봄\n오른쪽 스틱 아래: 아래를 봄
+select.msa|4|357	오른쪽 스틱 위: 아래를 봄\n오른쪽 스틱 아래: 위를 봄
+select.msa|4|358	진동을 켭니다.
+select.msa|4|359	진동을 끕니다.
+select.msa|4|360	SELECT 버튼은 지도,\n$ 버튼은 미사일 전환에 사용합니다.
+select.msa|4|361	$ 버튼을 누르는 세기에 따라 지도가 확대/축소됩니다.
+select.msa|4|362	$ 버튼을 누를 때마다 지도가 확대/축소됩니다.
+select.msa|4|363	요기 지시 표시를 설정합니다.
+select.msa|4|364	HUD 표시를 설정합니다.
+select.msa|4|365	HUD에 표시할 속도와 고도의 단위를 설정합니다.
+select.msa|4|366	방향 버튼을 누르면 지시 목록이 표시됩니다.\n한 번 더 누르면 지시가 결정됩니다.
+select.msa|4|367	방향 버튼을 누르면 바로 지시합니다.\n지시 목록은 표시되지 않습니다.
+select.msa|4|368	HUD를 표시합니다.
+select.msa|4|369	HUD를 숨깁니다.
+select.msa|4|370	기체를 구입합니다.
+select.msa|4|371	기체를 판매합니다.
+select.msa|4|372	특수 병기를 구입합니다.
+select.msa|4|373	특수 병기를 판매합니다.
+select.msa|4|374	구입할 수 있는 기체를 모두 구입했습니다.
+select.msa|4|375	판매할 수 있는 기체를 모두 판매했습니다.
+select.msa|4|376	현재 특수 병기를 구입할 수 있는\n기체가 없습니다.
+select.msa|4|377	현재 특수 병기를 판매할 수 있는\n기체가 없습니다.
+select.msa|4|378	소지금이 부족합니다.
+select.msa|4|379	이 기체를 구입하시겠습니까?
+select.msa|4|380	이 기체의 특수 병기를 구입하시겠습니까?
+select.msa|4|381	이 기체의 특수 병기를\n이미 모두 구입했습니다.
+select.msa|4|382	이 기체를 판매하시겠습니까?
+select.msa|4|383	이 특수 병기를 구입하시겠습니까?
+select.msa|4|384	이 특수 병기를 판매하시겠습니까?
+select.msa|4|385	이 기체의 판매 가능한 특수 병기를\n이미 모두 판매했습니다.
+select.msa|4|386	기체를 선택하세요.
+select.msa|4|387	'타이거 II'로 불리는 경량 전투기. 값이 싸고 비행 성능이\n안정적이어서 다루기 쉽다. 구조가 간단해 정비성이 높으며\n여러 나라의 공군에서 쓰이고 있다.
+select.msa|4|388	단거리 이착륙(STOL)이 가능한 요격기. 가장 큰 특징인\n더블 델타익은 낮은 공기 저항과 저속에서의\n뛰어난 조종성을 함께 실현한다.
+select.msa|4|389	훈련기에서 파생된 공격기로, 대지/대함 공격을 위해\n개발되었다. 구식이라 능력은 최신예기에 못 미치지만,\n작고 짜임새 있는 설계로 파일럿과 정비사의\n신뢰가 두텁다.
+select.msa|4|390	'피시베드'라는 코드명의 소형 단발 전투기.\n전자 장비와 무장 탑재력은 떨어지지만 기동성이 경쾌하고\n무엇보다 값이 싸다.
+select.msa|4|391	'팬텀 II'로 불리는 대형 전투기.\n구식이지만 탑재량과 항속 거리가 뛰어나 공중전은 물론\n대지 공격 임무에서도 충분히 활약할 수 있다.
+select.msa|4|392	일대일 격투전에서 적을 압도하기 위해 개발된 전투기.\n강력한 엔진과 세련된 공력 특성으로 뛰어난 기동성을\n자랑한다. 코드명은 '펄크럼'.
+select.msa|4|393	F-5E를 대폭 개수한 후계기.\n단발 엔진이지만 추력은 60% 늘어났다.\n애칭은 '타이거샤크'.
+select.msa|4|394	'파이팅 팰컨'으로 불리는 전투기.\n작고 가벼운 기체에 강력한 엔진을 실어 공대공과 공대지\n모두에서 균형 잡힌 성능을 발휘한다.
+select.msa|4|395	'호넷'으로 불리는 함재기.\n탑재 기수가 제한된 항공모함 운용을 고려해 공대공과\n공대지 임무를 모두 해내도록 설계된 멀티롤기다.
+select.msa|4|396	적의 포화를 견디는 튼튼한 장갑과 대구경 개틀링포를\n갖춘 공격기. 저속 기동성이 뛰어나 지상의 적을\n압도한다. 애칭은 '썬더볼트 II'.
+select.msa|4|397	고속 접근해 적기를 요격하기 위해 개발된 전투기.\n중/저고도 초음속 비행을 위해 주익 구조를 강화했다.\n속도를 살린 일격이탈에서 진가를 발휘한다.\n코드명은 '폭스하운드'.
+select.msa|4|398	'신기루'라는 뜻의 이름을 가진 저고도 침투용 기체.\n넓은 델타익을 디지털로 제어해 뛰어난 가속력과\n순간적인 선회 성능을 발휘한다.
+select.msa|4|399	'프라울러'로 불리는 전자전기.\n적의 레이더를 교란해 아군을 지킬 뿐 아니라\n대지 공격 능력도 갖추고 있다.
+select.msa|4|400	'플랭커'라는 코드명의 대형 제공 전투기.\n세련된 공력 특성과 강력한 엔진으로 뛰어난 기동성을\n발휘하는, 현대 제공 전투기의 한 정점.
+select.msa|4|401	'이글'로 불리는 대형 제공 전투기.\n최상급 기동성과 무장 탑재량을 갖추었으며\n생존성 또한 매우 높다.
+select.msa|4|402	전진익 덕분에 급선회 능력이 뛰어난 실험기.\n이 형태에서 생기는 불안정한 자세는 첨단 전자 제어로\n극복했다.
+select.msa|4|403	F-14의 레이더와 화기 관제 능력을 강화한 함재 전투기.\n한꺼번에 여러 적기를 상대할 수 있어\n'슈퍼 톰캣'이라는 이름에 걸맞다.
+select.msa|4|404	전설의 괴수 그리핀에서 이름을 딴 멀티롤기.\n값이 싸고 정비성이 높으며 전투, 공격, 정찰을\n모두 해낸다. 임무 적응성과 전투 효율이\n높은 것이 특징이다.
+select.msa|4|405	F-16의 개수형. 더블 델타익으로 가속력과 저속 선회\n성능을 함께 갖췄다. 넓어진 날개 덕분에 무장 탑재량도\n늘어 대지 공격에서 진가를 발휘한다.
+select.msa|4|406	고속 저공 침투 능력과 단거리 이착륙(STOL) 능력을\n함께 갖춘 기체. 생존성과 운용 효과 등 공격기로서의\n종합 성능이 뛰어나다. 애칭은 '토네이도'.
+select.msa|4|407	F-16을 바탕으로 국제 공동 개발된 기체.\n대지/대함 공격에 최적화되어 있으며\n제공 전투에서도 활약할 수 있다.
+select.msa|4|408	본격적인 공중전 능력에 대지 공격 능력을 더한 F-15의\n파생기. 겉모습은 F-15와 거의 같지만 설계가 크게\n변경되었다. 애칭은 '스트라이크 이글'.
+select.msa|4|409	최신 스텔스 기술을 채용한 공격기.\n발견될 가능성을 극한까지 낮춘 대신 기동성과 탑재량은\n떨어진다. 애칭은 '나이트호크'.
+select.msa|4|410	공중전과 대지 공격 능력에 스텔스 성능까지 갖춘\n만능 경량 함재기.\n생산 비용이 낮은 것도 매력이다.
+select.msa|4|411	F/A-18을 개수한 함재 전자전기.\n적의 레이더를 방해해 자신과 요기에 대한 위협을 줄인다.\n적의 거센 공격이 예상되는 작전에서\n진가를 발휘한다.
+select.msa|4|412	카나드와 델타익이 특징인 멀티롤 함재기.\n폭넓은 임무를 해내는 균형 잡힌 기체다.\n이름은 '질풍'을 뜻한다.
+select.msa|4|413	국제 공동 개발된 제공 전투기.\n컴퓨터로 제어되는 조종면 덕분에 초음속과 아음속\n모두에서 '태풍'이라는 이름다운 민첩성을 발휘한다.
+select.msa|4|414	'스트라이크 플랭커'로 불리는 Su-27의 발전기.\n장거리 대지 공격 임무를 고려해 조종석 뒤에\n화장실과 간이 주방까지 갖춘 독특한 기체.
+select.msa|4|415	'블랙 위도우 II'로 불리는 초음속 스텔스 전투기.\n독특한 형태는 레이더 반사와 공기 저항을\n극도로 줄이기 위한 것이다.
+select.msa|4|416	추력편향 노즐과 카나드를 더한 공중전 기동 연구용 실험기.\n시험에서 경이로운 기동성을 증명해\n무장을 갖추고 실전에 투입되었다.
+select.msa|4|417	급선회를 가능하게 하는 전진익이 특징인 전투기.\n떨어지는 안정성을 카나드로 보완해 발군의 공중전 성능을\n실현했다. 애칭은 '베르쿠트'.
+select.msa|4|418	Su-27을 바탕으로 개발된 전천후 다목적 전투기.\n첨단 전자 장비와 추력편향 노즐로 전례 없는\n격투전 능력을 갖췄다. 애칭은 '터미네이터'.
+select.msa|4|419	스텔스 성능과 추력편향 노즐의 뛰어난 선회 성능을 겸비한\n전투기. 모든 상황에서 파일럿의 부담을 줄이도록 설계된\n제공의 왕자 '랩터'다.
+select.msa|4|420	군사 대국 에루지아 항공 기술의 결정체.\n독특한 가변익으로 속도를 가리지 않는 경이로운 기동성과\n스텔스 성능을 함께 갖췄다. 애칭은 '와이번'.
+select.msa|4|421	남벨카 국영 병기 산업창의 실험기를 바탕으로 개발된\n전천후 다목적 전투기. 공격과 방어 모두에서\n다른 모든 기체를 능가한다.
+select.msa|4|422	그룬더 인더스트리의 최신 기술을 담은 최신예기.\n사각이 없는 조종석 시스템으로 공중전에서\n절대적인 우위를 차지한다.
+select.msa|4|423	선택할 수 없습니다.
+select.msa|4|424	유도 장치가 없는 투하형 소형 폭탄.\n착탄 지점 가까이의 지상 목표에\n피해를 준다.
+select.msa|4|425	유도 장치가 없는 투하형 대형 폭탄.\n착탄 지점을 중심으로 넓은 범위의\n지상 목표에 큰 피해를 준다.
+select.msa|4|426	록온한 지상 목표를 향해 유도되며\n떨어지는 폭탄. 폭발 범위는 좁지만\n파괴력이 강하다.
+select.msa|4|427	낙하 중 분열해 무수한 파편을 뿌리는\n무유도 폭탄. 충분한 고도에서 투하하면\n매우 넓은 범위를 제압할 수 있다.
+select.msa|4|428	착탄 지점에 휘발성 연료를 살포해 대폭발을\n일으키는 무유도 폭탄. 매우 넓은 범위의\n지상 목표에 피해를 준다.
+select.msa|4|429	무수한 소형 폭탄을 연속으로 뿌려\n비행 방향을 따라 긴 띠 모양 범위의\n지상 목표에 피해를 준다.
+select.msa|4|430	무유도 투하형 폭탄. 가연물을 살포해\n불태우며, 비행 방향을 따라 띠 모양 범위의\n지상 목표에 피해를 준다.
+select.msa|4|431	로켓 추진 무유도탄을 연속으로 발사하는 병기.\n각 탄두가 착탄 시 폭발해 주변 목표에 피해를 준다.
+select.msa|4|432	록온한 지상 목표 위로 유도되는 비행체에서\n무수한 소형 폭탄을 살포하는 병기.\n띠 모양 범위에 효과적이다.
+select.msa|4|433	공격력이 높고 사거리가 매우 긴\n공대함 미사일. 특히 함선에 절대적인\n위력을 발휘한다.
+select.msa|4|434	사거리가 매우 긴 공대지 미사일.\n넓은 범위의 목표에 피해를 준다.
+select.msa|4|435	최대 4개의 지상 목표를 록온해\n동시에 공격할 수 있는 공대지 미사일.
+select.msa|4|436	사거리가 매우 긴 공대공 미사일.\n최대 4개의 공중 목표를 동시에 공격할 수 있다.
+select.msa|4|437	사거리가 긴 공대공 미사일.\n최대 4개의 공중 목표를 동시에 공격할 수 있다.
+select.msa|4|438	유도 성능이 높고 사거리가 긴 공대공 미사일.\n발사한 뒤에는 화면 중앙의 원 안에\n목표를 계속 잡아 두어야 한다.
+select.msa|4|439	목표가 뒤쪽으로 돌아가도 계속 추적하는\n공대공 미사일. 유도 성능이 높다.
+select.msa|4|440	방해 전파를 내보내 효과 범위 안에 있는\n적의 목표 포착 능력을 일시적으로\n떨어뜨리는 방어용 병기.
+select.msa|4|441	고출력 레이저를 목표에 쏘아 큰 피해를\n주는 병기. 발사와 명중 사이에 시간차가\n없어 피하기 어렵다.
+select.msa|4|442	록온한 목표에 접근하면 터지는 산탄 미사일.\n주변을 휩쓰는 넓은 범위 공격이 가능하다.
+select.msa|4|443	특수 병기를 선택하세요.
+select.msa|4|444	요기의 특수 병기를 선택하세요.
+select.msa|4|445	이 장비로 출격하시겠습니까?
+select.msa|4|446	보급을 마치고 이륙합니다.
+select.msa|4|447	자기 기체의 특수 병기를 교체합니다.
+select.msa|4|448	요기의 특수 병기를 교체합니다.
+select.msa|4|455	저장을 취소하시겠습니까?
+select.msa|4|457	이 파일에 덮어쓰시겠습니까?
+select.msa|4|459	저장 중입니다.
+select.msa|4|460	저장에 실패했습니다.
+select.msa|4|461	저장이 완료되었습니다.
+select.msa|4|468	파일 1에 저장합니다.\n괜찮으시겠습니까?
+select.msa|4|469	파일 2에 저장합니다.\n괜찮으시겠습니까?
+select.msa|4|470	파일 3에 저장합니다.\n괜찮으시겠습니까?
+select.msa|4|474	불러오기를 취소하시겠습니까?
+select.msa|4|475	불러오는 중입니다.
+select.msa|4|476	불러오기에 실패했습니다.
+select.msa|4|477	불러오기가 완료되었습니다.
+select.msa|4|481	불러오는 중입니다.
+select.msa|4|483	불러오기에 실패했습니다.\n그대로 게임을 시작하시겠습니까?
+select.msa|4|484	불러오기가 완료되었습니다.
+select.msa|4|485	저장할 파일을 선택하세요.
+select.msa|4|486	불러올 파일을 선택하세요.
+select.msa|4|487	에이스를 선택하세요.
+select.msa|4|490	95.04.02 크로스보우 작전 - 격추\n\n\n적 부대의 전투 비행을 모의하는 가상적 부대에 소속되어\n있었으나, 전황 악화로 전선에 배치되었다.\n현재는 노스오시아주 하이어라크 공군 기지에서\n지도 교관으로 근무한다.
+select.msa|4|491	95.04.02 크로스보우 작전 - 전사\n\n\n발레 공군 기지 공격 때 행방불명되었다가\n종전 후 산속에서 유해로 발견되었다.\n치과 기록으로 신원이 확인되어 유품과 유해는\n유족에게 돌아갔다.
+select.msa|4|492	95.04.02 크로스보우 작전 - 전사\n\n\n1987년 지원병으로 벨카 공군에 입대.\n벨카군의 우스티오 침공 작전에서 뛰어난 전적을 남겼다.\n발레 공군 기지 공중전에서 기지 소속 용병부대에\n격추되어 전사했다.
+select.msa|4|493	95.04.02 크로스보우 작전 - 격추\n\n\n종전 후 남벨카(현 노스오시아)에 잠복해 옛 벨카군 병사를\n모아 테러 조직 '새벽의 매'를 결성했다.\n오시아 연방을 노린 테러 7건에 관여했으며\n현재도 도주 중이다.
+select.msa|4|494	95.04.02 크로스보우 작전 - 격추\n\n\n전쟁 전 벨카 공군 항공시험반 소속으로\n시험 비행 6000시간의 기록을 보유. 개전 직후 전선으로\n옮겼다. 현재는 오시아 국방공군 기술개발국의\n고문을 맡고 있다.
+select.msa|4|495	95.04.15 로젤라인 작전 - 격추\n\n\n열두 번의 항공 사고를 겪고 생사의 갈림길에\n서면서도 매번 살아 돌아와, 소속 부대에서는\n전설로 통한다.\n퇴역 후 벨카 공국의 수도 딘스마르크에서 살고 있다.
+select.msa|4|496	95.04.15 로젤라인 작전 - 격추\n\n\n전쟁 중 핵 보유 정보를 누설한 혐의로 군사재판에\n회부되었으나 증거 불충분으로 기각되었다.\n종전까지 군에 남았지만 혐의의 여파로 군 경력은\n순탄치 못했다. 전후에는 반전 운동가로 활동한다.
+select.msa|4|497	95.04.15 로젤라인 작전 - 격추\n\n\n종전을 계기로 퇴역해 해양 자원 개발 기술자로서\n벨카 북부의 자원 탐사에 종사한다.\n차세대 연료로 주목받는 메탄 하이드레이트 채굴에\n온 힘을 쏟고 있다.
+select.msa|4|498	95.04.15 로젤라인 작전 - 전사\n\n\n171호선 공중전에서 격추되어 전사했다.\n회수된 기체에서 유해와 함께 아내와 어린 자식에게\n남긴 일기장이 발견되었다. 일기는 전후\n'사랑하는 장미에게 보내는 편지'로 출간되어\n베스트셀러가 되었다.
+select.msa|4|499	95.04.15 로젤라인 작전 - 격추\n\n\n전 안팡 비행교도대 대원으로 개전과 함께\n전선에 배치되었다. 전쟁 중 B7R에서의 병력 운용과\n공중전 전술을 근본적으로 재검토할 것을 제안했다.\n종전 후에는 전투기 손실률을 줄이는 데 힘썼다.
+select.msa|4|500	95.04.20 초커 원 작전 - 격추\n\n\n1995년 B7R 상공에서 격추. 손상된 기체로 착륙에\n성공한 뒤 장교로서 기지 사령관까지 올랐다.\n종전 후 딘스마르크 대학의 역사학 교수가 되어\n강의와 연구에 힘쓰고 있다.
+select.msa|4|501	95.04.20 초커 원 작전 - 전사\n\n\n고등학교를 졸업하자마자 벨카 공군에 입대.\n혹독한 훈련을 거쳐 제2항공사단 제52전투비행대에\n배치되었다.\n우스티오의 초커 원 작전 중 격추되어 전사했다.
+select.msa|4|502	95.04.20 초커 원 작전 - 전사\n\n\n작전 수행 중 격추되어 게벨레산 부근에 추락했다.\n유족회가 유골을 찾아 나섰지만 기체 잔해 외에는\n아무것도 발견되지 않았다.\n유족은 지금도 정부의 공식 발표에\n불만을 제기하고 있다.
+select.msa|4|503	95.04.20 초커 원 작전 - 전사\n\n\n우스티오의 초커 원 작전 중 격추되어 전사.\n직접적인 사인은 탈출 장치 고장에 따른\n전신 타박상으로 추정된다.\n유해는 산속에서 기적적으로 발견되어\n유족에게 돌아갔다.
+select.msa|4|504	95.04.20 초커 원 작전 - 격추\n\n\n종전과 함께 제대해 군 출신자들을 모아\n민간 조사 회사를 설립했다.\n정보에 따르면 업무 내용에 수상한 점은 없으며,\n오토 하버를 비롯한 사원들의 위험도도\n낮은 것으로 추정된다.
+select.msa|4|505	95.04.20 초커 원 작전 - 격추\n\n\n전장을 읽어 내는 안목으로 '녹색 올빼미'라 불렸다.\nB7R에서 우스티오 용병부대와 교전하다 격추되었다.\n퇴역 후 예전에 살던 고향으로 돌아가\n지금도 그곳에 살고 있다.
+select.msa|4|506	95.04.20 초커 원 작전 - 격추\n\n\n벨카 전쟁이 끝난 뒤 실종되었다.\n\n현재 압제 아래 놓인 동부 소국의 해방 의용병으로\n활동한다는 정보가 있으나 자세한 것은 불명이다.
+select.msa|4|507	95.04.20 초커 원 작전 - 전사\n\n\n벨카 공군 사관학교를 수석으로 졸업하고 공군에 입대.\n개전 전부터 소속된 제10항공사단 제8전투비행대에서\n첫 실전을 치렀으며, 23번째 출격에서 격추되었다.
+select.msa|4|508	95.04.20 초커 원 작전 - 전사\n\n\n벨카 공군에 시험 조종사로 채용되어\n보기 드문 비행 기술로 두각을 나타냈다.\n개전 직전 전선 부대로 정식 이동했으나\n몇 달 뒤 전사했다. 유해는 수습되지 않았다.
+select.msa|4|509	95.04.20 초커 원 작전 - 전사\n\n\nB7R 남부에서 큰 전과를 올린 그라우팔케 대의\n1번기 파일럿. 1992년 제5항공사단에서\n제3항공사단으로 옮겼으며, 대지 공격에서는\n벨카 공군에서도 최상위권 성적을 남겼다.
+select.msa|4|510	95.04.20 초커 원 작전 - 전사\n\n\n그라우팔케 대의 2번기 파일럿.\n대장 아르네 바벨과는 제5항공사단 시절부터\n알고 지낸 사이다. B7R 남부에서 전과를 올린\n베테랑이었으나 가름 대에게 격추되어 전사했다.
+select.msa|4|511	95.04.20 초커 원 작전 - 격추\n\n\nB7R 공중전에서 용병부대와 맞닥뜨려 격추되었다.\n의식 불명 상태로 병원에 실려 갔으나 목숨을 건졌다.\n현재는 가업을 물려받아 바쁜 나날을 보내고 있다.
+select.msa|4|512	95.04.20 초커 원 작전 - 격추\n\n\n종전 후 언어학자이자 사상가로 성공했다.\n거침없는 발언으로 한때 공안 당국의\n감시를 받기도 했다. '인지언어학 이론',\n'싸우지 않는 전사' 등 저서가 많다.
+select.msa|4|513	95.04.20 초커 원 작전 - 격추\n\n\n종전 후 오시아로 이주해 항공우주국에 발탁되어\n우주 비행 훈련을 받았다.\n이듬해 '리버티 7 계획'에 참가해 72시간 52분의\n연속 우주 비행 기록을 세웠다.
+select.msa|4|514	95.04.20 초커 원 작전 - 격추\n\n\n종전 후 국제 아동 기금 단체의 직원으로\n세계 각국을 방문했다.\n\n재해 지원을 위해 찾은 마을에서 민족해방전선\n게릴라와의 총격전에 휘말려 숨졌다.
+select.msa|4|515	95.04.20 초커 원 작전 - 격추\n\n\n옛 벨카군 병사들의 테러 조직 '새벽의 매'에\n가담한 것으로 보인다.\n\n공개된 '뮐러 신탁은행 습격 사건'의 범행 성명\n영상에서 하인으로 보이는 인물이 확인되었다.
+select.msa|4|516	95.04.24 라운드 해머 작전 - 전사\n\n\n벨카 공군 사관학교를 졸업하고 공군에 입대.\n전쟁 중 푸투로 운하 지상 시설의 방어를 맡았다.\n격추될 때까지의 전과는 오빠 프레디 슈타르케와 함께\n높이 평가받았다.
+select.msa|4|517	95.04.24 라운드 해머 작전 - 전사\n\n\n푸투로 운하의 제공을 맡은 가벨 대의 1번기 파일럿.\n가벨 대는 샤칼 대, 포스틀러 대와 함께\n'푸투로의 바람'이라 불리며 각지에서 제공의 핵심이\n되었다. 라운드 해머 작전 중 전사했다.
+select.msa|4|518	95.04.24 라운드 해머 작전 - 전사\n\n\n1940년대 벨카 공군의 톱 에이스 요나스 슈타르케의\n손자. 공군 사관학교를 우수한 성적으로 졸업하고\n푸투로 운하에서 함대를 지키는 가벨 대의\n2번기를 몰았다. 라운드 해머 작전에서 전사했다.
+select.msa|4|519	95.04.24 라운드 해머 작전 - 전사\n\n\n벨카 해군 소속. 1990년부터 1995년까지\n해군의 톱 에이스였다. 푸투로 운하 공략전에서\n가름 대를 요격하라는 임무를 받고 항공모함\n뇨르드에서 긴급 발진했으나 격추되었다.
+select.msa|4|520	95.04.24 겔니코스 작전 - 격추\n\n\n전시 민간인 인권 침해 혐의로 체포되었다.\n\n국제군사재판에서 금고 136년과 전 재산 몰수형을\n선고받았다. 어떤 사면을 받더라도 생전에\n석방될 가능성은 없다.
+select.msa|4|521	95.04.24 겔니코스 작전 - 격추\n\n\n종전 후 퇴역해 귀국. 귀환병 보호 제도의 도움으로\n딘스마르크 대학에 입학해 경제학을 전공했다.\n현재는 수덴토르에 있는 대형 민간 기업에 다닌다.
+select.msa|4|522	95.04.24 겔니코스 작전 - 전사\n\n\n1988년 벨카 공군에서 퇴역한 뒤 용병이 되어\n세계 각지의 전장을 떠돌았으나, 벨카 전쟁 개전을\n계기로 공군에 복귀했다.\n푸투로 운하에서 피탄되어 전사했다.
+select.msa|4|523	95.04.24 겔니코스 작전 - 격추\n\n\n벨카 전쟁에서 첫 실전을 치르고\n우스티오 전선에서 두각을 나타냈다. 젊은 나이에\n제9항공사단에서 최고의 전과를 올렸다.\n현재는 형 오토 하버의 통신 회사\n타운젠트사에서 일한다.
+select.msa|4|524	95.04.24 코스트너 작전 - 격추\n\n\n푸투로 운하 공략전에서 오시아 함대 폭격을 맡았다.\n호위기의 빈틈을 노려 폭격을 시도했으나\n가름 대에게 격추되었다. 종전 후 자동차 판매원이\n되어 평범한 시민으로 살아가고 있다.
+select.msa|4|525	95.04.24 코스트너 작전 - 격추\n\n\n푸투로 운하 공중전에서 격추되어 연합군의 포로가 되었다.\n종전 후 BC급 전쟁 범죄 혐의로 기소되었으나\n원고 측 증언이 모호해 무죄가 되었다.\n현재는 사핀 왕국에 영주하고 있다.
+select.msa|4|526	95.04.24 코스트너 작전 - 격추\n\n\n연합군이 '선풍'이라 부르며 두려워한\n포스틀러 대의 1번기 파일럿.\n\n포스틀러 대의 연계 공격은 각지에서 연합군의\n큰 위협이 되었다. 현재 벨카 공국에서\n운송 회사를 경영한다.
+select.msa|4|527	95.04.24 코스트너 작전 - 격추\n\n\n연합군이 '선풍'이라 부르며 두려워한\n포스틀러 대의 2번기 파일럿.\n\n종전 후 친족과 함께 운송 회사를 차렸으며\n지금은 북벨카 최대의 운송 회사로 성장했다.
+select.msa|4|528	95.05.12 바시티 작전 - 격추\n\n\n솔리스 오르투스 공중전에서 격추되었다.\n2003년 오시아 정보수사국이 그를 발견했다.\n기억 장애가 있어 시니그라드에서 은둔 생활을\n해 온 것으로 보인다. 현재는 친족과 함께 산다.
+select.msa|4|529	95.05.12 바시티 작전 - 격추\n\n\n'철인'이라는 별명을 가진 그는 바시티 작전에서\n피탄되어 복부에 중상을 입고도 한 달 만에\n전선에 복귀했다.\n현재는 벨카 공국의 수도 딘스마르크에서\n음식점을 운영한다.
+select.msa|4|530	95.05.12 바시티 작전 - 행방불명\n\n\n기록 없음
+select.msa|4|531	95.05.12 바시티 작전 - 격추\n\n\n제9항공사단 제17전투비행대 소속.\n1996년 벨카 공군에서 퇴역했다.\n\n현재는 중립국 산살바시온으로 이주해 바닷가에서\n작은 호텔을 운영하며 전쟁과 무관하게 살고 있다.
+select.msa|4|532	95.05.12 바시티 작전 - 격추\n\n\n전쟁 중 벨카의 극우 정당에 몸담았으며\n정전을 경계로 모습을 감췄다.\n현재도 행방을 수사하고 있다.\n추기: 97/05 테러 조직 '새벽의 매'에\n소속되어 있다는 익명의 제보가 있음.
+select.msa|4|533	95.05.12 바시티 작전 - 격추\n\n\n제12항공사단의 톱 에이스. 수많은 분쟁 지역에서\n전과를 올리면서 한 번도 피탄되지 않아\n'백조'라 불렸다. 종전 후 제대했으며\n현재는 작은 나라의 용병부대에서\n쿠데타 진압 임무를 맡고 있다.
+select.msa|4|534	95.05.13 콘스탄틴 작전 - 격추\n\n\n수도 해방을 저지하라는 임무를 받고\n디렉투스로 향하던 중 우스티오 용병부대와 교전해\n격추되었다.\n전후 디렉투스에서 결혼했으며 현재는 작가로 활동한다.
+select.msa|4|535	95.05.13 콘스탄틴 작전 - 전사\n\n\n벨카 남부 방어선 하드리안 라인에서\n요격부대의 대장을 맡았다.\n\n특수 기동을 구사하는 공중전 전술을 무기로\n남부 전선의 핵심으로서 각지에서 활약했다.
+select.msa|4|536	95.05.13 콘스탄틴 작전 - 격추\n\n\n제7사관학교를 수석으로 졸업한 물리학도.\n우주항법 연구팀에 지원했으나 받아들여지지 않았다.\n전후 에루지아로 이주해 유지아 공과대학에서\n물리학 박사 학위를 받았으며, 스톤헨지의\n개발과 운용에 참여했다.
+select.msa|4|537	95.05.13 콘스탄틴 작전 - 격추\n\n\n제12항공사단 제29전투비행대 대장.\n오시아 연방 웨슨 주변의 견고한 레이더 방공망을\n단 4분 만에 무너뜨린 기록을 가지고 있다.\n전후 벨카에서 통신공학을 연구하고 있다.
+select.msa|4|538	95.05.13 콘스탄틴 작전 - 격추\n\n\n전쟁 중 벨카 정부에 대한 반역죄로\n체포되어 유죄 판결을 받았다.\n\n전후 연합군의 조사로 무고함이 밝혀져 누명을 벗었다.\n현재는 우스티오의 경비 회사에서 일한다.
+select.msa|4|539	95.05.13 콘스탄틴 작전 - 전사\n\n\n적의 조종석을 노려 쏘는 전법 때문에\n'단두대'라 불렸다. 디렉투스 상공에서 피탄되어\n탈출한 뒤 총에 맞아 숨졌다.
+select.msa|4|540	95.05.17 헬바운드 작전 - 전사\n\n\n슈푸크 대의 대장으로 하드리안 라인을 지켰다.\n\n야간 전투의 전문가인 그의 부대는 밤새 전선을 지키는\n철의 장막을 이루었다.\n글라티상 전투에서 격추되어 전사했다.
+select.msa|4|541	95.05.17 헬바운드 작전 - 격추\n\n\n벨카 공군의 공식 명부에는 그의 이름이 없다.\n옛 부대원들의 증언으로 미루어 공식 기록이\n조작되었을 가능성이 높다.\n매우 위험한 인물로 간주되어 행방을 수사 중이다.
+select.msa|4|542	95.05.17 헬바운드 작전 - 격추\n\n\n가름 대에게 격추되어 중상을 입고 종전까지\n전선에 나서지 못했다. 정전 직후 샤이네 기지에서\n기체를 훔쳐 달아났으나 연합군에게 격추되었다.\n다른 나라로 망명하려 했던 것으로 추측된다.
+select.msa|4|543	95.05.17 헬바운드 작전 - 격추\n\n\n알브레히트 제국 기사단의 후예.\n폐허가 된 요새 글라티상의 에어리어 가든을 지켰다.\n현재는 딘스마르크에서 민간인과 결혼해\n두 아이의 어머니가 되었다.
+select.msa|4|544	95.05.17 헬바운드 작전 - 격추\n\n\n제7항공사단 제65전투비행대 대장.\n사핀 해군 제3함대를 괴멸시킨 공적을 인정받았다.\n그의 기술은 벨카 전쟁에서 대함 전력의 초석이 되었다.\n헬바운드 작전 중 격추되었다.
+select.msa|4|545	95.05.19 알파 작전 - 격추\n\n\n샤이네 평원에서 격추되었다. 전후 화가로 전향해\n1999년 전쟁의 참혹함과 평화의 존귀함을 주제로 한\n그림 '귀신'을 발표했다.\n이 작품은 시니그라드 예술제에서 극찬받았다.
+select.msa|4|546	95.05.19 알파 작전 - 격추\n\n\n샤이네 평원에서 격추되었다. 목숨은 건졌으나\n후유증으로 시력에 문제가 생겨 퇴역했다.\n현재는 자택에서 요양하며 공군 복귀를 꿈꾸며\n재활을 이어 가고 있다.
+select.msa|4|547	95.05.19 알파 작전 - 전사\n\n\n대대로 뛰어난 군인을 배출한 루트비히 가문의 후예.\n샤이네 평원 공중전에서 격추되어 전사했다.\n루트비히 가문의 선조는 토템헴의 전설에도 이름이 남아\n있으며, 그 또한 벨카 왕조의 기사였다.
+select.msa|4|548	95.05.19 베타 작전 - 격추\n\n\n수많은 기종을 다룬 경험이 있으며\n벨카 공군 안에서도 실력으로 이름을 떨쳤다.\n전후 사핀 왕국으로 이주해 현재는 곡예비행사로서\n각종 대회에 출전하고 있다.
+select.msa|4|549	95.05.19 베타 작전 - 전사\n\n\n엑스칼리버 방어를 위해 여러 부대를 모아 임시로 편성한\n제5항공사단 제32전투비행대에 배치되었다.\n대장을 맡은 그는 부대를 단숨에 공군 방어의 핵심으로\n키워 냈다. 베타 작전 중 전사했다.
+select.msa|4|550	95.05.19 베타 작전 - 격추\n\n\n대대로 뛰어난 군인을 배출한 루트비히 가문의 일원.\n전후 전쟁 범죄 혐의로 체포되었다.\n형기를 마치고 석방되었으나 갈 곳이 없어\n떠돌이가 되었다.
+select.msa|4|551	95.05.19 세타 작전 - 격추\n\n\n전후 퇴역해 자전거 배달원, 접시닦이, 택시 기사 등\n여러 직업을 전전했다.\n이윽고 동네 술집의 경비원 자리를 얻어\n평범한 시민으로 살아가고 있다.
+select.msa|4|552	95.05.19 세타 작전 - 행방불명\n\n\n기록 없음
+select.msa|4|553	95.05.19 세타 작전 - 격추\n\n\n거액의 기부로 정권의 비호를 받았으나\n종전과 함께 정권이 바뀌면서 7대를 이어 온\n루트비히 가문은 몰락했다. 게르하르트는\n남쪽의 작은 나라로 달아난 뒤 병으로 숨졌다.
+select.msa|4|554	95.05.23 저지먼트 작전 - 전사\n\n\n대대로 군인을 지낸 가문에서 벨카군 지휘관의\n아들로 태어났다. 장교 후보생으로 앞날이\n정해진 듯했으나 벨카 중남부에서 격추되어\n생을 마감했다.
+select.msa|4|555	95.05.23 저지먼트 작전 - 격추\n\n\n1988년 벨카 공군에 입대. 전쟁 중 언제나\n최전선에 몸을 두었다.\n\n특별히 꼽을 만한 공적은 없으나 애국심과 책임감으로\n부대 안에서 깊은 존경을 받았다.
+select.msa|4|556	95.05.23 저지먼트 작전 - 격추\n\n\n1991년 시험 조종사에서 제160특수작전항공대로\n옮겼다.\n\n어떤 기체든 능숙하게 다루며 수많은 특수 작전에\n참가했다. 격추된 것은 단 한 번뿐이다.
+select.msa|4|557	95.05.23 저지먼트 작전 - 전사\n\n\n스무 살부터 용병으로 세계 각지의 분쟁에서 싸우다\n귀국해 공군에 정식 입대했다.\n용병 시절에 쌓은 폭넓은 인맥으로 많은 이들의 존경을\n받았다. 길베르토산맥 게라르헤산 기슭의\n고향에 묻혔다.
+select.msa|4|558	95.05.23 저지먼트 작전 - 격추\n\n\n적 레이더 교란에 능한 ECM 전문가.\n전후 하르트비히 브레머와 함께 오시아 기술부에\n초빙되었다.\n현재 적 방공망 대책 분야의 연구자로 활약하고 있다.
+select.msa|4|559	95.05.29 배틀액스 작전 - 행방불명\n\n\n제13야간전투항공사단 제6전투비행대 소속.\n전쟁 중 '도망자 사냥꾼'이라 불리며 아군조차\n두려워했다. 전후 전범 재판을 피해 달아났다.\n오시아에 산다는 정보가 있으나 진위는 불명이다.
+select.msa|4|560	95.05.28 배틀액스 작전 - 전사\n\n\n제13야간전투항공사단 제6전투비행대 소속.\n야간전투항공사단의 실체는 탈영병을 암살하기 위한\n부대였다. 부대에 대해 알려진 정보는\n거의 없으며 조사가 계속되고 있다.
+select.msa|4|561	95.05.28 배틀액스 작전 - 전사\n\n\n제13야간전투항공사단 제6전투비행대 소속.\n격추되었으나 사망은 확인되지 않았다.\n전후 국외로 달아났다는 소문이 있지만\n공식 기록이 크게 훼손되어 행방을 확인하기는\n어려울 것으로 보인다.
+select.msa|4|562	95.05.28 배틀액스 작전 - 전사\n\n\n제13야간전투항공사단 제6전투비행대 소속.\n이 파일럿의 개인 정보는 모두 지워졌다.\n야간전투항공사단은 탈영병 제거 외에\n다른 임무도 맡았던 것으로 보이나\n자세한 것은 알 수 없다.
+select.msa|4|563	95.05.28 배틀액스 작전 - 격추\n\n\n제13야간전투항공사단 제6전투비행대 소속.\n현재 오미크론 일렉트로의 최고 경영진이다.\n전후 신분을 바꿨으며 정체가 프리드리히 겔렌이라는\n설이 있으나, 증거가 부족해 확인할 수 없다.
+select.msa|4|564	95.05.28 배틀액스 작전 - 전사\n\n\n제13야간전투항공사단 제6전투비행대 소속.\n\n이 부대에 대한 조사는 계속되고 있다.\n야간전투항공사단의 기록은 벨카의 패색이\n짙어졌을 때 모두 폐기되었다.
+select.msa|4|565	95.05.28 배틀액스 작전 - 전사\n\n\n제13야간전투항공사단 제6전투비행대 소속이라는 것 외에\n모든 정보가 지워졌다.\n입대할 때 제출한 이름, 나이, 호적 기록도 의심스러워\n부대와 함께 조사가 계속되고 있다.
+select.msa|4|566	95.05.28 배틀액스 작전 - 전사\n\n\n제13야간전투항공사단 제6전투비행대 소속.\n사망은 확인되지 않았다.\n벨카의 공문서가 폐기되어 실존 여부조차\n확인할 수 없다. 살아 있다면 매우 위험한 인물이다.
+select.msa|4|567	95.05.29 배틀액스 작전 - 행방불명\n\n\n벨카 귀족 가문의 장남으로 부흐너의 이름을 이었다.\n명령 위반으로 슈바르체 대의 공격을 받았다.\n도주하던 중 가름 대와 맞닥뜨려 격추되었다.\n발견된 것은 기체의 잔해뿐이며\n행방은 알 수 없다.
+select.msa|4|568	95.05.28 배틀액스 작전 - 행방불명\n\n\n벨카군의 기록에는 츠바이크에 대한 정보가 없다.\n문서를 폐기한 흔적도 없어 특수한 사정이\n있었던 것으로 의심된다.\n추가 조사에서도 성과는 없었다.
+select.msa|4|569	95.05.28 배틀액스 작전 - 격추\n\n\n제3항공사단에서 가장 활약했다는 제13전투비행대의 대장.\n이 부대는 라르트당의 영향을 크게 받은 것으로\n알려져 있다. 그는 사자 명예 훈장을 일곱 번 받은\n톱 에이스로 이름을 떨쳤다.
+select.msa|4|570	95.05.28 배틀액스 작전 - 격추\n\n\n그라우베스페 대의 2번기 파일럿.\n1992년 창설 때부터 부대에 몸담았다.\n\n그라우베스페 대는 서부 전선에서 많은 오시아 방공기를\n격추했으며, 그 자신도 21기를 격추했다.
+select.msa|4|571	95.05.28 배틀액스 작전 - 전사\n\n\n그라우베스페 대의 3번기 파일럿.\n기체도 유해도 수습되지 않았다. B7R 전투에서만\n100기가 넘는 기체가 격추되었으며,\n지형 때문에 대부분 회수되지 못했다.
+select.msa|4|572	95.05.28 배틀액스 작전 - 전사\n\n\n그라우베스페 대의 4번기 파일럿.\n\n선두기가 적의 주의를 끄는 사이 후방의 츠비게기가\n공격하는 '그라우베스페 전술'은\n지금도 벨카 공군에서 쓰이고 있다.
+select.msa|4|573	95.05.28 배틀액스 작전 - 격추\n\n\n벨카 제6항공사단 제4전투비행대 대장.\n\nB7R 전투에서 개인적인 의도로 편대를 이탈했다가\n가름 대와 맞닥뜨려 격추되었다.\n이후 오시아 공군에 입대했다.
+select.msa|4|574	95.05.28 배틀액스 작전 - 격추\n\n\n1980년대에 벨카 공군 입대. 우스티오 국경 부근에서\n용병부대와 맞닥뜨려 격추되었다.\n황야를 헤맨 끝에 기적적으로 아군 진영에 돌아왔다.\n현재는 오시아령의 민간 조종사 양성 학교에서\n교관으로 일한다.
+select.msa|4|575	95.05.28 배틀액스 작전 - 전사\n\n\n제22항공사단 제4전투비행대 소속. 격추되어 전사했다.\nB7R에서 기체와 유해가 수습되었다.\n추락 때 연료에 불이 붙어 폭발한 탓에\n기체는 일부만 회수되었다.
+select.msa|4|576	95.05.28 배틀액스 작전 - 격추\n\n\n보르덴호 상공에서 연합군 폭격기를 추격하던 중\n소속 불명 전투기의 습격을 받았다.\n공격은 피했지만 불시착했고 기체는 불길에 휩싸였다.\n다시 출격할 기회를 얻지 못한 채 전쟁이 끝났다.
+select.msa|4|577	95.05.28 배틀액스 작전 - 전사\n\n\n슈네 대가 해산된 뒤 여러 부대의 잔존 병력을 모아\n자신의 부대를 만들었다.\n\n제901전투비행대라 불린 이 부대는 전쟁 막바지까지\n활동했으나, 그는 종전 직전 격추되어 전사했다.
+select.msa|4|578	95.05.28 배틀액스 작전 - 격추\n\n\n소프트킬 방식의 레이더 교란 시스템 개발에 뛰어나\n종전 후 오시아 기술부에 초빙되었다.\n더욱 정교한 레이더 대항책을 개발하기 위해\n지금도 밤낮없이 일하고 있다.
+select.msa|4|579	95.05.28 배틀액스 작전 - 전사\n\n\n전쟁 중 특수한 네트워크 통신 시스템을 제안하고 시험했다.\n조기 정전으로 실전에는 쓰이지 못했지만\n승전국에 의해 보급되었다.\n지금은 각국이 이 기술을 개발하고 있다.
+select.msa|4|580	95.05.28 배틀액스 작전 - 전사\n\n\n그라우카터 대의 대장. 남부 방어 전선에서 싸우며\n겔프 대에 버금가는 공격 기록을 남겼다.\n정예 제3항공사단에는 미치지 못하지만\n충분히 인상적인 전과다.
+select.msa|4|581	95.05.28 배틀액스 작전 - 전사\n\n\n그라우카터 대의 대원. 추천을 받아\n한노 엥케의 부대로 옮겼다.\n하레부르크 점령 때 남부 전선에서 대장을 뛰어넘는\n전적을 남겼다. B7R에서 격추되어 전사했다.
+select.msa|4|582	95.05.28 배틀액스 작전 - 격추\n\n\n벨카 공군 제6항공사단 제5전투비행대 소속.\n\n켈러만 교실 출신으로, 신인 시절에 이미 B7R에서\n연합군기 25기를 격추했다.\n전후 유크토바니아 공군에 입대했다.
+select.msa|4|583	95.05.28 배틀액스 작전 - 격추\n\n\n1970년대에 벨카 공군에 입대해 '은빛 독수리'로\n이름을 떨쳤다. 1990년대에 퇴역했으나 벨카 전쟁이\n일어나자 복귀했다. 1995년 5월 28일 격추된 뒤\n다시 퇴역해 외딴 시골에서 조용히\n여생을 보내고 있다.
+select.msa|4|584	95.05.28 배틀액스 작전 - 격추\n\n\nB7R에서 격추되고도 기적적으로 살아남았으나\n우스티오 영내에 떨어져 포로가 되었다.\n종전까지 데셀섬 수용소에서 지냈다. 전후 풀려나\n벨카로 돌아가 평범한 시민으로 살고 있다.
+select.msa|4|585	95.05.28 배틀액스 작전 - 전사\n\n\nB7R에서 격추. 기체는 주변 산에 충돌해 폭발하며\n크게 부서졌다.\n어렵게 찾아낸 기체 번호로 겨우 신원을 확인했다.\n유해는 고국의 유족에게 보내졌다.
+select.msa|4|586	95.05.28 배틀액스 작전 - 행방불명\n\n\nB7R에서 작전 중 행방불명된 것으로 기록되어 있다.\n마지막 교신에서 공격 상황을 보고했으나\n잡음이 심해 자세한 분석은 불가능했다.\n수색은 이루어지지 않았다.
+select.msa|4|587	95.05.28 배틀액스 작전 - 전사\n\n\n사관학교를 최우수 성적으로 졸업한 타고난 파일럿.\n벨카 전쟁에서 백 번 넘게 출격했다.\n유언에 따라 유산은 전쟁고아 기금에 기부되었다.
+select.msa|4|588	95.05.28 배틀액스 작전 - 격추\n\n\n1992년 해군에서 제3항공사단 제19전투비행대로\n옮겼다.\n\n가름 대에게 격추된 뒤 라르트당의 정치 활동가가\n되었으나, 1996년 발데마르 라르트가 실각하자\n자취를 감췄다.
+select.msa|4|589	95.05.28 배틀액스 작전 - 전사\n\n\n벨카 해군 소속. 그라우오르카 대의 2번기를 몰았다.\n\n해군 시절 헤어초크 대장과 함께 해상 제공권을 지켰다.\nB7R 전투에서 가름 대에게 격추되어 전사했다.
+select.msa|4|590	95.05.28 배틀액스 작전 - 격추\n\n\n전쟁 전에는 해군이었으나 전쟁이 이어지면서 공군으로\n옮겼다. B7R에서 격추되어 연합군의 포로가 되었다.\n1996년 아르캄 형무소에서 처음 탈옥했으며,\n그 뒤로도 네 번 더 탈옥한 기록이 있다.
+select.msa|4|591	95.05.28 배틀액스 작전 - 격추\n\n\n기록 없음
+select.msa|4|592	95.06.01 캐니벌 작전 - 전사\n\n\n적의 수송로와 통상로를 노리는 부대의 일원.\n호프눙에서 요격 임무 중 우스티오 용병에게\n격추되어 전사했다.\n
+select.msa|4|593	95.06.01 캐니벌 작전 - 격추\n\n\n부대 해산을 계기로 퇴역해 딘스마르크시의 경찰관이\n되었다. 도주한 전범과 정부 관계자의 검거를\n돕고 있으며, 지금까지 12명을 붙잡았다.
+select.msa|4|594	95.06.01 캐니벌 작전 - 격추\n\n\n격추되면서 중상을 입어 병원에서 정전을 맞았다.\n퇴원한 뒤 퇴역 군인의 사회 복귀를 돕는\n비정부 기구의 대표가 되었다.\n이 단체는 현재 전 세계에 지부를 두고 있다.
+select.msa|4|595	95.06.01 캐니벌 작전 - 행방불명\n\n\n호프눙 전투에서 격추된 뒤 연락이 끊겼다.\n벨카 화물선에 구조되었다는 보고가 있으나\n선장은 이를 부인하고 있다.\n추기: 1996년 1월 약혼자의 실종 신고 접수.
+select.msa|4|596	95.06.01 캐니벌 작전 - 전사\n\n\n유크토바니아 이민자로 벨카 공군에 입대했다.\n수많은 격전을 치르고 대위까지 진급했다.\n전적에 비해 계급이 낮은 것은 극단적 민족주의를\n내세운 라르트당의 영향으로 보인다.
+select.msa|4|597	95.06.06 래비지 작전 - 전사\n\n\n1993년 입대. 작은 체구와 앳된 얼굴 때문에\n'슈파츠(참새)'라 불렸다. 사관학교를 차석으로 졸업한\n엘리트였다. 격추 직후 탈출한 것은 확인되었으나\n소식이 끊겨 1996년 전사로 인정되었다.
+select.msa|4|598	95.06.06 래비지 작전 - 전사\n\n\n벨카 공군 링크스 대의 대장.\n육군 보병에서 시작해 자기 힘으로 올라온 인물이다.\n별명 '링크스(스라소니)'는 육군 시절에 얻었다.\n래비지 작전 중 가름 대에게 격추되어 전사했다.
+select.msa|4|599	95.06.06 래비지 작전 - 격추\n\n\n링크스 대의 2번기를 몬 벨카 공군의 여성 파일럿.\nV2 폭심지 부근에서 탈출해 기적적으로 살아남았다.\n1997년에 퇴역했으며 현재는 벨카의\n그라티아 고등학교에서 교편을 잡고 있다.
+select.msa|4|600	95.06.06 래비지 작전 - 전사\n\n\n래비지 작전 이후 소식이 끊겼다.\n마지막 교신 기록에는 핵 폭심지에서 벗어나려던\n모습이 남아 있다.\n정전 직후 공식적으로 전사로 인정되었다.
+select.msa|4|601	95.06.06 래비지 작전 - 전사\n\n\n벨카 공군 톱 에이스 가운데 한 명.\n'트롬베(회오리)'라 불리며 서부 전선에서 싸웠다.\n\n요격 임무를 받고 곧바로 발트라이히산맥으로\n향했으나 가름 대에게 격추되어 전사했다.
+select.msa|4|602	95.06.13 스톤 에이지 작전 - 격추\n\n\n1995년 6월 13일, 시름산 부근에서 격추되었다.\n이때 입은 부상으로 전선에서 물러났다.\n현재 노스오시아 에델부르크에서 친척과 함께\n살고 있다.
+select.msa|4|603	95.06.13 스톤 에이지 작전 - 격추\n\n\n항복 후 오시아에 전범으로 붙잡혀 8년간 복역했다.\n\n석방된 뒤 벨카로 돌아가 옛 군 관계자와의 연을\n모두 끊고 민간인으로 살아가고 있다.
+select.msa|4|604	95.06.13 스톤 에이지 작전 - 행방불명\n\n\n저지먼트 작전 중 고장을 보고하고 편대를 이탈한 뒤\n연락이 끊겼다. 이후 예링 광산 부근에 갑자기\n나타나 연합군기 2기를 격추했다.\n스톤 에이지 작전에서 격추가 확인되었으나\n그 뒤로 행방불명이다.
+select.msa|4|605	95.06.13 스톤 에이지 작전 - 격추\n\n\n벨카가 무너진 뒤 오시아로 달아났으며\n검문 중 경찰관을 쏘고 도주했다.\n\n현장에 남은 음료수 캔에서 라이카우프의 지문과\nDNA가 검출되었다. 현재 도주 중이다.
+select.msa|4|606	95.06.13 스톤 에이지 작전 - 전사\n\n\n초계를 맡아 연합군의 움직임을 계속 보고했다.\n격추된 기체의 기록에서 안톤 쿱첸코와 주고받은\n수많은 교신이 발견되었다.\n이로써 쿱첸코가 쿠데타의 주모자일 가능성이\n높은 것으로 판단되었다.
+select.msa|4|607	95.06.20 마스 작전 - 전사\n\n\n벨카 전쟁 말기 서부 전선에서 활약했다.\n대지 전투에 뛰어났으며 밀로 작전에서\n7기를 격추한 공적을 인정받았다.\n벨카가 항복한 다음 날 안팡 앞바다에서 전사했다.
+select.msa|4|608	95.06.20 마스 작전 - 격추\n\n\n전쟁 중 우스티오 용병 장교 가운데 이름과 성이 모두\n같은 인물의 기록이 있으나, 베버 본인인지는\n분명하지 않다.\n경력을 밝히려면 추가 조사가 필요하다.
+select.msa|4|609	95.06.20 마스 작전 - 전사\n\n\n수많은 엘리트 파일럿을 길러 낸 켈러만 교실 출신.\n벨카가 항복한 뒤에도 무장 해제에 응하지 않고\n반란군을 조직했다.\n용병에게 격추되어 전사했다.
+select.msa|4|610	95.06.20 마스 작전 - 격추\n\n\n전후 벨카 공군의 교관이 되었다.\n심폐 기능이 남달리 강해, 인간의 한계인 9G를 넘어\n10G를 견뎌 낸 기록을 가지고 있다.\n이 엄청난 중력을 받는 선회는 '크라니히 턴'이라\n불린다.
+select.msa|4|611	95.06.20 머큐리 작전 - 행방불명\n\n\n기록 없음
+select.msa|4|612	95.06.20 머큐리 작전 - 격추\n\n\n가름 대에게 격추되어 포로가 되었으나 탈출했다.\n국적을 속이고 우스티오, 사핀, 오시아의 국경을 넘어\n마침내 고국 벨카로 돌아갔다.\n현재는 세계를 여행하는 모험가다.
+select.msa|4|613	95.06.20 머큐리 작전 - 전사\n\n\n국경 없는 세계의 방공부대에서 전설적인 격추 수를\n기록해 '맹금'이라 불렸다.\n전쟁 막바지의 혼란 속에서 부대 전체가 격추되며\n전사했다.
+select.msa|4|614	95.06.20 주피터 작전 - 격추\n\n\n안팡에서 중병을 얻어 제대한 뒤 현재는\n노스오시아 그룬더 인더스트리에서 일한다.\n무인기 개발팀의 일원으로\n인공지능 기술 개발을 맡고 있다.
+select.msa|4|615	95.06.20 주피터 작전 - 격추\n\n\n윈스턴 페티그루와 함께 폭격의 명수로 불린다.\n안팡에서 격추되었을 때 연합군 순양함에\n구조되었다.\n오시아 영주권을 얻어 평범하고 평온한 삶을\n살고 있다.
+select.msa|4|616	95.06.20 주피터 작전 - 격추\n\n\n높은 고도에서의 급강하 공격을 특기로 삼아\n훈장까지 받은 여성 파일럿.\n\n사관학교 시절 혼자서 교관기를 격추한 일이 있다.\n전후 오시아의 웨슨 군사학교에 교관으로 초빙되었다.
+select.msa|4|617	95.12.25 발키리 작전 - 격추\n\n\n전 사핀 공군 에스파다 대 소속.\n종전 전에 쿠데타군에 가담했다는 소문이 있으나\n확인되지 않았다.\nXB-0을 호위하다 가름 대에게 격추되었으며\n전후에는 무용수가 되었다.
+select.msa|4|618	95.12.25 발키리 작전 - 행방불명\n\n\n사핀 공군에서 마르셀라 바스케스와 짝을 이루었으며\n연인 사이였다는 소문도 있다.\nXB-0을 호위하다 가름 대에게 격추된 뒤\n행방불명되었다.
+select.msa|4|619	95.12.25 발키리 작전 - 전사\n\n\n아이스포겔 대의 1번기 파일럿.\n쿠데타에 가담한 동기는 알 수 없다.\n라르트당과 접촉한 증거가 있으며\n현재도 조사가 계속되고 있다.
+select.msa|4|620	95.12.25 발키리 작전 - 전사\n\n\n아이스포겔 대의 2번기 파일럿.\n쿠데타에 가담한 동기는 알 수 없다.\n대장 라이스케의 친구로, 강한 정치적 신념을\n공유했다는 옛 벨카군 병사들의 증언이 있다.
+select.msa|4|621	95.12.25 발키리 작전 - 전사\n\n\n수에르테 대에서 20년을 싸운 베테랑으로\n사핀 공군의 대장을 지냈다.\n기관포의 명수로 '피카도르'라 불렸다.\nXB-0을 호위하다 가름 대와 교전해 전사했다.
+select.msa|4|622	95.12.25 발키리 작전 - 격추\n\n\n전 사핀 공군 수에르테 대 파일럿.\n전범으로 사핀에 넘겨져 4년간 복역했다.\n석방된 뒤 양조장에서 일하고 있으며\n사상 운동에서는 손을 뗐다.
+select.msa|4|623	95.12.25 발키리 작전 - 격추\n\n\n유크토바니아 공군을 탈영해 쿠데타군에 가담했다.\n연합군의 재판에서 전쟁의 원인은 오시아의\n제국주의라고 주장했다.\n현재 유크토바니아 연방 형무소에서 복역 중이다.
+select.msa|4|624	95.12.25 발키리 작전 - 격추\n\n\n유크토바니아 공군을 탈영해 쿠데타군에 가담했다.\n격추된 뒤 붙잡혔으나, 같은 부대의\n유리 다시코프에게 불리한 증언을 하고\n처벌을 면했다.
+select.msa|4|625	95.12.25 발키리 작전 - 격추\n\n\n전 벨카 공군 폭격기 파일럿.\n에이미 피트와 함께 쿠데타군에 가담해\nXB-0을 호위했다.\n석방된 뒤 벨카로 돌아가 국내 최대 규모의\n운송 회사에서 일하고 있다.
+select.msa|4|626	95.12.25 발키리 작전 - 격추\n\n\n벨카 공군에 잠입한 오시아 중앙정보국의 요원.\n쿠데타 이후에도 첩보 활동을 계속했다.\n1999년 한 벨카 지휘관이 그가 이중 첩자였다고\n폭로했다. 현재 1급 감시 대상이다.
+select.msa|4|627	95.12.31 썬더볼트 작전 - 행방불명\n\n\n1980년대에 입대해 오시아 국방공군의 중위가\n되었으나 종전 직전 쿠데타군에 가담했다.\nB7R에서 격추되었으며 행방은 알 수 없다.
+select.msa|4|628	95.12.31 썬더볼트 작전 - 전사\n\n\n대장 파머와 함께 쿠데타군에 가담했으며\nB7R 공중전에서 격추되었다.\n\n탈출했지만 낙하산에 불이 붙어 추락사한 것으로\n보인다.
+select.msa|4|629	95.12.31 썬더볼트 작전 - 격추\n\n\nB7R 공중전 뒤 행방불명되었으나\n2003년 4월 아피토 국제공항에서 여권법 위반 혐의로\n체포되었다.
+select.msa|4|630	95.12.31 썬더볼트 작전 - 전사\n\n\n보병으로 입대했으나 1990년 재군비 선언 때 공군으로\n옮겨 파일럿이 되었다. 쿠데타군에 가담한 시기는\n알 수 없다. 대장 파머의 추천을 받은 점으로 미루어\n일찍부터 접촉이 있었던 것으로 보인다.
+select.msa|4|631	95.12.31 썬더볼트 작전 - 전사\n\n\n사관학교를 최우수 성적으로 졸업한 타고난 파일럿.\n벨카 전쟁에서 백 번 넘게 출격했다.\n복무 중 문제를 일으킨 기록은 없으며\n쿠데타군에 가담한 이유도 분명하지 않다.
+select.msa|4|632	95.12.31 썬더볼트 작전 - 전사\n\n\n정전 선언과 함께 쿠데타군에 가담했으며\nB7R 공중전에서 격추되었다.\n\n공군 시절부터 정치적 신념이 강했으며\n테셀 제도 시위에서도 목격되었다.
+select.msa|4|633	95.12.31 썬더볼트 작전 - 전사\n\n\n대학 시절 강대국 우대에 반대하는 정치 단체\n'애국전선'의 부의장을 지냈다.\n단체의 활동이 점점 폭력적으로 변하는 데 의문을 품고\n탈퇴한 뒤, 학교를 떠나\n오시아 국방공군에 입대했다.
+select.msa|4|634	95.12.31 썬더볼트 작전 - 행방불명\n\n\n22세에 벨카 공군에 입대했다. 공식 기록상\n500회 넘게 출격해 38기를 격추했다.\n정전 후 가족을 떠나 쿠데타군에 가담했다.\n현재 행방은 알 수 없다.
+select.msa|4|635	95.12.31 썬더볼트 작전 - 전사\n\n\n1995년 중대와 함께 자취를 감췄으며\n훗날 B7R 외곽에서 시신으로 발견되었다.\n이것이 쿠데타의 시작이었다는 보고가 있다.
+select.msa|4|636	95.12.31 썬더볼트 작전 - 전사\n\n\n슈파이델이 죽은 뒤 자택을 수사한 결과\n여러 외국으로 수차례 전화한 사실이 밝혀졌다.\n\n쿱첸코와 가까운 사이여서 쿠데타군에\n관여했던 것으로 보인다.
+select.msa|4|637	95.12.31 썬더볼트 작전 - 격추\n\n\n정전 후 연합군에 붙잡혀 쿠데타군과 쿱첸코에 관한\n정보를 대라는 압박을 받았다.\n본인은 관여를 부인하고 있다. 1996년부터 BC급 죄수로\n발데스 주립 형무소에 수감되어 있다.
+select.msa|4|638	95.12.31 썬더볼트 작전 - 격추\n\n\nB7R에서 격추되었으나 다치지 않았고\n3년간 포로로 수감되었다.\n2002년 석방된 뒤 오시아로 돌아가\n제임스 도킨스 교수와 함께 오시아 공군의\n고문으로 일하고 있다.
+select.msa|4|639	95.12.31 썬더볼트 작전 - 격추\n\n\nOWC 통신사 습격 사건의 주모자.\n8명의 일당과 함께 사무실에 있던 9명을 인질로 잡고\n벨카인 135명의 석방을 요구했다.\n38시간 뒤 오시아 특수부대에게 사살되었다.
+select.msa|4|640	95.12.31 썬더볼트 작전 - 전사\n\n\n벨카 공과대학을 우수한 성적으로 졸업하고도\n기술자가 아닌 파일럿으로 공군에 입대했다.\n\n비행 쇼에서 쿱첸코의 눈에 들어\n골트 대에 들어갔다. B7R에서 전사했다.
+select.msa|4|641	95.12.31 썬더볼트 작전 - 행방불명\n\n\nB7R에서 가름 대에게 격추되었으나\n시신은 발견되지 않았다.\n오시아의 수도 오레드에서 목격되었다는 정보가 있어\n특수부대가 수사하고 있다. 행방은 확인되지 않았다.
+select.msa|4|642	95.12.31 썬더볼트 작전 - 전사\n\n\n병기개발연구소에 채용되어 1990년 벨카로 이주했다.\n사핀 대학을 우수한 성적으로 졸업했지만\n전선에서 싸우는 길을 택했다.\n1994년 골트 대에 들어갔으며 이듬해 전사했다.
+select.msa|4|643	95.12.31 썬더볼트 작전 - 격추\n\n\n벨카 전쟁의 일부는 지금도 수수께끼에 싸여 있다.\n그는 쿠데타군의 일원이었던 것으로 알려져 있다.\n\n쿠데타의 기반과 이어진 정보가 드러나 체포되었으며\n현재 복역 중이다.
+select.msa|4|644	95.12.31 썬더볼트 작전 - 전사\n\n\n1990년 창설 때부터 위저드 대의 2번기를 몰았다.\n부대의 주축은 브리스토, 모리엔테스, 그리고 그였다.\n\n격추되었을 때 탈출하지 못하고 전사했다.
+select.msa|4|645	95.12.31 썬더볼트 작전 - 전사\n\n\n격추된 뒤 연합군의 무기를 빼앗았다가 사살되었다.\n위저드 대의 다른 대원들도 모두 전사하거나\n행방불명되어, 썬더볼트 작전에서 붙잡힌\n위저드 대원은 한 명도 없다.
+select.msa|4|646	95.12.31 썬더볼트 작전 - 격추\n\n\n전후 브리스토와 함께 지하 조직에서 활동했다.\n1996년 오시아 대통령 암살 미수 사건의 주모자로\n체포되었다. 암살 계획에 관여한 것은 부인했으나\n브리스토와의 관계는 인정했다.
+select.msa|4|647	95.12.31 썬더볼트 작전 - 격추\n\n\n1996년 오시아 대통령 암살을 시도했다.\n계획이 사전에 새어 나가\n오시아 특수부대에게 사살되었다.
+select.msa|4|648	95.12.31 썬더볼트 작전 - 격추\n\n\n오시아 대통령 암살을 시도하다 특수부대에게\n사살되었다. 범행 동기는 유크토바니아 평화 조약에\n대한 반발로 추측된다.
+select.msa|4|649	95.12.31 썬더볼트 작전 - 격추\n\n\n오시아 대통령 암살 미수 사건의 정보 제공자로\n지목되었으나 모든 혐의를 부인하고 있다.\n\n그 정보로 암살을 막을 수 있었으며\n브리스토와 벨레츠키가 체포되었다.
+select.msa|4|650	95.12.31 썬더볼트 작전 - 격추\n\n\n오시아 대통령 암살 미수 사건에 관여한 혐의를 받았다.\n사건 전 6개월 동안 유크토바니아를 20번 넘게 오갔고\n불리한 증언이 나와 기소되었다.\n모든 혐의를 부인하고 있으며 현재 수감 중이다.
+select.msa|4|651	95.12.31 포인트 블랭크 작전 - 격추\n\n\n우스티오 공군의 생존자로 쿠데타군의 잠복 요원이\n되었다. 전후 연합군과의 거래로 군법회의를 면했다.\n현재는 우스티오에서 민간인으로 살고 있다.
+select.msa|4|652	95.12.31 포인트 블랭크 작전 - 전사\n\n\n전 벨카 공군 시험 조종사.\n정전 후 최신예 병기를 훔쳤으며\n이는 훗날 쿠데타군이 사용했다.\n감시 카메라 영상으로 루메니게의 범행임이 밝혀졌다.
+select.msa|4|653	95.12.31 포인트 블랭크 작전 - 격추\n\n\n켈러만 교실 출신. V2가 사용된 뒤 아발론 댐으로\n달아났으나 연합군에게 붙잡혀 오시아 당국에\n넘겨졌다.\n현재 오레드 연방 형무소에서 복역 중이다.
+select.msa|4|654	95.12.31 포인트 블랭크 작전 - 전사\n\n\n전후 조사에서 그가 유크토바니아 공군의 탈영을\n주도했으며 경력이 모두 가짜였다는 사실이 밝혀졌다.\n검시 결과도 기록과 일치하지 않아\n시신은 신원 불명으로 유크토바니아에 송환되었다.
+select.msa|4|655	95.12.31 포인트 블랭크 작전 - 격추\n\n\n전 유크토바니아 공군 소속.\n포인트 블랭크 작전 중 격추되어 연합군에 붙잡혔다.\n쿠데타군을 무너뜨린 중요한 정보원이 되었으며\n현재 증인 보호 프로그램 아래 살고 있다.
+select.msa|4|656	95.12.31 포인트 블랭크 작전 - 전사\n\n\n유크토바니아 공군을 탈영해 쿠데타군에 가담했다.\n유크토바니아의 기록상 문제 행동은 없었으며\n가담한 동기는 알 수 없다.\n포인트 블랭크 작전 중 격추되어 전사했다.
+select.msa|4|657	95.12.31 포인트 블랭크 작전 - 전사\n\n\n격추된 그의 기체에 남은 교신 기록으로 라르트당과\n국경 없는 세계의 관계가 밝혀졌다.\n이는 라르트의 실각으로 이어졌다. 전후 제6항공사단의\n블라우벨트 중장이 벨카 공군을 재건했다.
+select.msa|4|658	95.12.31 포인트 블랭크 작전 - 격추\n\n\n우스티오 용병부대를 이탈해 쿠데타군에 가담했다.\n현재 작은 나라에서 의용군으로 싸우고 있다는\n소문이 있으나 확인된 것은 없다.
+select.msa|4|828	스토리를 따라 게임을 진행합니다.
+select.msa|4|829	스토리를 따라 게임을 진행합니다.
+select.msa|4|830	스토리를 따라 게임을 진행합니다.
+select.msa|4|833	대지/대공 공격 임무. 푸투로 운하 남쪽의 항만 시설과\n지상 병기, 그곳에서 마주치는 적 항공부대를\n공격해 파괴하라.
+select.msa|4|834	대지/대함 공격 임무. 푸투로 운하 북쪽의 적 함선,\n항만 시설, 지상 병기를 공격해 파괴하라.
+select.msa|4|835	공습으로부터 연합군 함대를 호위하라.\n푸투로 운하를 지나는 제3함대의 방어에\n전력을 집중하라.
+select.msa|4|836	대지 공격 임무. 샤이네 평원 북쪽에 집결한\n지상 병기를 집중적으로 파괴하라.
+select.msa|4|837	대지/대공 공격 임무. 샤이네 평원 남쪽에 집결한\n지상 병기와 요격기를 집중적으로 파괴하라.
+select.msa|4|838	알파와 베타의 작전에 이은 대공 요격 임무.\n샤이네 평원 상공의 제공권을 유지하라.
+select.msa|4|839	대지/대함 공격 임무. 안팡 남부 해안의\n적 지상부대와 함선을 찾아 파괴하라.
+select.msa|4|840	대지/대공 공격 임무. 적 비행장에 주둔한\n항공부대를 포함해 적 지상부대를 공격해 파괴하라.
+select.msa|4|841	마스와 머큐리의 작전에 이은 대공 요격 임무.\n안팡 해안선 상공의 제공권을 유지하라.
+select.msa|4|842	왼쪽 스틱: 시점 변경\n메뉴 버튼: 출격 준비로 진행
+select.msa|4|843	일본어 자막을 표시합니다.
+select.msa|4|844	한국어 자막을 표시합니다.
+select.msa|4|845	영국 영어 자막을 표시합니다.
+select.msa|4|846	독일어 자막을 표시합니다.
+select.msa|4|847	프랑스어 자막을 표시합니다.
+select.msa|4|848	이탈리아어 자막을 표시합니다.
+select.msa|4|849	스페인어 자막을 표시합니다.
+select.msa|4|850	자막을 끕니다.
+select.msa|4|851	음성 언어를 설정합니다.
+select.msa|4|852	자막 언어를 설정합니다.
+select.msa|4|853	레이더와 무기 전환의 조작 방식을 설정합니다.
+select.msa|4|854	레이더와 무기 전환을 기본 방식으로 조작합니다.
+select.msa|4|855	레이더와 무기 전환의 버튼을 서로 바꿉니다.
+select.msa|4|856	스로틀과 요의 조작 방식을 설정합니다.
+select.msa|4|857	스로틀과 요를 기본 방식으로 조작합니다.
+select.msa|4|858	스로틀과 요의 버튼을 서로 바꿉니다.
+select.msa|4|859	일본어 음성을 사용합니다.
+select.msa|4|860	영어 음성을 사용합니다.
+select.msa|4|861	일본어 자막을 표시합니다.
+select.msa|4|862	한국어 자막을 표시합니다.
+select.msa|4|863	영국 영어 자막을 표시합니다.
+select.msa|4|864	독일어 자막을 표시합니다.
+select.msa|4|865	프랑스어 자막을 표시합니다.
+select.msa|4|866	이탈리아어 자막을 표시합니다.
+select.msa|4|867	스페인어 자막을 표시합니다.

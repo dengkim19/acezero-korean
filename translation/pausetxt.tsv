@@ -1,0 +1,200 @@
+pausetxt/m01aPmenu.fhm|1|0	*목표(TGT)가 지도 동쪽 끝에\n  도달하기 전에 모두 격추하라.
+pausetxt/m01aPmenu.fhm|2|0	*목표(TGT)가 지도 동쪽 끝에\n  도달하기 전에 모두 격추하라.
+pausetxt/m02aPmenu.fhm|1|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m02aPmenu.fhm|2|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m03kPmenu.fhm|1|0	*B7R 내부(북서쪽)로 침투하라.
+pausetxt/m03kPmenu.fhm|1|2	*B7R 내부(북서쪽)로 침투하라.
+pausetxt/m03kPmenu.fhm|1|4	*인디고 대(INDIGO)를 모두 격추하라.
+pausetxt/m03kPmenu.fhm|2|0	*B7R 내부(북서쪽)로 침투하라.
+pausetxt/m03kPmenu.fhm|2|2	*B7R 내부(북서쪽)로 침투하라.
+pausetxt/m03kPmenu.fhm|2|4	*인디고 대(INDIGO)를 모두 격추하라.
+pausetxt/m03mPmenu.fhm|1|0	*B7R 내부(북서쪽)로 침투하라.
+pausetxt/m03mPmenu.fhm|1|2	*B7R 내부(북서쪽)로 침투하라.
+pausetxt/m03mPmenu.fhm|1|4	*로트 대(ROT)를 모두 격추하라.
+pausetxt/m03mPmenu.fhm|2|0	*B7R 내부(북서쪽)로 침투하라.
+pausetxt/m03mPmenu.fhm|2|2	*B7R 내부(북서쪽)로 침투하라.
+pausetxt/m03mPmenu.fhm|2|4	*로트 대(ROT)를 모두 격추하라.
+pausetxt/m03nPmenu.fhm|1|0	*B7R 내부(북서쪽)로 침투하라.
+pausetxt/m03nPmenu.fhm|1|2	*B7R 내부(북서쪽)로 침투하라.
+pausetxt/m03nPmenu.fhm|1|4	*그륀 대(GRUN)를 모두 격추하라.
+pausetxt/m03nPmenu.fhm|2|0	*B7R 내부(북서쪽)로 침투하라.
+pausetxt/m03nPmenu.fhm|2|2	*B7R 내부(북서쪽)로 침투하라.
+pausetxt/m03nPmenu.fhm|2|4	*그륀 대(GRUN)를 모두 격추하라.
+pausetxt/m04kPmenu.fhm|1|0	*운하를 지나는 아군 함대(FRND)를\n  적의 공격으로부터 지켜라.
+pausetxt/m04kPmenu.fhm|1|2	*운하를 지나는 아군 함대(FRND)를\n  적의 공격으로부터 지켜라.
+pausetxt/m04kPmenu.fhm|1|4	*운하를 지나는 아군 함대(FRND)를\n  적의 공격으로부터 지켜라.
+pausetxt/m04kPmenu.fhm|1|6	*운하를 지나는 아군 함대(FRND)를\n  적의 공격으로부터 지켜라.
+pausetxt/m04kPmenu.fhm|2|0	*운하를 지나는 아군 함대(FRND)를\n  적의 공격으로부터 지켜라.
+pausetxt/m04kPmenu.fhm|2|2	*운하를 지나는 아군 함대(FRND)를\n  적의 공격으로부터 지켜라.
+pausetxt/m04kPmenu.fhm|2|4	*운하를 지나는 아군 함대(FRND)를\n  적의 공격으로부터 지켜라.
+pausetxt/m04kPmenu.fhm|2|6	*운하를 지나는 아군 함대(FRND)를\n  적의 공격으로부터 지켜라.
+pausetxt/m04mPmenu.fhm|1|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m04mPmenu.fhm|2|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m04nPmenu.fhm|1|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m04nPmenu.fhm|2|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m05aPmenu.fhm|1|0	*아군 공수부대 강하 예정 지점의\n  목표(TGT)를 모두 파괴하라.
+pausetxt/m05aPmenu.fhm|1|2	*목표(TGT)를 모두 파괴하라.
+pausetxt/m05aPmenu.fhm|1|3	*아군 공수부대(FRND)를 적의 공격으로부터 지켜라.\n
+pausetxt/m05aPmenu.fhm|2|0	*아군 공수부대 강하 예정 지점의\n  목표(TGT)를 모두 파괴하라.
+pausetxt/m05aPmenu.fhm|2|2	*목표(TGT)를 모두 파괴하라.
+pausetxt/m05aPmenu.fhm|2|3	*아군 공수부대(FRND)를 적의 공격으로부터 지켜라.\n
+pausetxt/m06aPmenu.fhm|1|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m06aPmenu.fhm|1|2	*겔프 대(GELB)를 모두 격추하라.
+pausetxt/m06aPmenu.fhm|2|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m06aPmenu.fhm|2|2	*겔프 대(GELB)를 모두 격추하라.
+pausetxt/m07aPmenu.fhm|1|2	*제한 시간 안에 16000점 이상을 획득하라.
+pausetxt/m07aPmenu.fhm|2|2	*제한 시간 안에 16000점 이상을 획득하라.
+pausetxt/m08kPmenu.fhm|1|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m08kPmenu.fhm|1|2	*목표(TGT)를 모두 파괴하라.
+pausetxt/m08kPmenu.fhm|1|4	*적의 레이저 공격을 피하며\n  지도 남쪽 끝으로 철수하라.
+pausetxt/m08kPmenu.fhm|2|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m08kPmenu.fhm|2|2	*목표(TGT)를 모두 파괴하라.
+pausetxt/m08kPmenu.fhm|2|4	*적의 레이저 공격을 피하며\n  지도 남쪽 끝으로 철수하라.
+pausetxt/m08mPmenu.fhm|1|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m08mPmenu.fhm|1|2	*목표(TGT)를 모두 파괴하라.
+pausetxt/m08mPmenu.fhm|1|4	*적의 레이저 공격을 피하며\n  지도 남쪽 끝으로 철수하라.
+pausetxt/m08mPmenu.fhm|2|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m08mPmenu.fhm|2|2	*목표(TGT)를 모두 파괴하라.
+pausetxt/m08mPmenu.fhm|2|4	*적의 레이저 공격을 피하며\n  지도 남쪽 끝으로 철수하라.
+pausetxt/m08nPmenu.fhm|1|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m08nPmenu.fhm|1|2	*목표(TGT)를 모두 파괴하라.
+pausetxt/m08nPmenu.fhm|1|4	*적의 레이저 공격을 피하며\n  지도 남쪽 끝으로 철수하라.
+pausetxt/m08nPmenu.fhm|2|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m08nPmenu.fhm|2|2	*목표(TGT)를 모두 파괴하라.
+pausetxt/m08nPmenu.fhm|2|4	*적의 레이저 공격을 피하며\n  지도 남쪽 끝으로 철수하라.
+pausetxt/m09aPmenu.fhm|1|0	*엑스칼리버(TGT)를 파괴하라.
+pausetxt/m09aPmenu.fhm|1|2	*적의 전파 방해 시설(TGT)을 모두 파괴하라.
+pausetxt/m09aPmenu.fhm|1|4	*적의 전파 방해 시설(TGT)을 모두 파괴하라.
+pausetxt/m09aPmenu.fhm|1|6	*엑스칼리버(TGT)를 파괴하라.\n
+pausetxt/m09aPmenu.fhm|2|0	*엑스칼리버(TGT)를 파괴하라.
+pausetxt/m09aPmenu.fhm|2|2	*적의 전파 방해 시설(TGT)을 모두 파괴하라.
+pausetxt/m09aPmenu.fhm|2|4	*적의 전파 방해 시설(TGT)을 모두 파괴하라.
+pausetxt/m09aPmenu.fhm|2|6	*엑스칼리버(TGT)를 파괴하라.\n
+pausetxt/m10kPmenu.fhm|1|0	*적 전투기를 모두 격추하라.
+pausetxt/m10kPmenu.fhm|1|2	*질버 대(SILBER)를 모두 격추하라.
+pausetxt/m10kPmenu.fhm|1|4	*질버 대(SILBER)를 모두 격추하라.
+pausetxt/m10kPmenu.fhm|2|0	*적 전투기를 모두 격추하라.
+pausetxt/m10kPmenu.fhm|2|2	*질버 대(SILBER)를 모두 격추하라.
+pausetxt/m10kPmenu.fhm|2|4	*질버 대(SILBER)를 모두 격추하라.
+pausetxt/m10mPmenu.fhm|1|0	*적 전투기를 모두 격추하라.
+pausetxt/m10mPmenu.fhm|1|2	*슈바르체 대(SCHWARZE)를 모두 격추하라.
+pausetxt/m10mPmenu.fhm|1|4	*슈바르체 대(SCHWARZE)를 모두 격추하라.
+pausetxt/m10mPmenu.fhm|2|0	*적 전투기를 모두 격추하라.
+pausetxt/m10mPmenu.fhm|2|2	*슈바르체 대(SCHWARZE)를 모두 격추하라.
+pausetxt/m10mPmenu.fhm|2|4	*슈바르체 대(SCHWARZE)를 모두 격추하라.
+pausetxt/m10nPmenu.fhm|1|0	*적 전투기를 모두 격추하라.
+pausetxt/m10nPmenu.fhm|1|2	*슈네 대(SCHNEE)를 모두 격추하라.
+pausetxt/m10nPmenu.fhm|1|4	*슈네 대(SCHNEE)를 모두 격추하라.
+pausetxt/m10nPmenu.fhm|2|0	*적 전투기를 모두 격추하라.
+pausetxt/m10nPmenu.fhm|2|2	*슈네 대(SCHNEE)를 모두 격추하라.
+pausetxt/m10nPmenu.fhm|2|4	*슈네 대(SCHNEE)를 모두 격추하라.
+pausetxt/m11aPmenu.fhm|1|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m11aPmenu.fhm|1|2	*목표(TGT)를 모두 파괴하라.
+pausetxt/m11aPmenu.fhm|2|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m11aPmenu.fhm|2|2	*목표(TGT)를 모두 파괴하라.
+pausetxt/m12aPmenu.fhm|1|0	*작전 합류 지점 203(북쪽)으로 향하라.
+pausetxt/m12aPmenu.fhm|1|2	*작전 합류 지점 203(북쪽)으로 향하라.
+pausetxt/m12aPmenu.fhm|1|4	*작전 합류 지점 203(북쪽)으로 향하라.
+pausetxt/m12aPmenu.fhm|1|6	*목표(TGT)가 지도 남쪽 끝에\n  도달하기 전에 모두 격추하라.
+pausetxt/m12aPmenu.fhm|1|8	*목표(TGT)가 지도 남쪽 끝에\n  도달하기 전에 모두 격추하라.
+pausetxt/m12aPmenu.fhm|1|10	*목표(TGT)가 지도 남쪽 끝에\n  도달하기 전에 모두 격추하라.
+pausetxt/m12aPmenu.fhm|1|12	*목표(TGT)가 지도 남쪽 끝에\n  도달하기 전에 모두 격추하라.
+pausetxt/m12aPmenu.fhm|1|14	*살아남아라.
+pausetxt/m12aPmenu.fhm|1|16	*살아남아라.
+pausetxt/m12aPmenu.fhm|1|18	*목표(TGT)를 모두 격추하라.
+pausetxt/m12aPmenu.fhm|1|20	*목표(TGT)를 모두 격추하라.
+pausetxt/m12aPmenu.fhm|2|0	*작전 합류 지점 203(북쪽)으로 향하라.
+pausetxt/m12aPmenu.fhm|2|2	*작전 합류 지점 203(북쪽)으로 향하라.
+pausetxt/m12aPmenu.fhm|2|4	*작전 합류 지점 203(북쪽)으로 향하라.
+pausetxt/m12aPmenu.fhm|2|6	*목표(TGT)가 지도 남쪽 끝에\n  도달하기 전에 모두 격추하라.
+pausetxt/m12aPmenu.fhm|2|8	*목표(TGT)가 지도 남쪽 끝에\n  도달하기 전에 모두 격추하라.
+pausetxt/m12aPmenu.fhm|2|10	*목표(TGT)가 지도 남쪽 끝에\n  도달하기 전에 모두 격추하라.
+pausetxt/m12aPmenu.fhm|2|12	*목표(TGT)가 지도 남쪽 끝에\n  도달하기 전에 모두 격추하라.
+pausetxt/m12aPmenu.fhm|2|14	*살아남아라.
+pausetxt/m12aPmenu.fhm|2|16	*살아남아라.
+pausetxt/m12aPmenu.fhm|2|18	*목표(TGT)를 모두 격추하라.
+pausetxt/m12aPmenu.fhm|2|20	*목표(TGT)를 모두 격추하라.
+pausetxt/m13aPmenu.fhm|1|0	*제한 시간 안에 20000점 이상을 획득하라.
+pausetxt/m13aPmenu.fhm|2|0	*제한 시간 안에 20000점 이상을 획득하라.
+pausetxt/m14kPmenu.fhm|1|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m14kPmenu.fhm|2|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m14mPmenu.fhm|1|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m14mPmenu.fhm|2|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m14nPmenu.fhm|1|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m14nPmenu.fhm|2|0	*목표(TGT)를 모두 파괴하라.
+pausetxt/m15aPmenu.fhm|1|2	*중순항관제기(XB-0)가 지도 밖으로\n  이탈하기 전에 파괴하라.
+pausetxt/m15aPmenu.fhm|1|4	*중순항관제기(XB-0)가 지도 밖으로\n  이탈하기 전에 파괴하라.
+pausetxt/m15aPmenu.fhm|1|5	*에스파다 대(ESPADA)를 모두 격추하라.
+pausetxt/m15aPmenu.fhm|2|2	*중순항관제기(XB-0)가 지도 밖으로\n  이탈하기 전에 파괴하라.
+pausetxt/m15aPmenu.fhm|2|4	*중순항관제기(XB-0)가 지도 밖으로\n  이탈하기 전에 파괴하라.
+pausetxt/m15aPmenu.fhm|2|5	*에스파다 대(ESPADA)를 모두 격추하라.
+pausetxt/m16kPmenu.fhm|1|0	*B7R을 통과해 문트 계곡(북서쪽)으로 향하라.
+pausetxt/m16kPmenu.fhm|1|2	*위저드 대(WIZARD)를 모두 격추하라.
+pausetxt/m16kPmenu.fhm|2|0	*B7R을 통과해 문트 계곡(북서쪽)으로 향하라.
+pausetxt/m16kPmenu.fhm|2|2	*위저드 대(WIZARD)를 모두 격추하라.
+pausetxt/m16mPmenu.fhm|1|0	*B7R을 통과해 문트 계곡(북서쪽)으로 향하라.
+pausetxt/m16mPmenu.fhm|1|2	*소서러 대(SORCERER)를 모두 격추하라.
+pausetxt/m16mPmenu.fhm|2|0	*B7R을 통과해 문트 계곡(북서쪽)으로 향하라.
+pausetxt/m16mPmenu.fhm|2|2	*소서러 대(SORCERER)를 모두 격추하라.
+pausetxt/m16nPmenu.fhm|1|0	*B7R을 통과해 문트 계곡(북서쪽)으로 향하라.
+pausetxt/m16nPmenu.fhm|1|2	*골트 대(GAULT)를 모두 격추하라.
+pausetxt/m16nPmenu.fhm|2|0	*B7R을 통과해 문트 계곡(북서쪽)으로 향하라.
+pausetxt/m16nPmenu.fhm|2|2	*골트 대(GAULT)를 모두 격추하라.
+pausetxt/m17aPmenu.fhm|1|0	*협곡을 저공으로 통과해\n  아발론 댐(북쪽)으로 향하라.
+pausetxt/m17aPmenu.fhm|1|2	*V2가 발사되기 전에\n  제어 시설(TGT)을 모두 파괴하라.
+pausetxt/m17aPmenu.fhm|1|4	*V2가 발사되기 전에\n  제어 시설(TGT)을 모두 파괴하라.
+pausetxt/m17aPmenu.fhm|1|6	*V2가 발사되기 전에\n  제어 시설(TGT)을 모두 파괴하라.
+pausetxt/m17aPmenu.fhm|1|8	*V2가 발사되기 전에\n  제어 시설(TGT)을 모두 파괴하라.\n
+pausetxt/m17aPmenu.fhm|1|9	*V2가 발사되기 전에\n  제어 시설(TGT)을 모두 파괴하라.
+pausetxt/m17aPmenu.fhm|1|11	*V2가 발사되기 전에\n  제어 시설(TGT)을 모두 파괴하라.
+pausetxt/m17aPmenu.fhm|1|13	*V2가 발사되기 전에\n  제어 시설(TGT)을 모두 파괴하라.
+pausetxt/m17aPmenu.fhm|2|0	*협곡을 저공으로 통과해\n  아발론 댐(북쪽)으로 향하라.
+pausetxt/m17aPmenu.fhm|2|2	*V2가 발사되기 전에\n  제어 시설(TGT)을 모두 파괴하라.
+pausetxt/m17aPmenu.fhm|2|4	*V2가 발사되기 전에\n  제어 시설(TGT)을 모두 파괴하라.
+pausetxt/m17aPmenu.fhm|2|6	*V2가 발사되기 전에\n  제어 시설(TGT)을 모두 파괴하라.
+pausetxt/m17aPmenu.fhm|2|8	*V2가 발사되기 전에\n  제어 시설(TGT)을 모두 파괴하라.
+pausetxt/m17aPmenu.fhm|2|10	*V2가 발사되기 전에\n  제어 시설(TGT)을 모두 파괴하라.
+pausetxt/m17aPmenu.fhm|2|12	*V2가 발사되기 전에\n  제어 시설(TGT)을 모두 파괴하라.
+pausetxt/m17aPmenu.fhm|2|14	*V2가 발사되기 전에\n  제어 시설(TGT)을 모두 파괴하라.
+pausetxt/m18aPmenu.fhm|1|0	*픽시의 기체(UNKNOWN)를 격추하라.
+pausetxt/m18aPmenu.fhm|1|2	*V2가 다시 떨어지기 전에\n  픽시의 기체(ADFX-02)를 격추하라.
+pausetxt/m18aPmenu.fhm|2|0	*픽시의 기체(UNKNOWN)를 격추하라.
+pausetxt/m18aPmenu.fhm|2|2	*V2가 다시 떨어지기 전에\n  픽시의 기체(ADFX-02)를 격추하라.
+pausetxt/r01aPmenu.fhm|1|0	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|1|2	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|1|4	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|1|6	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|1|8	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|1|10	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|1|12	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|1|14	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|1|16	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|1|18	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|1|20	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|1|22	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|2|0	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|2|2	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|2|4	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|2|6	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|2|8	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|2|10	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|2|12	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|2|14	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|2|16	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|2|18	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|2|20	*적 에이스를 모두 격추하라.
+pausetxt/r01aPmenu.fhm|2|22	*적 에이스를 모두 격추하라.
+pausetxt/v01aPmenu.fhm|1|0	*적기와 특수 깃발(SP FLAG)을 파괴하라.
+pausetxt/v01aPmenu.fhm|1|1	*특수 깃발(SP FLAG)은 록온할 수 없다.\n  기관포로 파괴하라.
+pausetxt/v02aPmenu.fhm|1|0	*상대의 기체를 격추하라.
+pausetxt/v02aPmenu.fhm|2|0	*상대의 기체를 격추하라.
+pausetxt/v03aPmenu.fhm|1|0	*상대의 기체를 격추하라.
+pausetxt/v03aPmenu.fhm|2|0	*상대의 기체를 격추하라.
+pausetxt/v04aPmenu.fhm|1|0	*상대보다 먼저 링을 통과하라.
+pausetxt/v04aPmenu.fhm|2|0	*상대보다 먼저 링을 통과하라.
+pausetxt/v05aPmenu.fhm|1|0	*적 에이스를 격추하라.
+pausetxt/v05aPmenu.fhm|2|0	*적 에이스를 격추하라.
+pausetxt/v06aPmenu.fhm|1|0	*전파 방해 구역을 이용해 상대를 격추하라.
+pausetxt/v06aPmenu.fhm|1|1	*대공 방어망에 걸리지 않도록\n  1500피트 아래로 비행하라.
+pausetxt/v08aPmenu.fhm|1|0	*상대의 기체 또는 상대의\n  아군기를 격추하라.
+pausetxt/v08aPmenu.fhm|2|0	*상대의 기체 또는 상대의\n  아군기를 격추하라.
