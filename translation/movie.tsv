@@ -1,250 +1,227 @@
-caption/movie/b01cap.bin|0|0	제군, 긴급 상황이다.\n벨카의 대규모 폭격기 편대가 국경을 넘어\n이곳 발레 공군기지로 접근하고 있다.
-caption/movie/b01cap.bin|1|0	적은 우리 기지를 기습해\n우스티오 공화국 전역을 장악하려는 것으로 보인다.
-caption/movie/b01cap.bin|2|0	발레 공군기지는 우리나라 최후의 보루다.\n이곳이 무너지면 벨카의 우스티오 점령을\n막을 자는 아무도 없다.
-caption/movie/b01cap.bin|3|0	임무는 폭격기 편대를 격멸해 기지를 지키는 것이다.\n벨카의 침공은 여기서 끝낸다.
-caption/movie/b02cap.bin|0|0	지상군의 수송로를 확보하려면 아를롱 지방을 지나는\n171번 국도를 탈환해야 한다.
-caption/movie/b02cap.bin|1|0	이 도로에는 아레 강을 건너는 다리가 세 개 있으며,\n모두 벨카 기갑부대가 엄중히 봉쇄하고 있다.
-caption/movie/b02cap.bin|2|0	이 육로의 확보는 우스티오가 벨카군을 몰아내기 위한\n중요한 발판이 될 것이다.
-caption/movie/b02cap.bin|3|0	도로를 봉쇄한 벨카 지상부대를 격파하고\n아군과 오시아군을 잇는 보급로를 확보하라.
-caption/movie/b03cap.bin|0|0	작전본부의 긴급 지령이다.\n제군은 국경 부근의 강행 정찰에 나선다.
-caption/movie/b03cap.bin|1|0	정찰 구역은 B7R이라 불리는 국경 공역으로,\n현재 벨카의 제공권 아래에 있다.
-caption/movie/b03cap.bin|2|0	작전 공역에는 강력한 적 항공부대가 배치되어 있으며,\n강한 자기장으로 인한 통신 장애도 확인되었다.
-caption/movie/b03cap.bin|3|0	한마디로, 만만한 임무가 아니라는 뜻이다.
-caption/movie/b03cap.bin|4|0	막대한 지하자원이 잠든 이 B7R에서는\n예로부터 수많은 피가 흘렀다.
-caption/movie/b03cap.bin|5|0	적기와 접촉할 경우 교전을 허가한다.\n제군의 실력을 시험할 때가 왔다.
-caption/movie/b04cap.bin|0|0	우스티오와 오시아의 대규모 합동 작전 실행이 결정되었다.
-caption/movie/b04cap.bin|1|0	양군을 아우르는 전략 군사 기구를\n'연합군'이라 정식 명명한다.
-caption/movie/b04cap.bin|2|0	이번 합동 작전 계획은 '전역 공세 작전 계획 4101호'라 부른다.
-caption/movie/b04cap.bin|3|0	본 계획의 주목적은 연합군의 해상 수송로 확보다.
-caption/movie/b04cap.bin|4|0	수송로를 확보하려면 푸투로 운하 일대를 점거한\n벨카군을 일소해야 한다.
-caption/movie/b04cap.bin|5|0	이번 합동 작전에서는 제군에게\n참가할 작전의 선택권을 준다.
-caption/movie/b04cap.bin|6|0	전역 공세 작전 계획 4101호는\n다음 세 가지 항공 작전으로 구성된다.
-caption/movie/b04cap.bin|7|0	첫째는 '겔니코스 작전'이다.\n벨카 항공부대와 항만 시설, 지상 병기를 섬멸하는\n대공 및 대지 공격 임무다.
-caption/movie/b04cap.bin|8|0	다음은 '라운드 해머 작전'이다.\n벨카 함대와 항만 시설, 지상 병기를 섬멸하는\n대지 공격 임무다.
-caption/movie/b04cap.bin|9|0	마지막은 '코스트너 작전'이다.\n오시아 제3함대를 중심으로 한 함선의 호위 임무다.
-caption/movie/b04cap.bin|10|0	함대에는 시험 항해에 나선\n최신예 항공모함도 포함되어 있다.
-caption/movie/b04cap.bin|11|0	세 작전 모두 벨카군의 격렬한 반격이 예상된다.\n참가할 작전은 신중히 결정하라.
-caption/movie/b04cap.bin|12|0	이상이다.
+caption/movie/b01cap.bin|0|0	제군, 바로 본론이다. 긴급 출격 명령이다.\n국경을 넘은 벨카의 대규모 폭격기 편대가\n이곳 발레 공군기지로 접근하고 있다.
+caption/movie/b01cap.bin|1|0	적은 우리 기지를 강습하고, 나아가\n우스티오 공화국 전역의 패권을 손에 넣으려 한다.
+caption/movie/b01cap.bin|2|0	발레 공군기지는 우리나라 최후의 보루다.\n본 작전의 실패는 벨카가 우스티오 정권을\n완전히 제압하는 것으로 직결된다.
+caption/movie/b01cap.bin|3|0	적 폭격기 편대를 격파하고 기지를 지켜 내라.\n무슨 일이 있어도 여기서 벨카의 침공을 막아야 한다.
+caption/movie/b02cap.bin|0|0	지상 병력의 수송로를 확보하려면\n아를롱 지방을 지나는 171번 국도를 탈환해야 한다.
+caption/movie/b02cap.bin|1|0	이 간선도로에는 아레 강과 엠스 강을 건너는\n다리 세 개가 있으며, 현재 벨카 기갑부대가\n엄중히 봉쇄하고 있다.
+caption/movie/b02cap.bin|2|0	육로 확보는 우스티오에서 벨카군을 몰아낼\n아군의 중요한 발판이 될 것이다.
+caption/movie/b02cap.bin|3|0	간선도로를 봉쇄한 벨카 지상부대에 타격을 주고\n아군과 오시아군을 잇는 병참로를 확보하라.
+caption/movie/b03cap.bin|0|0	작전본부의 긴급 지령에 따라\n제군은 국경 부근의 강행 정찰에 나선다.
+caption/movie/b03cap.bin|1|0	B7R이라 불리는 이 국경 공역은\n현재 벨카의 강력한 제공권 아래에 있다.
+caption/movie/b03cap.bin|2|0	작전 공역에는 강력한 적 항공부대가 배치되어 있으며,\n강한 자기장으로 인한 통신 혼선도 확인되었다.
+caption/movie/b03cap.bin|3|0	전투를 벌이기에는 매우 까다로운 장소라는 뜻이다.
+caption/movie/b03cap.bin|4|0	막대한 지하자원이 잠든 이 B7R에서는\n예로부터 많은 피가 흘렀다.
+caption/movie/b03cap.bin|5|0	적 항공 세력과 접촉할 경우 교전을 허가한다.\n제군의 실력을 시험할 때가 왔다.
+caption/movie/b04cap.bin|0|0	우스티오와 오시아의 대규모 합동 작전 계획을\n실행하기로 결정했다.
+caption/movie/b04cap.bin|1|0	양군을 아우르는 전략 군사 기구를 '연합군'이라\n정식 명명하고, 본 합동 작전 계획을\n'전역 공세 작전 계획 4101호'라 부른다.
+caption/movie/b04cap.bin|2|0	본 계획의 주목적은 연합군의 해상 수송로 확보다.
+caption/movie/b04cap.bin|3|0	우리 연합군이 수송로를 확보하려면\n푸투로 운하 일대를 점거한 벨카군을 일소해야 한다.
+caption/movie/b04cap.bin|4|0	이번 대규모 합동 계획에서는 제군에게 작전 선택권을 준다.\n전역 공세 작전 계획 4101호는\n세 가지 국지 항공 작전 임무로 이루어져 있다.
+caption/movie/b04cap.bin|5|0	하나는 '겔니코스 작전'이다.\n벨카 항공부대와 항만 시설, 지상 병기를 섬멸하는\n대지 및 대공 공격 임무다.
+caption/movie/b04cap.bin|6|0	하나는 '라운드 해머 작전'이다.\n벨카 함대와 항만 시설, 지상 병기를 섬멸하는\n대지 공격 임무다.
+caption/movie/b04cap.bin|7|0	하나는 '코스트너 작전'이다. 오시아 제3함대를 중심으로 한\n함선 호위 임무다. 함대에는 시험 항해에 나선\n최신예 항공모함도 포함되어 있다.
+caption/movie/b04cap.bin|8|0	어느 작전이든 벨카군의 격렬한 반격이 예상된다.\n참가할 작전은 신중히 결정하라.
+caption/movie/b04cap.bin|9|0	이상이다.
 caption/movie/b05cap.bin|0|0	산간 마을 솔리스 오르투스는\n우스티오의 수도 디렉투스 근교에 있다.
 caption/movie/b05cap.bin|1|0	연합군은 오시아 제101공수사단을 주축으로 한 공수부대를\n솔리스 오르투스 상공에서 강하시켜,\n하늘과 땅에서 벨카군을 일거에 기습한다.
-caption/movie/b05cap.bin|2|0	이번 작전은 우스티오 해방의 발판이 될 중요한 작전이다.
-caption/movie/b05cap.bin|3|0	제군의 임무는 공수부대의 지원이다.
-caption/movie/b05cap.bin|4|0	적의 대공 방어망과 요격기를 모조리 격파하고\n공수부대가 안전하게 강하하도록 지원하라.
-caption/movie/b05cap.bin|5|0	솔리스 오르투스에는 아직 많은 민간인이 남아 있다.
-caption/movie/b05cap.bin|6|0	제군의 행동에 그들의 운명이 달려 있다.
-caption/movie/b05cap.bin|7|0	행운을 빈다.
-caption/movie/b06cap.bin|0|0	수도 디렉투스를 해방할 준비가 끝났다.\n지금부터 우스티오 공군 제6항공사단의\n수도 탈환 작전 임무를 하달한다.
-caption/movie/b06cap.bin|1|0	디렉투스는 시내를 가로지르는 크레스체레 강을 중심으로\n다섯 개의 행정구역으로 나뉘어 있다.
-caption/movie/b06cap.bin|2|0	각 구역에는 강력한 병기가 배치되어 있으며,\n이 전체가 벨카의 우스티오 방면군 사령부를 이루고 있다.
-caption/movie/b06cap.bin|3|0	이번 작전에서 적 부대를 섬멸하는 것은 곧 우스티오 전역의\n해방을 뜻한다. 우리의 운명을 가를 전투다.
-caption/movie/b06cap.bin|4|0	적은 주로 지상을 중심으로 전개해 있다. 미확인 정보지만\n주변에 강력한 적 항공부대가 배치되었다는 보고도 있다.
-caption/movie/b06cap.bin|5|0	벨카군을 섬멸하고 디렉투스를 해방하라.
-caption/movie/b06cap.bin|6|0	결코 질 수 없는 싸움이다.
-caption/movie/b07cap.bin|0|0	벨카가 핵무기와 대량 보복 병기 V2를\n개발하고 있다는 사실이 밝혀졌다.
-caption/movie/b07cap.bin|1|0	연합군 수뇌부는 핵무기 사찰과 자원 권익 확보를 위해\n하드리안 라인을 넘어 벨카 국내로 진군하기로 결정했다.
-caption/movie/b07cap.bin|2|0	하드리안 라인은 유적 요새 글라티상을 중심으로\n오시아 남부 국경에서 사핀 국경까지 약 700km를 잇는\n벨카의 기나긴 방어선이다.
-caption/movie/b07cap.bin|3|0	이브레아 산 정상에 자리한 글라티상은\n유적에 대공 화기를 설치해 요새화한\n강력한 방어 시스템이다.
-caption/movie/b07cap.bin|4|0	가름 대의 임무는 상공에서 글라티상을 공격해\n지상군이 벨카로 진군할 문을 여는 것이다.
-caption/movie/b07cap.bin|5|0	이번 작전은 장기전이 될 것으로 보인다.
-caption/movie/b07cap.bin|6|0	작전 후반에는 보급을 받을 수 있다.
-caption/movie/b07cap.bin|7|0	보급이 필요하다고 판단되면\n일시적으로 전선을 이탈해 귀환하라.
-caption/movie/b07cap.bin|8|0	행운을 빈다.
-caption/movie/b08cap.bin|0|0	남벨카 중앙부의 샤이네 평원에는\n벨카의 제2차 방어선이 가로놓여 있다.
-caption/movie/b08cap.bin|1|0	두 곳의 대공 진지를 중심으로 한 이 방어선이\n아군 보급부대의 항공 수송로를 막고 있어\n계획 자체가 이미 지연되고 있다.
+caption/movie/b05cap.bin|2|0	이번 작전은 우스티오 해방의 발판이 될\n중요한 작전이다.
+caption/movie/b05cap.bin|3|0	솔리스 오르투스에 강하하는 공수부대를 엄호하라.\n적의 대공 요격망과 요격기를 섬멸하고\n공수부대가 안전하게 강하하도록 지원하라.
+caption/movie/b05cap.bin|4|0	솔리스 오르투스에는 아직 많은 민간인이 살고 있다.\n제군의 행동에 따라 그들의 운명도 달라질 것이다.
+caption/movie/b05cap.bin|5|0	행운을 빈다.
+caption/movie/b06cap.bin|0|0	수도 디렉투스를 해방할 준비가 갖추어졌다.\n이에 우스티오 공군 제6항공사단의\n수도 탈환 작전 임무 수행을 명한다.
+caption/movie/b06cap.bin|1|0	이어서 작전의 세부 사항을 전달한다.\n디렉투스는 시내를 가로지르는 크레스체레 강을 중심으로\n다섯 개의 행정구역으로 나뉘어 있다.
+caption/movie/b06cap.bin|2|0	이 다섯 구역에는 저마다 강력한 병기가 배치되어 있으며,\n전체가 벨카의 우스티오 방면군 사령부를 이루고 있다.
+caption/movie/b06cap.bin|3|0	이번 작전에서 적 부대를 섬멸하는 것은\n우스티오 전역의 해방과 같은 의미이며,\n우리의 운명을 가를 싸움이기도 하다.
+caption/movie/b06cap.bin|4|0	적 세력은 주로 지상을 중심으로 전개해 있다.\n미확인 정보지만 주변에 강력한 적 항공부대가\n배치되어 있다는 정보도 있다.
+caption/movie/b06cap.bin|5|0	디렉투스를 해방하기 위해 벨카군을 섬멸하라.\n전력을 다하는 것이다.
+caption/movie/b07cap.bin|0|0	벨카의 핵무기와 대량 보복 병기 V2의\n개발 계획이 밝혀졌다.
+caption/movie/b07cap.bin|1|0	연합군 수뇌부는 핵무기 사찰과 자원 권익의 확보를\n확약받기 위해 하드리안 라인을 넘어\n벨카 국내로 진군하기로 결정했다.
+caption/movie/b07cap.bin|2|0	하드리안 라인이라 불리는 벨카의 방어선은\n유적 요새 글라티상을 중심으로 오시아 남부 국경과\n사핀 국경까지 약 700km를 잇는 긴 방어선이다.
+caption/movie/b07cap.bin|3|0	이브레아 산 정상부에 자리한 글라티상은\n유적에 대공 화기를 설치해 요새화한\n강력한 방어 시스템이다.
+caption/movie/b07cap.bin|4|0	가름 대 제군은 상공에서 글라티상을 공격해\n벨카 국내로 진군할 문을 열어 주기 바란다.
+caption/movie/b07cap.bin|5|0	이번 작전은 장기전이 예상되므로\n후방에 보급 태세를 갖추어 둔다. 보급이 필요하다고\n판단되면 일시적으로 전선을 이탈해 귀환하라.
+caption/movie/b07cap.bin|6|0	작전의 성공을 빈다.
+caption/movie/b08cap.bin|0|0	남벨카 중앙부의 샤이네 평원에는\n벨카의 제2차 대공 방어선이 가로놓여 있다.
+caption/movie/b08cap.bin|1|0	두 곳의 대공 진지를 중심으로 한 이 방어선이\n아군 보급부대의 공수 경로를 막고 있어\n계획 자체가 지연되고 있다.
 caption/movie/b08cap.bin|2|0	이번 작전은 적 지상 세력을 공격하는 부대와\n적 항공 세력을 공격하는 부대로 나뉘어 수행된다.
-caption/movie/b08cap.bin|3|0	부대는 모두 셋으로 나뉜다.\n어느 부대에 합류할지는 직접 선택하라.
-caption/movie/b08cap.bin|4|0	알파 부대는 적 지상 병기를 집중적으로 파괴한다.
-caption/movie/b08cap.bin|5|0	베타 부대는 적 요격기를 제거하는 동시에\n지상 병기를 파괴한다.
-caption/movie/b08cap.bin|6|0	세타 부대는 적 요격기를 집중적으로 격추한다.
-caption/movie/b08cap.bin|7|0	각 작전이 끝난 뒤에는 계속해서 아군 수송기를 호위하라.
+caption/movie/b08cap.bin|3|0	셋으로 나뉜 방면대 가운데\n어디에 합류할지는 스스로 선택하라.
+caption/movie/b08cap.bin|4|0	'알파 방면대'에 참가하는 자는\n적의 지상 병기를 집중적으로 파괴하라.
+caption/movie/b08cap.bin|5|0	'베타 방면대'에 참가하는 자는\n적의 지상 병기와 요격기를 집중적으로 파괴하라.
+caption/movie/b08cap.bin|6|0	'세타 방면대'에 참가하는 자는\n적 요격기를 집중적으로 파괴하라.
+caption/movie/b08cap.bin|7|0	각 작전이 끝난 뒤에는\n이어서 아군 수송기를 호위하라.
 caption/movie/b08cap.bin|8|0	이상이다.
-caption/movie/b09cap.bin|0|0	미확인 레이저 병기의 정체는\n코드네임 '엑스칼리버'라는 장거리 공격 병기로 밝혀졌다.
-caption/movie/b09cap.bin|1|0	미사일 방어 구상의 일환으로 개발된\n벨카의 대공 방어용 화학 레이저 병기로 추정된다.
-caption/movie/b09cap.bin|2|0	정보에 따르면 공격 목표 주변에는 전파 방해 시설과\n다수의 대공포가 배치되어 있다.
-caption/movie/b09cap.bin|3|0	파괴 목표는 엑스칼리버다.\n단, 먼저 전파 방해 시설과 대공포를 무력화한 뒤\n본체 공격에 들어가라.
-caption/movie/b09cap.bin|4|0	목표가 적의 기밀 병기인 만큼\n적의 반격으로 인한 아군의 손실은 피할 수 없을 것이다.
-caption/movie/b09cap.bin|5|0	이에 따라 이번 작전에는 강력한 지원군을 준비했다.\n그들과 협력해 임무를 완수하라.
+caption/movie/b09cap.bin|0|0	'미확인 레이저 병기'라 불리던\n적 장거리 공격 병기의 코드네임은\n'엑스칼리버'로 밝혀졌다.
+caption/movie/b09cap.bin|1|0	미사일 방어 구상에 따라 개발된\n벨카의 대공 방어용 화학 레이저 병기로 추정된다.
+caption/movie/b09cap.bin|2|0	정보에 따르면 공격 목표 주변에는 전파 방해 시설과\n다수의 대공포 등이 배치되어 방비를 굳히고 있다.
+caption/movie/b09cap.bin|3|0	파괴 목표는 엑스칼리버지만, 먼저 전파 방해 시설과\n대공포를 파괴하고 그 뒤에 엑스칼리버 본체를\n공격하라.
+caption/movie/b09cap.bin|4|0	공격 목표가 적의 기밀 병기인 만큼\n적의 반격으로 인한 아군의 손실은 피할 수 없을 것이다.
+caption/movie/b09cap.bin|5|0	본 작전을 위해 강력한 지원군을 준비했다.\n협력해 작전을 수행하라.
 caption/movie/b10cap.bin|0|0	긴급 출격 명령이다.
-caption/movie/b10cap.bin|1|0	현재 국경 부근에 있는 벨카의 절대 방위 전략 공역 B7R에서\n연합군과 벨카군의 대규모 공중전이 벌어지고 있다.
-caption/movie/b10cap.bin|2|0	'원탁'이라 불리는 B7R은 오랫동안 벨카의\n정치, 군사, 산업적 힘의 상징이었다.
-caption/movie/b10cap.bin|3|0	그러나 오늘 정오, 배틀액스 작전을 전격 개시함과 동시에\n연합군은 불가침 조약의 영구 파기를
-caption/movie/b10cap.bin|4|0	국제회의 석상에서 정식으로 표명하고,\n대규모 항공부대로 B7R 진격을 시작했다.
-caption/movie/b10cap.bin|5|0	이번 작전은 벨카 전쟁 자체에\n종지부를 찍을 기회가 될 수 있다.
+caption/movie/b10cap.bin|1|0	현재 국경 부근에 있는\n벨카의 절대 방위 전략 공역 B7R에서\n연합군과 벨카의 대규모 공중전이 벌어지고 있다.
+caption/movie/b10cap.bin|2|0	통칭 '원탁'이라 불리는 B7R은\n오랫동안 벨카의 정치, 군사, 산업적 강대함의\n상징으로 여겨졌다.
+caption/movie/b10cap.bin|3|0	그러나 오늘 정오 전격적으로 결행된 배틀액스 작전과\n함께, 연합군은 이 불가침 조약의 영구 파기를\n국제회의에서 정식으로 표명했다.
+caption/movie/b10cap.bin|4|0	동시에 대규모 항공부대로 B7R 진격을 시작했다.
+caption/movie/b10cap.bin|5|0	이번 작전의 성패에 따라\n이 벨카 전쟁 자체에 종지부를 찍을 기회를\n얻을 수 있을 것이다.
 caption/movie/b10cap.bin|6|0	제군의 건투를 빈다.
-caption/movie/b11cap.bin|0|0	벨카군의 패주가 시작되었다.
-caption/movie/b11cap.bin|1|0	공업도시 호프눙은 적의 산업 전략상 가장 중요한 도시이자\n군수 생산의 심장부다.
-caption/movie/b11cap.bin|2|0	연합군은 종전을 앞당기기 위해 벨카의 군수 산업을\n뿌리 뽑기로 결의했으며, 우리에게도 참가를 요청해 왔다.
-caption/movie/b11cap.bin|3|0	작전의 주축은 연합군 폭격기 부대의 지상 시설 폭격이다.
-caption/movie/b11cap.bin|4|0	제군의 임무는 폭격기의 지원과 적 시설 공격이다.
-caption/movie/b11cap.bin|5|0	작전 지역의 제공권은 거의 장악했지만 방심은 금물이다.
-caption/movie/b11cap.bin|6|0	산발적인 저항이 남아 있을 수 있다.
-caption/movie/b12cap.bin|0|0	공업도시 수덴토르 주변에는 아직도 완강히 저항하는\n벨카군 잔존 부대가 남아 있다.
-caption/movie/b12cap.bin|1|0	적은 패주하면서도 저항을 계속하고 있으며,\n발트라이히 산맥을 북벨카로 가는 최종 방어선으로 삼아\n아군의 진격을 막고 있다.
-caption/movie/b12cap.bin|2|0	이번 작전에서는 적 항공 세력을 제거해\n연합군 지상부대를 엄호하라.
-caption/movie/b12cap.bin|3|0	수덴토르에는 남벨카 국영 병기 산업창이 있다.\n따라서 잔존 부대라 해도\n강력한 무장을 갖추고 있을 것이다.
+caption/movie/b11cap.bin|0|0	벨카의 패주가 시작되었다.
+caption/movie/b11cap.bin|1|0	공업도시 호프눙은 적의 산업 전략상\n가장 중요한 도시 가운데 하나이며\n군수 생산의 심장부이기도 하다.
+caption/movie/b11cap.bin|2|0	종전을 위해 연합군은 벨카의 군수 산업을\n뿌리 뽑기로 결의했으며, 우리도\n작전 참가 요청을 받았다.
+caption/movie/b11cap.bin|3|0	이번 작전의 주축은 연합군 폭격기 연대의\n지상 시설 공격이다. 제군에게는\n그 지원과 적 시설 공격을 명한다.
+caption/movie/b11cap.bin|4|0	작전 지역의 제공권은 거의 우리 것이지만\n방심은 금물이다. 각오를 다지고 임무를 수행하라.
+caption/movie/b12cap.bin|0|0	공업도시 수덴토르 주변에는 아직도 완강히 저항하는\n벨카의 잔존 부대가 머물러 있다.
+caption/movie/b12cap.bin|1|0	패주하면서도 저항을 계속하는 적군은\n발트라이히 산맥을 북벨카로 가는 최종 방어선으로 삼아\n아군의 진격을 계속 저지하고 있다.
+caption/movie/b12cap.bin|2|0	이번 작전에서는 연합군 지상부대를 엄호하기 위해\n적 항공 세력을 제거해 주기 바란다.
+caption/movie/b12cap.bin|3|0	수덴토르는 남벨카 국영 병기 산업창이\n자리한 도시이기도 하다. 적이 잔존 부대라 해도\n배치된 병력은 강력할 것이다.
 caption/movie/b12cap.bin|4|0	작전 합류 지점인 포인트 203으로 향하라.
 caption/movie/b13cap.bin|0|0	벨카 북서부 예링 광산 주변에서\n적 잔존 부대의 집결을 확인했다.
-caption/movie/b13cap.bin|1|0	벨카군의 여러 사단이 정권 교체를 받아들이지 않고\n군 해체 명령에 불복하고 있다.
-caption/movie/b13cap.bin|2|0	임무는 벨카군 잔존 부대의 소탕이다.\n보고에 따르면 그 규모는 상당하다고 한다.
-caption/movie/b13cap.bin|3|0	오시아령 하이어라크 기지를 보급 기지로 준비해 두었다.
-caption/movie/b13cap.bin|4|0	보급이 필요하면 언제든 귀환하라.
-caption/movie/b13cap.bin|5|0	가름 대의 결원을 보충하기 위해 크로우 대가 합류한다.
+caption/movie/b13cap.bin|1|0	벨카 전쟁은 사실상 끝났으며\n연합군의 지도 아래 벨카의 임시 정권도\n이미 들어섰다.
+caption/movie/b13cap.bin|2|0	그러나 전쟁 종결에 따른 정치 개편과\n군부 해체 명령에 따르지 않는 사단이\n아직 존재하는 것도 사실이다.
+caption/movie/b13cap.bin|3|0	본 작전에서는 제군에게 벨카 잔존 부대의 소탕을 명한다.\n그 규모가 상당하다는 보고도 올라와 있다.
+caption/movie/b13cap.bin|4|0	하이어라크를 보급 기지로 준비해 두었다.\n보급이 필요한 사태에 빠지면 임의로 귀환하라.
+caption/movie/b13cap.bin|5|0	아울러 지난 작전으로 생긴 가름 대의 결원을\n보충하기 위해 크로우 대를 합류시켰다.
 caption/movie/b13cap.bin|6|0	지금까지 이상의 활약을 기대한다.
-caption/movie/b14cap.bin|0|0	벨카군 잔당이 벨카 북동부 해안\n안팡에 집결 중이라는 정보가 들어왔다.
-caption/movie/b14cap.bin|1|0	적은 육해공 모두에 공격부대를 배치하고 있다.
-caption/movie/b14cap.bin|2|0	이들은 벨카 임시 정부의 항복 문서 조인을 거부하고\n필사적으로 저항하고 있다.
-caption/movie/b14cap.bin|3|0	현 정세를 고려해 이번 작전은\n용병부대만의 극비 단독 임무로 진행한다.
-caption/movie/b14cap.bin|4|0	작전명은 '브룸 작전'이며\n작전 구역은 세 방면으로 나뉜다.
-caption/movie/b14cap.bin|5|0	'마스' 방면 부대는 해상의 적 함선과\n해안의 지상 병력을 공격한다.
-caption/movie/b14cap.bin|6|0	'머큐리' 방면 부대는 적 지상부대와,\n터널을 야전 비행장으로 쓰고 있는\n적 전투기부대를 공격한다.
-caption/movie/b14cap.bin|7|0	'주피터' 방면 부대는 '마스'와 '머큐리'의 작전이 끝난 뒤\n제공권 유지를 맡는다.
-caption/movie/b14cap.bin|8|0	작전 개시는 루멘에서 항복 조인식이 열리는 1600시.\n'마스', '머큐리', '주피터' 순으로 시작한다.
-caption/movie/b14cap.bin|9|0	참가할 구역은 신중히 결정하라.
-caption/movie/b14cap.bin|10|0	이상이다.
+caption/movie/b14cap.bin|0|0	벨카 잔당 부대가 벨카 북동부 해안 안팡에\n집결 중이라는 정보가 들어왔다.\n적은 육, 해, 공에 공격부대를 배치하고 있다.
+caption/movie/b14cap.bin|1|0	벨카 임시 정부의 항복 문서 조인에 저항하는\n이 잔당 부대는 이곳에서도\n필사적으로 저항을 계속할 듯하다.
+caption/movie/b14cap.bin|2|0	현재의 정국을 고려해 이번 작전은\n용병부대의 극비 단독 임무로 진행하려 한다.
+caption/movie/b14cap.bin|3|0	이번 작전의 이름은 '브룸 작전'이며\n작전 구역을 다음 세 방면으로 나눈다.
+caption/movie/b14cap.bin|4|0	'마스' 방면 공격부대는 해상의 적 함선과\n해안의 지상 세력을 소탕한다.
+caption/movie/b14cap.bin|5|0	'머큐리' 방면 공격부대는 적 지상부대와,\n터널을 야전 항공기지로 쓰는\n적 전투기부대를 공격한다.
+caption/movie/b14cap.bin|6|0	'주피터' 방면 공격부대에게는 '마스'와 '머큐리'\n두 작전 이후의 제공권 유지를 목적으로 한\n공대공 임무를 명한다.
+caption/movie/b14cap.bin|7|0	본 작전은 루멘에서 열리는 항복 조인식과\n같은 시각인 1600시부터\n'마스', '머큐리', '주피터' 순으로 시작한다.
+caption/movie/b14cap.bin|8|0	참전 구역은 신중히 결정하라.\n이상이다.
 caption/movie/b15cap.bin|0|0	벨카군 고위 장교들이 쿠데타를 일으켰다.
-caption/movie/b15cap.bin|1|0	'국경 없는 세계'를 자칭하는 쿠데타 조직은
-caption/movie/b15cap.bin|2|0	코드네임 'XB-0'라는 거대 건십으로\n정전 조약이 체결된 도시 루멘을 폭격했다.
-caption/movie/b15cap.bin|3|0	제군은 XB-0 추격 작전에 대비해…
-caption/movie/b15cap.bin|4|0	잠깐…
-caption/movie/b15cap.bin|5|0	관제탑에서 긴급 통신이다!
-caption/movie/b15cap.bin|6|0	소속 불명기가 우리 기지로 접근 중!\n전 기체, 즉시 스크램블!
-caption/movie/b15cap.bin|7|0	시간이 없다!\n당장 출격하라!
-caption/movie/b16cap.bin|0|0	우리 기지를 습격한 자들은 '국경 없는 세계'를 자칭하는\n대규모 쿠데타군으로 밝혀졌다.
-caption/movie/b16cap.bin|1|0	고도로 조직된 이 혁명군은 벨카는 물론\n오시아, 사핀 등 여러 나라의 병사들로 이루어져 있다.
-caption/movie/b16cap.bin|2|0	대량의 병기를 보유한 것으로 추정된다.
-caption/movie/b16cap.bin|3|0	쿠데타군은 북벨카 문트 계곡의\n아발론 댐 시설을 벨카군에게서 탈취해 집결해 있다.
-caption/movie/b16cap.bin|4|0	더구나 이 시설에 시험 단계의 V2가\n배치되어 있다는 사실도 드러났다.
-caption/movie/b16cap.bin|5|0	댐 수면 아래에 있는 지하 시설이라\n정보 입수에 많은 시간이 걸렸다.
-caption/movie/b16cap.bin|6|0	즉시 아발론으로 향해 V2를 파괴하라.
-caption/movie/b16cap.bin|7|0	발레 공군기지에서 문트 계곡으로 가는 길은\nB7R이 가로막고 있다.
-caption/movie/b16cap.bin|8|0	B7R과 문트 계곡 모두 강력한 쿠데타군이\n배치되어 있을 가능성이 높다.
-caption/movie/b16cap.bin|9|0	하늘과 땅, 어떤 공격에도 대응할 수 있도록\n탑승 기체를 신중히 골라라.
-caption/movie/b16cap.bin|10|0	목표 지역의 V2 파괴와 제군의 귀환,\n이 둘을 모두 이루어야 작전 성공이다.
-caption/movie/b16cap.bin|11|0	병기를 파괴하고 반드시 살아서 돌아와라.
-caption/movie/b16cap.bin|12|0	그 외에는 허가하지 않는다.
+caption/movie/b15cap.bin|1|0	'국경 없는 세계'를 자칭하는 쿠데타 조직은\n코드네임 'XB-0'라 불리는 거대 건십을 끌고 나와\n정전 조약이 체결된 도시 루멘을 폭격했다.
+caption/movie/b15cap.bin|2|0	제군은 XB-0 추격 작전에 대비해…
+caption/movie/b15cap.bin|3|0	잠깐…
+caption/movie/b15cap.bin|4|0	관제탑에서 긴급 입전!
+caption/movie/b15cap.bin|5|0	소속 불명기가 우리 기지로 접근 중!\n전 기체, 즉시 스크램블에 들어가라!
+caption/movie/b15cap.bin|6|0	시간이 없다! 즉시 출격하라!
+caption/movie/b16cap.bin|0|0	우리 기지를 습격한 쿠데타 조직은\n'국경 없는 세계'를 자칭하는\n대규모 쿠데타군으로 밝혀졌다.
+caption/movie/b16cap.bin|1|0	고도로 조직된 이 혁명군의 병사들은\n벨카는 물론 오시아, 사핀 등 여러 국적에 걸쳐 있으며\n대량의 병기를 보유한 것으로 보인다.
+caption/movie/b16cap.bin|2|0	쿠데타군은 북벨카 문트 계곡에 있는\n아발론 댐 지하 시설을 벨카군에게서 접수했다.
+caption/movie/b16cap.bin|3|0	더구나 이 시설에 시험 단계의 V2 병기가\n배치되어 있다는 사실도 밝혀졌다.\n즉시 아발론으로 향해 V2 병기를 파괴하라.
+caption/movie/b16cap.bin|4|0	또한 발레 공군기지에서 문트 계곡으로 가는 길은\nB7R이 가로막고 있다.
+caption/movie/b16cap.bin|5|0	B7R과 문트 계곡에는 강력한 쿠데타군 세력이\n배치되어 있을 가능성이 높다.
+caption/movie/b16cap.bin|6|0	지상과 하늘, 어떤 공격에도 대응할 수 있도록\n탑승 기체를 신중히 골라라. 연합군 항공부대도\n동시에 다른 경로로 아발론에 향하고 있다.
+caption/movie/b16cap.bin|7|0	작전 목표 지역의 V2 파괴와\n귀관의 귀환을 모두 이루어야\n이번 작전의 성공으로 본다.
+caption/movie/b16cap.bin|8|0	반드시 살아서 돌아와라. 그 외에는 허가하지 않는다.
 caption/movie/b17cap.bin|0|0	연합군이 입수한 아발론 댐의 정보를 전송한다.
-caption/movie/b17cap.bin|1|0	정보에 따르면 댐 주변에는\n강력한 대공 방어망이 깔려 있다.
-caption/movie/b17cap.bin|2|0	그래서 연합군 항공부대가 상공에서\n적의 대공포화를 끌어들인다.
-caption/movie/b17cap.bin|3|0	그사이 가름 대는 연합군 아발론 댐 공격대와 함께\n협곡을 따라 저공으로 목표 지점에 침투하라.
-caption/movie/b17cap.bin|4|0	이번 작전을 성공시킬 유일한 방법이다.
-caption/movie/b17cap.bin|5|0	V2 발사 제어 시설을 파괴하면\n발사를 막을 수 있을 것이다.
-caption/movie/b17cap.bin|6|0	V2에는 핵탄두가 탑재되어 있을 것으로 추정된다.
-caption/movie/b17cap.bin|7|0	이 한 발의 피해는 지난번 전술핵의 피해를\n크게 웃돌 가능성이 높다.
-caption/movie/b17cap.bin|8|0	이번 작전에는 연합군의 모든 전력이 투입된다.
-caption/movie/b17cap.bin|9|0	이 전쟁은 끝까지 우리를 놓아주지 않는군.
-caption/movie/b17cap.bin|10|0	V2 발사는 반드시 막는다!
-caption/movie/b17cap.bin|11|0	가자!
+caption/movie/b17cap.bin|1|0	정보에 따르면 댐 주변에는 강력한 대공 방어망이\n배치되어 있다. 그래서 연합군 항공부대가\n상공에서 적의 대공포화를 끌어들인다.
+caption/movie/b17cap.bin|2|0	가름 대는 연합군의 아발론 댐 공격부대와 함께\n공격 목표 지점까지 협곡을 따라 저공으로 침투하라.
+caption/movie/b17cap.bin|3|0	그것이 이번 작전을 성공으로 이끌 유일한 길이다.\nV2 발사 제어 시설을 파괴하면\n발사를 막을 수 있을 것이다.
+caption/movie/b17cap.bin|4|0	V2에는 핵탄두가 탑재되어 있을 것으로 추정된다.
+caption/movie/b17cap.bin|5|0	이 한 발의 피해는 지난번 전술핵의 피해를\n크게 웃돌 가능성이 높다.
+caption/movie/b17cap.bin|6|0	본 작전은 연합군을 총동원한 총력전이 된다.
+caption/movie/b17cap.bin|7|0	이 전쟁은 끝까지 우리를 죽게 놔두지 않는군.
+caption/movie/b17cap.bin|8|0	V2 발사는 반드시 막는다!
+caption/movie/b17cap.bin|9|0	가자!
+caption/movie/opcap.bin|0|0	.
 caption/movie/s01cap.bin|0|0	'벨카 전쟁'에는 수수께끼가 많다.
-caption/movie/s01cap.bin|1|0	하지만 종전 후 10년이 지난 지금
+caption/movie/s01cap.bin|1|0	종전 후 10년이 지난 지금
 caption/movie/s01cap.bin|2|0	마침내 일부 정보가 공개되었다.
 caption/movie/s01cap.bin|3|0	나는 곧바로 그 자료를 손에 넣었고
 caption/movie/s01cap.bin|4|0	그것으로는 모자라
-caption/movie/s01cap.bin|5|0	출처 모를 뒷정보까지 찾아다녔다.
-caption/movie/s01cap.bin|6|0	내가 그토록 매달린 데는\n이유가 있었다.
-caption/movie/s01cap.bin|7|0	이 전쟁은 1988년 벨카 연방법\n개정에서 비롯되었다.
-caption/movie/s01cap.bin|8|0	당시 재정난에 시달리던 벨카는\n동쪽 여러 주의 독립을 허용했고
-caption/movie/s01cap.bin|9|0	우스티오 공화국은 이때 탄생했다.
+caption/movie/s01cap.bin|5|0	출처 모를 뒷정보에도 손을 댔다.
+caption/movie/s01cap.bin|6|0	내가 그토록 끌린 데는\n이유가 있다.
+caption/movie/s01cap.bin|7|0	이 전쟁은 1988년\n벨카 연방법 개정에서 비롯되었다.
+caption/movie/s01cap.bin|8|0	당시 재정난에 시달리던 벨카는\n동쪽 여러 주의 독립을 허용했다.
+caption/movie/s01cap.bin|9|0	우스티오 공화국은\n이때 탄생했다.
 caption/movie/s01cap.bin|10|0	그러나 벨카의 재정난은\n가라앉지 않았다.
 caption/movie/s01cap.bin|11|0	한편
-caption/movie/s01cap.bin|12|0	그 흐름을 타고
-caption/movie/s01cap.bin|13|0	초강대국 오시아는\n더욱 비대해져 갔다.
-caption/movie/s01cap.bin|14|0	경제 공황의 한가운데에서
-caption/movie/s01cap.bin|15|0	벨카에서는 극우 정당이\n정권을 잡는다.
-caption/movie/s01cap.bin|16|0	강하고 정통한 벨카를\n되찾기 위해서였다.
-caption/movie/s01cap.bin|17|0	그리고 1995년 3월 25일
-caption/movie/s01cap.bin|18|0	우스티오에서 천연자원이\n발견된 것을 계기로
-caption/movie/s01cap.bin|19|0	벨카는 이웃 나라를 침공하기 시작했다.
-caption/movie/s01cap.bin|20|0	'벨카 전쟁'의 시작이었다.
-caption/movie/s01cap.bin|21|0	준비가 부족했던 각국은
-caption/movie/s01cap.bin|22|0	전통의 벨카 공군 앞에 패주했다.
-caption/movie/s01cap.bin|23|0	불과 며칠 만에
-caption/movie/s01cap.bin|24|0	산악 지대를 제외한 전역이\n점령당했다.
-caption/movie/s01cap.bin|25|0	궁지에 몰린 우스티오 정부군은
-caption/movie/s01cap.bin|26|0	외국인 용병부대를 조직하고
-caption/movie/s01cap.bin|27|0	오시아와의 연합 작전에\n희망을 걸었다.
-caption/movie/s01cap.bin|28|0	여기까지는 교과서에도\n실려 있는 이야기다.
-caption/movie/s01cap.bin|29|0	하지만 나는 자료 속에서\n묘한 공통점을 발견했다.
-caption/movie/s01cap.bin|30|0	한 용병에 관한 기록과
-caption/movie/s01cap.bin|31|0	그곳에 남겨진 '귀신'이라는 암호.
-caption/movie/s01cap.bin|32|0	정보로서는 불완전한 것이 많았지만
-caption/movie/s01cap.bin|33|0	나는 그것에 이끌렸다.
-caption/movie/s01cap.bin|34|0	나는 이 용병을 통해\n벨카 전쟁을 쫓아 보기로 했다.
-caption/movie/s01cap.bin|35|0	그 끝에는 무언가가 있을 것이다.
-caption/movie/s01cap.bin|36|0	전쟁의 숨겨진 모습일까
-caption/movie/s01cap.bin|37|0	아니면 그저 옛날이야기일까.
-caption/movie/s01cap.bin|38|0	그 용병을 직접 만나지는 못했다.
-caption/movie/s01cap.bin|39|0	존재했는지조차 불확실하다.
-caption/movie/s01cap.bin|40|0	다만 군에 있는 옛 친구들 덕분에
-caption/movie/s01cap.bin|41|0	그와 관련된 인물 몇 명을\n찾아낼 수 있었다.
-caption/movie/s01cap.bin|42|0	'외날개'는 그중 한 사람이다.
-caption/movie/s06cap.bin|0|0	이 전쟁의 본질은\n지금부터 드러난다.
+caption/movie/s01cap.bin|12|0	그 흐름을 타고 비대해져 간\n초강대국 오시아.
+caption/movie/s01cap.bin|13|0	그 경제 공황 속에서
+caption/movie/s01cap.bin|14|0	극우 정당이 정권을 잡는다.
+caption/movie/s01cap.bin|15|0	강하고 정통한 벨카를\n되찾기 위해.
+caption/movie/s01cap.bin|16|0	1995년 3월 25일
+caption/movie/s01cap.bin|17|0	우스티오에서 천연자원이\n발견된 것을 계기로
+caption/movie/s01cap.bin|18|0	마침내 벨카는\n이웃 나라를 침공하기 시작했다.
+caption/movie/s01cap.bin|19|0	'벨카 전쟁'의 개전이다.
+caption/movie/s01cap.bin|20|0	준비가 부족했던 각국은\n전통의 벨카 공군 앞에 패주했다.
+caption/movie/s01cap.bin|21|0	불과 며칠 만에
+caption/movie/s01cap.bin|22|0	산악 지대를 제외한 전역을\n점령당한 우스티오 정부군은
+caption/movie/s01cap.bin|23|0	외국인 용병부대를 조직하고
+caption/movie/s01cap.bin|24|0	오시아와의 연합 작전에\n희망을 걸었다.
+caption/movie/s01cap.bin|25|0	여기까지는 교과서에도 실려 있다.
+caption/movie/s01cap.bin|26|0	하지만 나는 자료 속에서\n기묘한 유사점을 발견했다.
+caption/movie/s01cap.bin|27|0	한 용병에 관한 기록과
+caption/movie/s01cap.bin|28|0	그곳에 남겨진\n'귀신'이라는 암호.
+caption/movie/s01cap.bin|29|0	정보로서는\n불충분한 것이 많았다.
+caption/movie/s01cap.bin|30|0	하지만 나는 그것에 이끌렸다.
+caption/movie/s01cap.bin|31|0	나는 이 용병을 통해\n벨카 전쟁을 쫓아 보기로 했다.
+caption/movie/s01cap.bin|32|0	그 끝에는 무언가가 있다.
+caption/movie/s01cap.bin|33|0	이 전쟁의 숨겨진 모습일까
+caption/movie/s01cap.bin|34|0	아니면 그저 옛날이야기일까.
+caption/movie/s01cap.bin|35|0	그 용병을\n만날 수는 없었다.
+caption/movie/s01cap.bin|36|0	존재 자체가 불확실하다.
+caption/movie/s01cap.bin|37|0	다만 '그'와 관련된 인물 몇 명을\n찾아낼 수 있었다.
+caption/movie/s01cap.bin|38|0	'외날개'는 그중 한 사람이다.
+caption/movie/s06cap.bin|0|0	이 전쟁의 본질은 지금부터다.
 caption/movie/s06cap.bin|1|0	기사와 자료에 따라\n시각이 전혀 다르다.
 caption/movie/s06cap.bin|2|0	누구나 정의가 되고\n누구나 악이 된다.
-caption/movie/s06cap.bin|3|0	누가 피해자이고\n누가 가해자인가.
+caption/movie/s06cap.bin|3|0	그리고 누가 피해자이고\n누가 가해자인가.
 caption/movie/s06cap.bin|4|0	대체 '평화'란 무엇인가.
-caption/movie/s06cap.bin|5|0	어느 전쟁에나 따라붙는\n물음이다.
-caption/movie/s06cap.bin|6|0	전장은 벨카 내부로 옮겨 가고
+caption/movie/s06cap.bin|5|0	전쟁에는 으레 따라붙는\n이야기다.
+caption/movie/s06cap.bin|6|0	전장은 벨카 내부로 옮겨 간다.
 caption/movie/s06cap.bin|7|0	'그'도 전쟁의 중심으로\n떠밀려 간다.
 caption/movie/s06cap.bin|8|0	그리고 내 관심도\n'전쟁'에서 '그'에게로 옮겨 간다.
-caption/movie/s10cap.bin|0|0	그 용병의 눈부신 활약에\n가슴이 뛰었다.
-caption/movie/s10cap.bin|1|0	'귀신'이라 불린 용병.
-caption/movie/s10cap.bin|2|0	나는 일도 잊은 채\n손에 넣은 자료를 탐독했다.
-caption/movie/s10cap.bin|3|0	그가 '귀신'이라\n불리기 시작한 무렵
-caption/movie/s10cap.bin|4|0	남벨카에는 전쟁에 지친\n분위기가 감돌고 있었다.
-caption/movie/s10cap.bin|5|0	벨카의 발상지인 북부를 지키는\n방어선이 되었기 때문인지
-caption/movie/s10cap.bin|6|0	주민들의 불만은\n한계에 이르러 있었다.
-caption/movie/s10cap.bin|7|0	각 도시는 비무장을 선언하고
-caption/movie/s10cap.bin|8|0	연합군에게 평화롭게\n문을 열어 주었다.
-caption/movie/s10cap.bin|9|0	벨카군은 방어 거점도\n구축하지 못한 채
-caption/movie/s10cap.bin|10|0	북쪽으로 후퇴를 거듭할 뿐이었다.
-caption/movie/s10cap.bin|11|0	전쟁의 끝이 다가오고 있었다.
-caption/movie/s10cap.bin|12|0	나는 옛 벨카 공군의 에이스들을\n인터뷰할 기회를 얻었다.
-caption/movie/s10cap.bin|13|0	당시 최강이라 불리던 하늘의 지배자들.
-caption/movie/s10cap.bin|14|0	그들 또한 '그'를 알고 있었다.
-caption/movie/s10cap.bin|15|0	나는 '그'의 발자취를 쫓아\n국경을 넘었다.
-caption/movie/s10cap.bin|16|0	그들이 본 전쟁과\n내가 쫓는 '귀신'의 존재.
-caption/movie/s10cap.bin|17|0	당사자들의 목소리를\n모두 남기려 한다.
+caption/movie/s10cap.bin|0|0	'귀신'이라 불린 용병.\n그 눈부신 활약에 가슴이 뛰었다.
+caption/movie/s10cap.bin|1|0	일도 잊은 채\n손에 넣은 자료를 탐독했다.
+caption/movie/s10cap.bin|2|0	그가 '귀신'이라\n불리기 시작한 이 무렵
+caption/movie/s10cap.bin|3|0	남벨카에는 전쟁에 지친\n분위기가 감돌기 시작했다.
+caption/movie/s10cap.bin|4|0	벨카의 발상지인 북부를 지키는\n방어선이 되었기 때문인지
+caption/movie/s10cap.bin|5|0	주민들의 불만은\n한계에 이르러 있었다.
+caption/movie/s10cap.bin|6|0	각 도시는 비무장을 선언하고
+caption/movie/s10cap.bin|7|0	피 한 방울 흘리지 않은 채\n연합군에게 문을 열었다.
+caption/movie/s10cap.bin|8|0	벨카군은 방어 거점도\n제대로 구축하지 못한 채
+caption/movie/s10cap.bin|9|0	북쪽으로 철수만 되풀이했다.
+caption/movie/s10cap.bin|10|0	전쟁이 끝나는 발소리가\n다가오고 있었다.
+caption/movie/s10cap.bin|11|0	나는 '외날개'를 만나기 전에\n어떤 관계자들과 접촉을 꾀했다.
+caption/movie/s10cap.bin|12|0	당시 최강을 자랑하던\n옛 벨카 공군의 에이스들.
+caption/movie/s10cap.bin|13|0	나는 '그'의 발자취를 쫓아\n국경을 넘었다.
+caption/movie/s10cap.bin|14|0	그들이 본 전쟁과\n내가 쫓는 '귀신'의 존재.
+caption/movie/s10cap.bin|15|0	당사자들의 목소리를\n모두 남기려 한다.
 caption/movie/s12cap.bin|0|0	―1995년 6월 6일
-caption/movie/s12cap.bin|1|0	당시 학생이던 나도
-caption/movie/s12cap.bin|2|0	그날 뉴스에서 본 영상을\n잊을 수 없다.
-caption/movie/s12cap.bin|3|0	벨카인들은 자기 땅에서\n일곱 발의 핵을 터뜨렸다.
+caption/movie/s12cap.bin|1|0	당시 학생이던 내 머릿속에도
+caption/movie/s12cap.bin|2|0	그날의 뉴스 영상은\n선명히 새겨져 있다.
+caption/movie/s12cap.bin|3|0	벨카 땅에서 그들의 손으로\n일곱 발의 핵이 폭발했다.
 caption/movie/s12cap.bin|4|0	벨카의 옛 강국주의자들은
 caption/movie/s12cap.bin|5|0	연합군이 자국에 들어오는 것을\n용납할 수 없었던 걸까.
-caption/movie/s12cap.bin|6|0	여기서부터 북쪽은 '벨카의 성지'라고\n말하고 싶었던 걸까.
-caption/movie/s12cap.bin|7|0	공식 기록에 따르면\n사망자는 1만 2천 명이 넘는다.
-caption/movie/s12cap.bin|8|0	모든 것을 휩쓴 처절한 자결이었다.
-caption/movie/s12cap.bin|9|0	남은 것은 참혹한 풍경뿐.
-caption/movie/s12cap.bin|10|0	벨카 사람들은 그것을\n어떻게 바라보았을까.
-caption/movie/s12cap.bin|11|0	그리고 하늘에서 내려다본\n'그'는 무엇을 생각했을까.
+caption/movie/s12cap.bin|6|0	그들은 말하고 싶었던 걸까.
+caption/movie/s12cap.bin|7|0	여기서부터 북쪽은\n'벨카의 성지'라고.
+caption/movie/s12cap.bin|8|0	공식 기록에 따르면\n사상자는 1만 2천 명에 이른다.
+caption/movie/s12cap.bin|9|0	모든 것을 끌어들인\n처절한 자결 행위.
+caption/movie/s12cap.bin|10|0	남겨진 참혹한 광경.
+caption/movie/s12cap.bin|11|0	벨카 사람들은 그것을\n어떻게 바라보았을까.
+caption/movie/s12cap.bin|12|0	그리고 그 하늘에 있던 '그'는\n무엇을 생각했을까.
 caption/movie/s14cap.bin|0|0	―1995년 6월 20일
-caption/movie/s14cap.bin|1|0	남벨카 국경의 도시 루멘에서
-caption/movie/s14cap.bin|2|0	정전 조약이 체결되었다.
-caption/movie/s14cap.bin|3|0	오시아에 유리한\n일방적인 조약이었다.
-caption/movie/s14cap.bin|4|0	지난 몇 년간 끊임없이 요동치던\n각국의 국경선도
-caption/movie/s14cap.bin|5|0	수많은 목숨을 대가로\n마침내 안정을 찾는다.
-caption/movie/s14cap.bin|6|0	전장은 테이블 위로 옮겨 갔고
-caption/movie/s14cap.bin|7|0	각국의 정치가들은\n치열하게 다투었다.
-caption/movie/s14cap.bin|8|0	전쟁의 최대 원인이라는\n지하자원의 이권을 둘러싸고.
-caption/movie/s14cap.bin|9|0	그렇게 반년이 흘러갔다.
-caption/movie/s14cap.bin|10|0	공백의 반년.
-caption/movie/s14cap.bin|11|0	그곳에 숨겨진 진실이 있었기에\n나는 이 시기에 주목했다.
-caption/movie/s14cap.bin|12|0	그리고 '그'를 쫓아온 것이\n틀리지 않았음을 알았다.
+caption/movie/s14cap.bin|1|0	남벨카 국경의 도시 루멘에서\n정전 조약이 체결되었다.
+caption/movie/s14cap.bin|2|0	오시아에 유리한 일방적인 조약.
+caption/movie/s14cap.bin|3|0	몇 년에 걸쳐\n요동치던 국경선도
+caption/movie/s14cap.bin|4|0	큰 대가를 치르고서야\n마침내 안정을 찾는다.
+caption/movie/s14cap.bin|5|0	전장은 테이블 위로 옮겨 갔고
+caption/movie/s14cap.bin|6|0	각국의 정치가들은\n치열하게 다투었다.
+caption/movie/s14cap.bin|7|0	이 전쟁의 최대 원인이라는\n지하자원의 이권을 둘러싸고.
+caption/movie/s14cap.bin|8|0	그렇게 반년의 시간이 흘러간다.
+caption/movie/s14cap.bin|9|0	공백의 반년.
+caption/movie/s14cap.bin|10|0	그렇다, 여기부터가 숨겨진 진실의 역사.\n나는 그 사실에 눈이 휘둥그레졌다.
+caption/movie/s14cap.bin|11|0	'그'를 쫓아온 것은\n틀리지 않았던 것이다.
 caption/movie/s17cap.bin|0|0	이것이 숨겨진 또 하나의 역사.
 caption/movie/s17cap.bin|1|0	'그'의 소식도 여기서 끊긴다.
-caption/movie/s17cap.bin|2|0	일곱 발의 핵이\n세계에 준 충격은 컸다.
-caption/movie/s17cap.bin|3|0	그 참상을 목격한 승전국들은
+caption/movie/s17cap.bin|2|0	일곱 발의 핵이 미친 영향은 컸고
+caption/movie/s17cap.bin|3|0	그것을 눈앞에서 본 승전국들은
 caption/movie/s17cap.bin|4|0	세계적인 군축으로 나아간다.
 caption/movie/s17cap.bin|5|0	마치 스스로를 경계하듯이.
-caption/movie/s17cap.bin|6|0	또한 'V2'의 존재도 은폐되었다.
-caption/movie/s17cap.bin|7|0	종전 후에 일어난 사건은\n사람들의 기억에서 지워졌고
-caption/movie/s17cap.bin|8|0	그들 또한 역사의 어둠 속에\n봉인되었다.
-caption/movie/s17cap.bin|9|0	이것도 평화의 한 모습일지 모른다.
-caption/movie/s17cap.bin|10|0	이렇게 이야기의 막은 내린다.
+caption/movie/s17cap.bin|6|0	또한 'V2'의 존재도 은폐된다.
+caption/movie/s17cap.bin|7|0	종전 후에 일어난 사건은\n사람들의 기억에서 사라지고
+caption/movie/s17cap.bin|8|0	그들도 함께 역사의 어둠 속에\n봉인된 것이다.
+caption/movie/s17cap.bin|9|0	이것도 평화의\n한 모습일지 모른다.
+caption/movie/s17cap.bin|10|0	―이렇게 이야기의 막은 내린다.
 caption/movie/s17cap.bin|11|0	하지만 그들 자신의 이야기가\n끝난 것은 아니다.
-caption/movie/v0la1cap.bin|0|0	아, 그 녀석?
+caption/movie/srcap.bin|0|0	.
+caption/movie/v0la1cap.bin|0|0	그 녀석 말인가.
 caption/movie/v0la1cap.bin|1|0	그래, 알고 있지.
 caption/movie/v0la1cap.bin|2|0	얘기하자면 길어.
-caption/movie/v0la1cap.bin|3|0	오래된 이야기야.
+caption/movie/v0la1cap.bin|3|0	그래, 오래된 이야기야.
 caption/movie/v0la1cap.bin|4|0	알고 있나?
 caption/movie/v0la1cap.bin|5|0	에이스는 세 부류로 나뉜다.
 caption/movie/v0la1cap.bin|6|0	강함을 추구하는 자.
@@ -253,513 +230,568 @@ caption/movie/v0la1cap.bin|8|0	전황을 읽을 줄 아는 자.
 caption/movie/v0la1cap.bin|9|0	이 셋이지.
 caption/movie/v0la1cap.bin|10|0	그 녀석은…
 caption/movie/v0la1cap.bin|11|0	분명 에이스였어.
-caption/movie/v0la1cap.bin|12|0	그는 '외날개 요정'이라 불린\n전투기 조종사로
-caption/movie/v0la1cap.bin|13|0	내가 쫓는 인물의 옛 동료다.
+caption/movie/v0la1cap.bin|12|0	그는 '외날개 요정'이라\n불린 용병.
+caption/movie/v0la1cap.bin|13|0	내가 쫓는 '어떤 인물'의\n옛 동료다.
 caption/movie/v0la1cap.bin|14|0	10년 전
 caption/movie/v0la1cap.bin|15|0	세계를 휩쓴 전쟁이 있었다.
-caption/movie/v0la1cap.bin|16|0	'벨카 전쟁'
+caption/movie/v0la1cap.bin|16|0	―'벨카 전쟁'
 caption/movie/v0la1cap.bin|17|0	그 하늘에 궤적을 그리고
-caption/movie/v0la1cap.bin|18|0	역사에서 사라진 조종사가 있었다.
+caption/movie/v0la1cap.bin|18|0	역사에서 사라진\n전투기 조종사가 있었다.
 caption/movie/v0la1cap.bin|19|0	두려움과 경의 사이에서 살았던\n한 사람의 용병.
 caption/movie/v0la1cap.bin|20|0	나는 '그'를 쫓고 있다.
 caption/movie/v0la1cap.bin|21|0	그리고…
 caption/movie/v0la1cap.bin|22|0	'외날개'의 말로\n이야기의 막이 오른다.
-caption/movie/v0la1cap.bin|23|0	눈이 내리는 추운 날이었지…
-caption/movie/v1aa1cap.bin|0|0	'로트 대' 대장
-caption/movie/v1aa1cap.bin|1|0	전 벨카 공군 제2항공사단
-caption/movie/v1aa1cap.bin|2|0	제52전투비행대 소속
-caption/movie/v1aa1cap.bin|3|0	데틀레프 플라이셔.
-caption/movie/v1aa1cap.bin|4|0	통칭 '붉은 제비'
-caption/movie/v1aa1cap.bin|5|0	빼어난 외모와 실력으로\n군의 간판으로 쓰였던 남자.
-caption/movie/v1aa1cap.bin|6|0	현재는 딘스마르크 대학의\n역사학 교수로 있다.
-caption/movie/v1aa1cap.bin|7|0	그 시절 나는 긍지로 가득했다.
-caption/movie/v1aa1cap.bin|8|0	벨카의 위신을 걸고\n승리로 이끌고 싶었지.
-caption/movie/v1aa1cap.bin|9|0	따뜻한 곳에 앉아 있어서는\n아무것도 해결되지 않아.
-caption/movie/v1aa1cap.bin|10|0	우리 편대의 임무는\nB7R의 제공권 유지였다.
-caption/movie/v1aa1cap.bin|11|0	결코 더럽혀져서는 안 될\n중요한 공역이었지.
-caption/movie/v1aa1cap.bin|12|0	그날 군 본부의\n지원 명령을 듣고
-caption/movie/v1aa1cap.bin|13|0	나는 분노를 느꼈다.
-caption/movie/v1aa1cap.bin|14|0	고작 용병 두 기 때문에\n주둔 부대가 혼란에 빠졌다니.
-caption/movie/v1aa1cap.bin|15|0	정통 벨카 공군이\n용병 따위에게 질 리가 없지.
-caption/movie/v1aa1cap.bin|16|0	그러나 내 긍지도 원탁도\n더럽혀지고 말았다.
-caption/movie/v1aa1cap.bin|17|0	무엇이 달랐던 걸까.
-caption/movie/v1aa1cap.bin|18|0	뭐, 어찌 되었든
-caption/movie/v1aa1cap.bin|19|0	그자 덕분에 내가 그리던 것과는
-caption/movie/v1aa1cap.bin|20|0	전혀 다른 인생을 걷게 되었다.
+caption/movie/v0la1cap.bin|23|0	그건 눈이 내리는\n추운 날이었지.
+caption/movie/v1aa1cap.bin|0|0	전 벨카 공군 제2항공사단\n제52전투비행대 '로트 대' 대장
+caption/movie/v1aa1cap.bin|1|0	데틀레프 플라이셔.
+caption/movie/v1aa1cap.bin|2|0	통칭 '붉은 제비'.
+caption/movie/v1aa1cap.bin|3|0	그 외모와 실력 때문에\n군의 간판으로 이용된 남자.
+caption/movie/v1aa1cap.bin|4|0	현재는 딘스마르크 대학에서\n역사학 교수로 일하고 있다.
+caption/movie/v1aa1cap.bin|5|0	그 시절 나는 긍지로 가득했다.
+caption/movie/v1aa1cap.bin|6|0	벨카의 위신을 걸고\n승리로 이끌기 위해.
+caption/movie/v1aa1cap.bin|7|0	따뜻한 곳에 있어서는\n아무것도 해결되지 않지.
+caption/movie/v1aa1cap.bin|8|0	우리 편대의 임무는\nB7R의 제공권 유지였다.
+caption/movie/v1aa1cap.bin|9|0	그래, 결코 더럽혀져서는 안 될\n중요한 공역이었지.
+caption/movie/v1aa1cap.bin|10|0	그날 군 본부의\n지원 명령을 듣고
+caption/movie/v1aa1cap.bin|11|0	나는 분노를 느꼈다.
+caption/movie/v1aa1cap.bin|12|0	혼란에 빠진 주둔 부대.
+caption/movie/v1aa1cap.bin|13|0	상대는 용병,\n그것도 고작 두 기였다.
+caption/movie/v1aa1cap.bin|14|0	정통 벨카 공군이\n용병 따위에게 질 리가 없지.
+caption/movie/v1aa1cap.bin|15|0	그러나 내 긍지도 원탁도\n더럽혀지고 말았다.
+caption/movie/v1aa1cap.bin|16|0	무엇이 달랐던 걸까.
+caption/movie/v1aa1cap.bin|17|0	뭐, 어찌 되었든\n그자 덕분에
+caption/movie/v1aa1cap.bin|18|0	전혀 다른 인생을\n걷게 되었다.
 caption/movie/v1ba1cap.bin|0|0	베른하르트 슈미트.
 caption/movie/v1ba1cap.bin|1|0	올빼미의 눈을 가진 남자.
-caption/movie/v1ba1cap.bin|2|0	'그륀 대' 대장
-caption/movie/v1ba1cap.bin|3|0	전 벨카 공군 제10항공사단
-caption/movie/v1ba1cap.bin|4|0	제8전투비행대 소속
-caption/movie/v1ba1cap.bin|5|0	각지의 전장에서 공을 세우고
-caption/movie/v1ba1cap.bin|6|0	임기응변의 전술로\n에이스의 자리까지 올랐다.
-caption/movie/v1ba1cap.bin|7|0	원탁으로 향할 때부터\n왠지 느낌이 안 좋았어.
-caption/movie/v1ba1cap.bin|8|0	고작 두 기를 상대로\n왜 이리 애를 먹나 싶었지.
-caption/movie/v1ba1cap.bin|9|0	뭐, 잠깐의 혼란일 뿐\n도착할 때쯤엔 끝났을 줄 알았어.
-caption/movie/v1ba1cap.bin|10|0	벨카 공군이라면\n다들 전투의 프로니까.
-caption/movie/v1ba1cap.bin|11|0	그런데 상황을 보고는\n내 눈을 의심했지.
-caption/movie/v1ba1cap.bin|12|0	피아식별장치가\n고장 난 줄 알았다니까.
-caption/movie/v1ba1cap.bin|13|0	레이더에 적이\n아직 둘이나 남아 있었어.
-caption/movie/v1ba1cap.bin|14|0	부대 녀석들도 같은 반응이었지.
-caption/movie/v1ba1cap.bin|15|0	"이거 진짜 현실이구나" 하고.
-caption/movie/v1ba1cap.bin|16|0	전장에는 가끔\n그런 놈이 나타나.
-caption/movie/v1ba1cap.bin|17|0	특별한 놈 말이야.
-caption/movie/v1ba1cap.bin|18|0	나는 눈을 부릅뜨고\n상황을 살폈어.
-caption/movie/v1ba1cap.bin|19|0	지형, 기류
-caption/movie/v1ba1cap.bin|20|0	놈의 기체, 기동, 남은 탄까지.
-caption/movie/v1ba1cap.bin|21|0	해볼 만하다고 판단했지.
-caption/movie/v1ba1cap.bin|22|0	내 눈이 틀린 건 아니었는데
-caption/movie/v1ba1cap.bin|23|0	놈은 내 예상을\n훨씬 뛰어넘었어.
-caption/movie/v1ca1cap.bin|0|0	'인디고 대' 대장
-caption/movie/v1ca1cap.bin|1|0	전 벨카 공군 제7항공사단
-caption/movie/v1ca1cap.bin|2|0	제51전투비행대 소속
-caption/movie/v1ca1cap.bin|3|0	디미트리 하인리히.
-caption/movie/v1ca1cap.bin|4|0	날카롭고 우아한 비행으로
-caption/movie/v1ca1cap.bin|5|0	'푸른 왜가리'라 불린 에이스.
-caption/movie/v1ca1cap.bin|6|0	현재는 가업을 이어\n바쁜 나날을 보내고 있다.
-caption/movie/v1ca1cap.bin|7|0	그날 출격 직전에\n담당 공역이 변경되었다.
-caption/movie/v1ca1cap.bin|8|0	원래 내 담당은\n전황이 안정된 동부 전선이었지.
-caption/movie/v1ca1cap.bin|9|0	그것이 B7R로 바뀐 거야.
-caption/movie/v1ca1cap.bin|10|0	기체도 조종사도
-caption/movie/v1ca1cap.bin|11|0	무섭게 소모되던 '원탁'으로.
-caption/movie/v1ca1cap.bin|12|0	그리고 그곳에서 그를 만났다.
-caption/movie/v1ca1cap.bin|13|0	이글 한 기만 거느린\n단 두 기의 편대.
-caption/movie/v1ca1cap.bin|14|0	하지만 선봉 부대는\n전혀 상대가 되지 않았어.
-caption/movie/v1ca1cap.bin|15|0	위험하다고 직감했지.\n이 용병은 강하다고.
-caption/movie/v1ca1cap.bin|16|0	그런데 싸워 보니\n눈에 띄는 게 있었다.
-caption/movie/v1ca1cap.bin|17|0	움직임에 망설임이 있었어.
-caption/movie/v1ca1cap.bin|18|0	파고들 만한 빈틈이었지.
-caption/movie/v1ca1cap.bin|19|0	나는 이겼다고 확신했다.
-caption/movie/v1ca1cap.bin|20|0	그는 아직 젊었어.
-caption/movie/v1ca1cap.bin|21|0	자신만의 전투 규칙이\n완성되지 않았던 거지.
-caption/movie/v1ca1cap.bin|22|0	하지만 정신을 차려 보니
-caption/movie/v1ca1cap.bin|23|0	떨어지고 있던 건 나였다.
-caption/movie/v1dk2cap.bin|0|0	'겔프 대' 2번기
-caption/movie/v1dk2cap.bin|1|0	전 벨카 공군 제5항공사단
-caption/movie/v1dk2cap.bin|2|0	제23전투비행대 소속
-caption/movie/v1dk2cap.bin|3|0	라이너 알트만.
-caption/movie/v1dk2cap.bin|4|0	수도가 해방되던 날\n그는 디렉투스의 하늘을 날았다.
-caption/movie/v1dk2cap.bin|5|0	그리고 지금도 그곳에 있다.
-caption/movie/v1dk2cap.bin|6|0	그를 만난 건\n바로 이 하늘 위였어.
-caption/movie/v1dk2cap.bin|7|0	그날의 미사일 경보음이\n아직도 귓가에 맴돌아.
-caption/movie/v1dk2cap.bin|8|0	남부 방어선에서\n요격 임무를 마치고 돌아오는데
-caption/movie/v1dk2cap.bin|9|0	갑자기 디렉투스로\n날아가라는 명령을 받았지.
-caption/movie/v1dk2cap.bin|10|0	당시엔 드문 일도 아니었어.
-caption/movie/v1dk2cap.bin|11|0	기본적인 정비도\n제대로 받지 못한 채
-caption/movie/v1dk2cap.bin|12|0	출격만 되풀이했으니까.
-caption/movie/v1dk2cap.bin|13|0	어느 부대나 마찬가지였지.
-caption/movie/v1dk2cap.bin|14|0	우리는 작전 공역에 늦게 도착했어.
-caption/movie/v1dk2cap.bin|15|0	주둔 부대는 이미 철수했고
-caption/movie/v1dk2cap.bin|16|0	거리에는 종소리가\n울려 퍼지고 있었지.
-caption/movie/v1dk2cap.bin|17|0	그리고 사람들이 올려다보는 곳에\n그의 기체가 있었어.
-caption/movie/v1dk2cap.bin|18|0	그의 기동에는\n감정이 보이지 않았어.
-caption/movie/v1dk2cap.bin|19|0	인간이 아닌 무언가와\n싸우는 기분이었지.
-caption/movie/v1dk2cap.bin|20|0	한시라도 빨리\n끝내고 싶었어.
-caption/movie/v1dm2cap.bin|0|0	'겔프 대' 2번기
-caption/movie/v1dm2cap.bin|1|0	전 벨카 공군 제5항공사단
-caption/movie/v1dm2cap.bin|2|0	제23전투비행대 소속
-caption/movie/v1dm2cap.bin|3|0	라이너 알트만.
-caption/movie/v1dm2cap.bin|4|0	수도가 해방되던 날\n그는 디렉투스의 하늘을 날았다.
-caption/movie/v1dm2cap.bin|5|0	그리고 지금도 그곳에 있다.
-caption/movie/v1dm2cap.bin|6|0	그를 만난 건\n바로 이 하늘 위였어.
-caption/movie/v1dm2cap.bin|7|0	그날의 미사일 경보음이\n아직도 귓가에 맴돌아.
-caption/movie/v1dm2cap.bin|8|0	남부 방어선에서\n요격 임무를 마치고 돌아오는데
-caption/movie/v1dm2cap.bin|9|0	갑자기 디렉투스로\n날아가라는 명령을 받았지.
-caption/movie/v1dm2cap.bin|10|0	당시엔 드문 일도 아니었어.
-caption/movie/v1dm2cap.bin|11|0	기본적인 정비도\n제대로 받지 못한 채
-caption/movie/v1dm2cap.bin|12|0	출격만 되풀이했으니까.
-caption/movie/v1dm2cap.bin|13|0	어느 부대나 마찬가지였지.
-caption/movie/v1dm2cap.bin|14|0	우리는 작전 공역에 늦게 도착했어.
-caption/movie/v1dm2cap.bin|15|0	주둔 부대는 이미 철수했고
-caption/movie/v1dm2cap.bin|16|0	거리에는 종소리가\n울려 퍼지고 있었지.
-caption/movie/v1dm2cap.bin|17|0	그리고 사람들이 올려다보는 곳에\n그의 기체가 있었어.
-caption/movie/v1dm2cap.bin|18|0	그는 집요하게 쫓아왔어.
-caption/movie/v1dm2cap.bin|19|0	겨우 떨쳐 냈다 싶으면\n곧바로 다시 따라붙었지.
-caption/movie/v1dm2cap.bin|20|0	그치지 않는 미사일 경보음에\n난생처음 공포를 느꼈어.
-caption/movie/v1dn2cap.bin|0|0	'겔프 대' 2번기
-caption/movie/v1dn2cap.bin|1|0	전 벨카 공군 제5항공사단
-caption/movie/v1dn2cap.bin|2|0	제23전투비행대 소속
-caption/movie/v1dn2cap.bin|3|0	라이너 알트만.
-caption/movie/v1dn2cap.bin|4|0	수도가 해방되던 날\n그는 디렉투스의 하늘을 날았다.
-caption/movie/v1dn2cap.bin|5|0	그리고 지금도 그곳에 있다.
-caption/movie/v1dn2cap.bin|6|0	그를 만난 건\n바로 이 하늘 위였어.
-caption/movie/v1dn2cap.bin|7|0	그날의 미사일 경보음이\n아직도 귓가에 맴돌아.
-caption/movie/v1dn2cap.bin|8|0	남부 방어선에서\n요격 임무를 마치고 돌아오는데
-caption/movie/v1dn2cap.bin|9|0	갑자기 디렉투스로\n날아가라는 명령을 받았지.
-caption/movie/v1dn2cap.bin|10|0	당시엔 드문 일도 아니었어.
-caption/movie/v1dn2cap.bin|11|0	기본적인 정비도\n제대로 받지 못한 채
-caption/movie/v1dn2cap.bin|12|0	출격만 되풀이했으니까.
-caption/movie/v1dn2cap.bin|13|0	어느 부대나 마찬가지였지.
-caption/movie/v1dn2cap.bin|14|0	우리는 작전 공역에 늦게 도착했어.
-caption/movie/v1dn2cap.bin|15|0	주둔 부대는 이미 철수했고
-caption/movie/v1dn2cap.bin|16|0	거리에는 종소리가\n울려 퍼지고 있었지.
-caption/movie/v1dn2cap.bin|17|0	그리고 사람들이 올려다보는 곳에\n그의 기체가 있었어.
-caption/movie/v1dn2cap.bin|18|0	내 속을 꿰뚫어 보는 것 같았어.
-caption/movie/v1dn2cap.bin|19|0	언제나 나보다\n한 수 앞서 있었지.
-caption/movie/v1dn2cap.bin|20|0	모든 기동을 간파당하고\n우리는 쓸 수 있는 수를 다 썼어.
-caption/movie/v1ea3cap.bin|0|0	'대머리수리'라 불리며\n독전대를 이끌었던 남자.
-caption/movie/v1ea3cap.bin|1|0	'슈바르체 대' 대장\n도미니크 주보프.
-caption/movie/v1ea3cap.bin|2|0	전 벨카 공군
-caption/movie/v1ea3cap.bin|3|0	제13야간전투항공단
-caption/movie/v1ea3cap.bin|4|0	제6전투비행대 소속
-caption/movie/v1ea3cap.bin|5|0	종전 후 전범 재판을\n피해 도주했다.
-caption/movie/v1ea3cap.bin|6|0	탈주자 사냥꾼이\n쫓기는 신세가 되었다.
-caption/movie/v1ea3cap.bin|7|0	이런 곳이라 미안하군.
-caption/movie/v1ea3cap.bin|8|0	직업상 낮에는\n활동하지 않거든.
-caption/movie/v1ea3cap.bin|9|0	당시 내 일은 말이지
-caption/movie/v1ea3cap.bin|10|0	'탈주자 사냥꾼'이라는 거였어.
-caption/movie/v1ea3cap.bin|11|0	명령만 떨어지면\n동료라도 격추했지.
-caption/movie/v1ea3cap.bin|12|0	그날도 도주기를\n격추하라는 명령이 내려왔어.
-caption/movie/v1ea3cap.bin|13|0	별로 특별할 것도 없었지.
-caption/movie/v1ea3cap.bin|14|0	하지만…
-caption/movie/v1ea3cap.bin|15|0	그날만큼은 좀 달랐어.
-caption/movie/v1ea3cap.bin|16|0	목표가 신참이 아니라
-caption/movie/v1ea3cap.bin|17|0	벨카 공군 최고의\n에이스였거든.
-caption/movie/v1ea3cap.bin|18|0	그놈이 하필 난장판인\n원탁으로 도망친 거야.
-caption/movie/v1ea3cap.bin|19|0	소문대로 머리가\n잘 돌아가는 놈이었어.
-caption/movie/v1ea3cap.bin|20|0	하지만 문제는\n그게 아니었지.
-caption/movie/v1ea3cap.bin|21|0	그 앞에 '외날개'와 '그놈',\n소문의 용병 콤비가 있었던 거야.
-caption/movie/v1ea3cap.bin|22|0	그 녀석들 덕분에
-caption/movie/v1ea3cap.bin|23|0	목표를 놓쳐 버렸지.
-caption/movie/v1ea3cap.bin|24|0	이렇게 된 이상\n그놈들이라도 잡으려 했는데
-caption/movie/v1ea3cap.bin|25|0	뭐, 당연히
-caption/movie/v1ea3cap.bin|26|0	거기서 내 운이 다한 거지.
-caption/movie/v1fa3cap.bin|0|0	'슈네 대' 대장
-caption/movie/v1fa3cap.bin|1|0	전 벨카 공군 제22항공사단
-caption/movie/v1fa3cap.bin|2|0	제4전투비행대 소속
-caption/movie/v1fa3cap.bin|3|0	에리히 힐렌베란트.
-caption/movie/v1fa3cap.bin|4|0	출세욕도 없이
-caption/movie/v1fa3cap.bin|5|0	그저 전투기 조종사로\n살아가기를 바랐던 남자.
-caption/movie/v1fa3cap.bin|6|0	현재는 민간 항공기의\n비행 교관으로 일하고 있다.
-caption/movie/v1fa3cap.bin|7|0	피격된 순간\n나는 레버를 당겼고
-caption/movie/v1fa3cap.bin|8|0	불길에 휩싸인 기체에서\n간신히 탈출했다.
-caption/movie/v1fa3cap.bin|9|0	폭풍에 떠밀리며
-caption/movie/v1fa3cap.bin|10|0	내려선 곳은\n'원탁'의 발치였지.
-caption/movie/v1fa3cap.bin|11|0	끝없이 넓기만 한\n황량한 벌판이었어.
-caption/movie/v1fa3cap.bin|12|0	수색대가 올 때까지\n얼마나 기다려야 할까.
-caption/movie/v1fa3cap.bin|13|0	'원탁' 안은\n전파 간섭이 심해서
-caption/movie/v1fa3cap.bin|14|0	구조 신호가 닿을\n가능성도 낮았어.
-caption/movie/v1fa3cap.bin|15|0	막막하더군.
-caption/movie/v1fa3cap.bin|16|0	그건 그렇고 이번엔\n정말 보기 좋게 당했지.
-caption/movie/v1fa3cap.bin|17|0	이제 물러날 때가\n됐다고 느꼈어.
-caption/movie/v1fa3cap.bin|18|0	그런데 바로 그때
-caption/movie/v1fa3cap.bin|19|0	머리 위로 굉음이 지나갔어.
-caption/movie/v1fa3cap.bin|20|0	그 녀석의 기체였지.
-caption/movie/v1fa3cap.bin|21|0	유유히 나는 그 모습에\n질투가 났어.
-caption/movie/v1fa3cap.bin|22|0	그래서 수색대를 기다리지 않고\n가까운 기지로 걷기 시작했지.
-caption/movie/v1fa3cap.bin|23|0	어서 돌아가 그 녀석과\n다시 싸우고 싶었거든.
-caption/movie/v1fa3cap.bin|24|0	결국 꼬박 사흘이나\n걸렸지만 말이야.
-caption/movie/v1ga3cap.bin|0|0	'질버 대' 대장
-caption/movie/v1ga3cap.bin|1|0	전 벨카 공군 제51항공사단
-caption/movie/v1ga3cap.bin|2|0	제126전투비행대 소속
-caption/movie/v1ga3cap.bin|3|0	디트리히 켈러만.
-caption/movie/v1ga3cap.bin|4|0	한때 벨카 최고의 에이스였고
-caption/movie/v1ga3cap.bin|5|0	공군 사관학교에서는\n호랑이 교관이었다.
-caption/movie/v1ga3cap.bin|6|0	1995년
-caption/movie/v1ga3cap.bin|7|0	열세에 몰린 군은 사기를 높이고자\n그를 다시 전선으로 보냈다.
-caption/movie/v1ga3cap.bin|8|0	실력이 좋더군.
-caption/movie/v1ga3cap.bin|9|0	소문만 듣고는 아직\n젊은 용병인 줄로만 알았는데
-caption/movie/v1ga3cap.bin|10|0	그때보다 성장해 있었어.
-caption/movie/v1ga3cap.bin|11|0	비행은 아직 완벽하지 않았지만
-caption/movie/v1ga3cap.bin|12|0	싸우는 방식에서는\n그만의 규칙이 보였네.
-caption/movie/v1ga3cap.bin|13|0	전장에서 중요한 것은\n증오를 품지 않는 것, 살아남는 것
+caption/movie/v1ba1cap.bin|2|0	전 벨카 공군 제10항공사단\n제8전투비행대 '그륀 대' 대장
+caption/movie/v1ba1cap.bin|3|0	각지의 전장에서\n임기응변의 전략으로 공을 세워
+caption/movie/v1ba1cap.bin|4|0	에이스의 자리까지 올랐다.
+caption/movie/v1ba1cap.bin|5|0	'원탁'으로 가던 도중부터\n이상한 기분이 들었어.
+caption/movie/v1ba1cap.bin|6|0	고작 두 기를 상대로\n왜 이리 애를 먹나 하고.
+caption/movie/v1ba1cap.bin|7|0	뭐, 혼란도 잠깐일 테고
+caption/movie/v1ba1cap.bin|8|0	이미 끝났겠거니 생각했지.
+caption/movie/v1ba1cap.bin|9|0	벨카 공군이라면\n다들 전투의 프로니까.
+caption/movie/v1ba1cap.bin|10|0	그런데 그걸 보고는\n농담인가 싶었어.
+caption/movie/v1ba1cap.bin|11|0	피아식별장치가 고장 났나\n의심할 정도였지.
+caption/movie/v1ba1cap.bin|12|0	적의 반응이 둘이나\n남아 있는 거야.
+caption/movie/v1ba1cap.bin|13|0	부대 녀석들도 같은 반응이었어.
+caption/movie/v1ba1cap.bin|14|0	아, 이건 현실이구나 했지.
+caption/movie/v1ba1cap.bin|15|0	전장에는 가끔\n그런 놈이 나타나.
+caption/movie/v1ba1cap.bin|16|0	특이체질이라는 거지.
+caption/movie/v1ba1cap.bin|17|0	나는 눈을 부릅뜨고\n상황을 확인했어.
+caption/movie/v1ba1cap.bin|18|0	지형, 기류…
+caption/movie/v1ba1cap.bin|19|0	놈의 기체, 기동, 남은 탄 수.
+caption/movie/v1ba1cap.bin|20|0	할 수 있겠다고 판단했지.
+caption/movie/v1ba1cap.bin|21|0	그런데 예상을 뛰어넘더군.
+caption/movie/v1ba1cap.bin|22|0	내 눈이 틀린 건\n아니었는데 말이야.
+caption/movie/v1ca1cap.bin|0|0	전 벨카 공군 제7항공사단\n제51전투비행대 '인디고 대' 대장
+caption/movie/v1ca1cap.bin|1|0	디미트리 하인리히.
+caption/movie/v1ca1cap.bin|2|0	날카롭고 우아한 비행으로
+caption/movie/v1ca1cap.bin|3|0	'푸른 왜가리'라 불린 에이스.
+caption/movie/v1ca1cap.bin|4|0	현재는 가업을 이어\n바쁜 나날을 보내고 있다.
+caption/movie/v1ca1cap.bin|5|0	그날 출격 직전에\n담당 공역이 변경되었다.
+caption/movie/v1ca1cap.bin|6|0	내 담당은 전황이 안정된\n동부 전선이었지.
+caption/movie/v1ca1cap.bin|7|0	그것이 B7R…
+caption/movie/v1ca1cap.bin|8|0	기체도 조종사도 무섭게\n소모되던 '원탁'으로 바뀐 거야.
+caption/movie/v1ca1cap.bin|9|0	그리고 그곳에서 그를 만났다.
+caption/movie/v1ca1cap.bin|10|0	이글 한 기만 거느린\n두 기 편대.
+caption/movie/v1ca1cap.bin|11|0	하지만 선봉 부대는\n전혀 상대가 되지 않았어.
+caption/movie/v1ca1cap.bin|12|0	이거 위험하다고 직감했지.\n이 용병은 강하다고.
+caption/movie/v1ca1cap.bin|13|0	그런데 싸워 보니 알겠더군.
+caption/movie/v1ca1cap.bin|14|0	움직임에 망설임이 있었다.
+caption/movie/v1ca1cap.bin|15|0	아직 조금이나마\n무른 면이 보였던 거야.
+caption/movie/v1ca1cap.bin|16|0	나는 이겼다고 확신했다.
+caption/movie/v1ca1cap.bin|17|0	그는 젊어.
+caption/movie/v1ca1cap.bin|18|0	그의 전투 규칙은\n아직 완성되지 않은 거지.
+caption/movie/v1ca1cap.bin|19|0	하지만 정신을 차려 보니
+caption/movie/v1ca1cap.bin|20|0	떨어지고 있던 건 나였다.
+caption/movie/v1dk2cap.bin|0|0	전 벨카 공군 제5항공사단\n제23전투비행대 '겔프 대' 2번기
+caption/movie/v1dk2cap.bin|1|0	라이너 알트만.
+caption/movie/v1dk2cap.bin|2|0	그는 수도가 해방될 때\n디렉투스를 날고 있었다.
+caption/movie/v1dk2cap.bin|3|0	그리고 지금도 그곳에 있다.
+caption/movie/v1dk2cap.bin|4|0	그를 만난 건\n바로 이 하늘 위였어.
+caption/movie/v1dk2cap.bin|5|0	그날의 미사일 경보음이\n아직도 귓가에 남아 있지.
+caption/movie/v1dk2cap.bin|6|0	남부에서 요격 임무를\n마치고 돌아오던 길에
+caption/movie/v1dk2cap.bin|7|0	갑자기 디렉투스로\n날아가라는 지령을 받았어.
+caption/movie/v1dk2cap.bin|8|0	당시 전황에선 드문 일도 아니었지.
+caption/movie/v1dk2cap.bin|9|0	보급도 기체 정비도\n제대로 못 받은 상태로
+caption/movie/v1dk2cap.bin|10|0	출격만 되풀이하고 있었어.
+caption/movie/v1dk2cap.bin|11|0	그래, 어느 부대나 마찬가지였지.
+caption/movie/v1dk2cap.bin|12|0	하지만 작전 공역에\n너무 늦게 도착했어.
+caption/movie/v1dk2cap.bin|13|0	주둔 부대는 이미 철수했고
+caption/movie/v1dk2cap.bin|14|0	거리에는 종소리가\n울려 퍼지고 있었지.
+caption/movie/v1dk2cap.bin|15|0	그리고 사람들이\n올려다보는 곳에
+caption/movie/v1dk2cap.bin|16|0	그의 기체가 있었어.
+caption/movie/v1dk2cap.bin|17|0	그의 전투 기동에는\n감정이 없었어.
+caption/movie/v1dk2cap.bin|18|0	인간이 아닌 무언가와\n싸우는 기분이었지.
+caption/movie/v1dk2cap.bin|19|0	한시라도 빨리\n끝내고 싶었어.
+caption/movie/v1dm2cap.bin|0|0	전 벨카 공군 제5항공사단\n제23전투비행대 '겔프 대' 2번기
+caption/movie/v1dm2cap.bin|1|0	라이너 알트만.
+caption/movie/v1dm2cap.bin|2|0	그는 수도가 해방될 때\n디렉투스를 날고 있었다.
+caption/movie/v1dm2cap.bin|3|0	그리고 지금도 그곳에 있다.
+caption/movie/v1dm2cap.bin|4|0	그를 만난 건\n바로 이 하늘 위였어.
+caption/movie/v1dm2cap.bin|5|0	그날의 미사일 경보음이\n아직도 귓가에 남아 있지.
+caption/movie/v1dm2cap.bin|6|0	남부에서 요격 임무를\n마치고 돌아오던 길에
+caption/movie/v1dm2cap.bin|7|0	갑자기 디렉투스로\n날아가라는 지령을 받았어.
+caption/movie/v1dm2cap.bin|8|0	당시 전황에선 드문 일도 아니었지.
+caption/movie/v1dm2cap.bin|9|0	보급도 기체 정비도\n제대로 못 받은 상태로
+caption/movie/v1dm2cap.bin|10|0	출격만 되풀이하고 있었어.
+caption/movie/v1dm2cap.bin|11|0	그래, 어느 부대나 마찬가지였지.
+caption/movie/v1dm2cap.bin|12|0	하지만 작전 공역에\n너무 늦게 도착했어.
+caption/movie/v1dm2cap.bin|13|0	주둔 부대는 이미 철수했고
+caption/movie/v1dm2cap.bin|14|0	거리에는 종소리가\n울려 퍼지고 있었지.
+caption/movie/v1dm2cap.bin|15|0	그리고 사람들이\n올려다보는 곳에
+caption/movie/v1dm2cap.bin|16|0	그의 기체가 있었어.
+caption/movie/v1dm2cap.bin|17|0	어디까지고 물고 늘어지더군.
+caption/movie/v1dm2cap.bin|18|0	겨우 떨쳐 냈다 싶으면\n또 곧바로 따라붙었지.
+caption/movie/v1dm2cap.bin|19|0	그치지 않는\n미사일 경보음에
+caption/movie/v1dm2cap.bin|20|0	난생처음 공포를 느꼈어.
+caption/movie/v1dn2cap.bin|0|0	전 벨카 공군 제5항공사단\n제23전투비행대 '겔프 대' 2번기
+caption/movie/v1dn2cap.bin|1|0	라이너 알트만.
+caption/movie/v1dn2cap.bin|2|0	그는 수도가 해방될 때\n디렉투스를 날고 있었다.
+caption/movie/v1dn2cap.bin|3|0	그리고 지금도 그곳에 있다.
+caption/movie/v1dn2cap.bin|4|0	그를 만난 건\n바로 이 하늘 위였어.
+caption/movie/v1dn2cap.bin|5|0	그날의 미사일 경보음이\n아직도 귓가에 남아 있지.
+caption/movie/v1dn2cap.bin|6|0	남부에서 요격 임무를\n마치고 돌아오던 길에
+caption/movie/v1dn2cap.bin|7|0	갑자기 디렉투스로\n날아가라는 지령을 받았어.
+caption/movie/v1dn2cap.bin|8|0	당시 전황에선 드문 일도 아니었지.
+caption/movie/v1dn2cap.bin|9|0	보급도 기체 정비도\n제대로 못 받은 상태로
+caption/movie/v1dn2cap.bin|10|0	출격만 되풀이하고 있었어.
+caption/movie/v1dn2cap.bin|11|0	그래, 어느 부대나 마찬가지였지.
+caption/movie/v1dn2cap.bin|12|0	하지만 작전 공역에\n너무 늦게 도착했어.
+caption/movie/v1dn2cap.bin|13|0	주둔 부대는 이미 철수했고
+caption/movie/v1dn2cap.bin|14|0	거리에는 종소리가\n울려 퍼지고 있었지.
+caption/movie/v1dn2cap.bin|15|0	그리고 사람들이\n올려다보는 곳에
+caption/movie/v1dn2cap.bin|16|0	그의 기체가 있었어.
+caption/movie/v1dn2cap.bin|17|0	속을 꿰뚫어 보는 기분이었어.
+caption/movie/v1dn2cap.bin|18|0	언제나 한 수 앞을\n막으러 오더군.
+caption/movie/v1dn2cap.bin|19|0	전투 기동은 모조리 간파당하고
+caption/movie/v1dn2cap.bin|20|0	우리는 쓸 수 있는 수를 다 썼지.
+caption/movie/v1ea3cap.bin|0|0	'대머리수리'라 불리며\n독전대를 이끈 남자.
+caption/movie/v1ea3cap.bin|1|0	전 벨카 공군 제13야간전투항공단\n제6전투비행대
+caption/movie/v1ea3cap.bin|2|0	'슈바르체 대' 대장\n도미니크 주보프.
+caption/movie/v1ea3cap.bin|3|0	종전 후 전범 재판을\n피해 도주했다.
+caption/movie/v1ea3cap.bin|4|0	탈주자 사냥꾼이\n쫓기는 신세가 된 것이다.
+caption/movie/v1ea3cap.bin|5|0	이런 곳이라 미안하군.
+caption/movie/v1ea3cap.bin|6|0	직업상 낮에는\n활동하지 않거든.
+caption/movie/v1ea3cap.bin|7|0	당시 내 일은 말이지
+caption/movie/v1ea3cap.bin|8|0	'탈주자 사냥꾼'이라는 거였어.
+caption/movie/v1ea3cap.bin|9|0	동료라도\n명령만 떨어지면 격추했지.
+caption/movie/v1ea3cap.bin|10|0	그날도 도주기를\n격추하라는 명령이 날아들었어.
+caption/movie/v1ea3cap.bin|11|0	별로 특별한 일도 아니었지.
+caption/movie/v1ea3cap.bin|12|0	하지만…
+caption/movie/v1ea3cap.bin|13|0	그날만큼은\n좀 달랐어.
+caption/movie/v1ea3cap.bin|14|0	목표가 신병 따위가 아니라
+caption/movie/v1ea3cap.bin|15|0	벨카 공군 최고의\n톱 에이스였거든.
+caption/movie/v1ea3cap.bin|16|0	게다가 그놈은 하필\n난전 중인 원탁으로 도망쳤어.
+caption/movie/v1ea3cap.bin|17|0	소문대로 머리가\n잘 돌아가는 놈이었지.
+caption/movie/v1ea3cap.bin|18|0	하지만 문제는\n그런 게 아니야.
+caption/movie/v1ea3cap.bin|19|0	그 앞에 '외날개'와 '놈',\n소문의 괴물 콤비가 있었던 거지.
+caption/movie/v1ea3cap.bin|20|0	난감하더군.
+caption/movie/v1ea3cap.bin|21|0	덕분에 목표를 놓쳐 버렸어.
+caption/movie/v1ea3cap.bin|22|0	이렇게 된 이상 이놈들이라도\n잡아 주겠다고 생각했지.
+caption/movie/v1ea3cap.bin|23|0	그게 말이야…
+caption/movie/v1ea3cap.bin|24|0	내 운이 다한 순간이었던 거지.
+caption/movie/v1fa3cap.bin|0|0	전 벨카 공군 제22항공사단\n제4전투비행대 '슈네 대' 대장
+caption/movie/v1fa3cap.bin|1|0	에리히 힐렌베란트.
+caption/movie/v1fa3cap.bin|2|0	출세욕도 없이
+caption/movie/v1fa3cap.bin|3|0	그저 전투기 조종사로\n살아가기를 바란 남자.
+caption/movie/v1fa3cap.bin|4|0	현재는 민간 항공기의\n비행 교관으로 일하고 있다.
+caption/movie/v1fa3cap.bin|5|0	피격된 순간\n나는 레버를 당겼고
+caption/movie/v1fa3cap.bin|6|0	불길에 휩싸인 기체에서\n간신히 탈출했다.
+caption/movie/v1fa3cap.bin|7|0	폭풍에 떠밀리며\n내려선 곳은…
+caption/movie/v1fa3cap.bin|8|0	'원탁'의 발치였지.
+caption/movie/v1fa3cap.bin|9|0	터무니없이 넓고\n아무것도 없는 황야였어.
+caption/movie/v1fa3cap.bin|10|0	수색대가 올 때까지\n얼마나 기다려야 할까.
+caption/movie/v1fa3cap.bin|11|0	'원탁' 안은\n전파 간섭이 심해.
+caption/movie/v1fa3cap.bin|12|0	무전도 구조 신호도\n닿을 확률이 낮지.
+caption/movie/v1fa3cap.bin|13|0	막막하더군.
+caption/movie/v1fa3cap.bin|14|0	그건 그렇고\n참 보기 좋게 당했어.
+caption/movie/v1fa3cap.bin|15|0	이제 슬슬 물러날 때라고\n느꼈지.
+caption/movie/v1fa3cap.bin|16|0	그런데 바로 그때
+caption/movie/v1fa3cap.bin|17|0	머리 위로 굉음이 지나갔어.
+caption/movie/v1fa3cap.bin|18|0	그 녀석의 기체였지.
+caption/movie/v1fa3cap.bin|19|0	나는 유유히 나는\n그 모습에 질투가 났어.
+caption/movie/v1fa3cap.bin|20|0	그래서 수색대를 기다리지 않고\n가까운 기지로 걸어갔지.
+caption/movie/v1fa3cap.bin|21|0	어서 돌아가 그 녀석과\n다시 싸우고 싶었거든.
+caption/movie/v1fa3cap.bin|22|0	결국 꼬박 사흘이나\n걸리고 말았지만.
+caption/movie/v1ga3cap.bin|0|0	전 벨카 공군 제51항공사단\n제126전투비행대
+caption/movie/v1ga3cap.bin|1|0	'질버 대' 대장
+caption/movie/v1ga3cap.bin|2|0	디트리히 켈러만.
+caption/movie/v1ga3cap.bin|3|0	한때 톱 에이스로 두려움을 산\n공군 사관학교의 호랑이 교관.
+caption/movie/v1ga3cap.bin|4|0	1995년
+caption/movie/v1ga3cap.bin|5|0	열세에 몰린 군은 사기를 높이고자\n그를 다시 전선으로 보냈다.
+caption/movie/v1ga3cap.bin|6|0	실력이 좋더군.
+caption/movie/v1ga3cap.bin|7|0	소문으로 듣기로는
+caption/movie/v1ga3cap.bin|8|0	아직 젊은 용병인 줄로만\n알았는데
+caption/movie/v1ga3cap.bin|9|0	그때보다도\n성장해 있었던 거야.
+caption/movie/v1ga3cap.bin|10|0	비행은\n아직 미완성이었지만
+caption/movie/v1ga3cap.bin|11|0	싸우는 방식에서는\n그 나름의 규칙이 보였네.
+caption/movie/v1ga3cap.bin|12|0	전장에서 중요한 것은\n증오를 품지 않는 것.
+caption/movie/v1ga3cap.bin|13|0	살아남는 것.
 caption/movie/v1ga3cap.bin|14|0	그리고 스스로 정한 규칙을\n끝까지 지키는 것.
 caption/movie/v1ga3cap.bin|15|0	제자들에게 늘 들려주던 말이지.
-caption/movie/v1ga3cap.bin|16|0	그의 모습을 보고\n나는 모든 것을 이해했네.
-caption/movie/v1ga3cap.bin|17|0	시대는 다음 세대로\n이어지고 있다는 것을.
-caption/movie/v1ga3cap.bin|18|0	이제 늙은 병사가\n나설 자리는 없다는 것을.
-caption/movie/v1lk4cap.bin|0|0	함께 날 때마다\n녀석의 실력이 눈에 띄었어.
+caption/movie/v1ga3cap.bin|16|0	그리고 그의 모습을 보고\n나는 모든 것을 이해했네.
+caption/movie/v1ga3cap.bin|17|0	시대는 이어지고\n흘러가는 것이라고.
+caption/movie/v1ga3cap.bin|18|0	이제 늙은 병사가\n나설 자리는 없다고.
+caption/movie/v1lk4cap.bin|0|0	경험을 쌓을 때마다\n녀석의 강함이 눈에 띄었어.
 caption/movie/v1lk4cap.bin|1|0	한없이 강했지.
-caption/movie/v1lk4cap.bin|2|0	냉철함과 긍지를 함께 지닌
+caption/movie/v1lk4cap.bin|2|0	냉철함과 긍지를 함께 지닌…
 caption/movie/v1lk4cap.bin|3|0	전투의 프로페셔널.
-caption/movie/v1lk4cap.bin|4|0	'귀신'이라니, 딱 맞는 말이야.
+caption/movie/v1lk4cap.bin|4|0	'귀신'이라니, 말 한번 잘 지었어.
 caption/movie/v1lk4cap.bin|5|0	전쟁의 여신이\n붙어 있었는지도 모르지.
 caption/movie/v1lk4cap.bin|6|0	정신을 차려 보니
-caption/movie/v1lk4cap.bin|7|0	모두가 녀석을 보고 있었어.
+caption/movie/v1lk4cap.bin|7|0	온갖 녀석들이\n그 녀석을 보고 있었어.
 caption/movie/v1lk4cap.bin|8|0	출격할 때마다 배웅하는\n사람이 늘어 갔지.
 caption/movie/v1lk4cap.bin|9|0	다른 용병도, 정비병까지도.
-caption/movie/v1lk4cap.bin|10|0	다들 그 모습을\n눈에 새겨 두고 싶어 했어.
-caption/movie/v1lk4cap.bin|11|0	하긴, 나도 마찬가지였지.
-caption/movie/v1lm4cap.bin|0|0	함께 날 때마다\n녀석의 실력이 눈에 띄었어.
+caption/movie/v1lk4cap.bin|10|0	다들 그 녀석의 모습을\n눈에 새겨 두려 했어.
+caption/movie/v1lk4cap.bin|11|0	나도…
+caption/movie/v1lk4cap.bin|12|0	조금 더 보고 싶었지.
+caption/movie/v1lm4cap.bin|0|0	경험을 쌓을 때마다\n녀석의 강함이 눈에 띄었어.
 caption/movie/v1lm4cap.bin|1|0	한없이 강했지.
-caption/movie/v1lm4cap.bin|2|0	전장이 어디든
-caption/movie/v1lm4cap.bin|3|0	오로지 자신의 힘만을 믿었어.
-caption/movie/v1lm4cap.bin|4|0	싸움을 위해 태어난 자.
-caption/movie/v1lm4cap.bin|5|0	모든 것을 쓰러뜨리는 귀신.
-caption/movie/v1lm4cap.bin|6|0	함께 나는 사람의 고생은\n안중에도 없었지.
-caption/movie/v1lm4cap.bin|7|0	정신을 차려 보니
-caption/movie/v1lm4cap.bin|8|0	모두가 녀석을 보고 있었어.
-caption/movie/v1lm4cap.bin|9|0	출격할 때마다 배웅하는\n사람이 늘어 갔지.
-caption/movie/v1lm4cap.bin|10|0	다른 용병도, 정비병까지도.
-caption/movie/v1lm4cap.bin|11|0	다들 그 모습을\n눈에 새겨 두고 싶어 했어.
-caption/movie/v1lm4cap.bin|12|0	하긴, 나도 마찬가지였지.
-caption/movie/v1ln4cap.bin|0|0	함께 날 때마다\n녀석의 실력이 눈에 띄었어.
+caption/movie/v1lm4cap.bin|2|0	전장이 어디든\n순수하게 힘을 믿었지.
+caption/movie/v1lm4cap.bin|3|0	싸움을 위해 태어난 자.
+caption/movie/v1lm4cap.bin|4|0	모든 것을 쓰러뜨리는 귀신.
+caption/movie/v1lm4cap.bin|5|0	나란히 나는 사람의 고생은\n안중에도 없었어.
+caption/movie/v1lm4cap.bin|6|0	정신을 차려 보니
+caption/movie/v1lm4cap.bin|7|0	온갖 녀석들이\n그 녀석을 보고 있었어.
+caption/movie/v1lm4cap.bin|8|0	출격할 때마다 배웅하는\n사람이 늘어 갔지.
+caption/movie/v1lm4cap.bin|9|0	다른 용병도, 정비병까지도.
+caption/movie/v1lm4cap.bin|10|0	다들 그 녀석의 모습을\n눈에 새겨 두려 했어.
+caption/movie/v1lm4cap.bin|11|0	나도…
+caption/movie/v1lm4cap.bin|12|0	조금 더 보고 싶었지.
+caption/movie/v1ln4cap.bin|0|0	경험을 쌓을 때마다\n녀석의 강함이 눈에 띄었어.
 caption/movie/v1ln4cap.bin|1|0	한없이 강했지.
-caption/movie/v1ln4cap.bin|2|0	순식간에 전장을 꿰뚫어 보고\n전황을 바꿔 버렸어.
-caption/movie/v1ln4cap.bin|3|0	싸움을 위해 태어난 녀석이었지.
-caption/movie/v1ln4cap.bin|4|0	귀신이라 불리는 것도\n당연했어.
-caption/movie/v1ln4cap.bin|5|0	그 녀석을 따라가는 건\n정말 죽을 맛이었지만.
-caption/movie/v1ln4cap.bin|6|0	정신을 차려 보니
-caption/movie/v1ln4cap.bin|7|0	모두가 녀석을 보고 있었어.
-caption/movie/v1ln4cap.bin|8|0	출격할 때마다 배웅하는\n사람이 늘어 갔지.
-caption/movie/v1ln4cap.bin|9|0	다른 용병도, 정비병까지도.
-caption/movie/v1ln4cap.bin|10|0	다들 그 모습을\n눈에 새겨 두고 싶어 했어.
-caption/movie/v1ln4cap.bin|11|0	하긴, 나도 마찬가지였지.
-caption/movie/v2aa1cap.bin|0|0	국가란 그곳에 사는\n한 사람 한 사람이 이루는 것.
-caption/movie/v2aa1cap.bin|1|0	그들이 떠받칠 때 비로소\n국가가 되는 법이다.
-caption/movie/v2aa1cap.bin|2|0	하지만 돈을 위해 선을 넘나들며
-caption/movie/v2aa1cap.bin|3|0	전쟁을 하는 용병에게\n지켜야 할 나라 따위는 없다.
-caption/movie/v2aa1cap.bin|4|0	그들은 오직 힘과 명성을 위해\n싸울 뿐이다.
-caption/movie/v2aa1cap.bin|5|0	그런데 나는 왜\n그런 자에게 졌는가.
-caption/movie/v2aa1cap.bin|6|0	나라를 짊어지지 않으면\n더 빨리 날 수 있다는 것인가.
+caption/movie/v1ln4cap.bin|2|0	순식간에 전장을 꿰뚫어 보고…
+caption/movie/v1ln4cap.bin|3|0	전황을 바꿔 버리지.
+caption/movie/v1ln4cap.bin|4|0	싸움을 위해 태어난 자.
+caption/movie/v1ln4cap.bin|5|0	귀신이라 불리는 것도 당연해.
+caption/movie/v1ln4cap.bin|6|0	나란히 나는 이쪽은\n고생이지만 말이야.
+caption/movie/v1ln4cap.bin|7|0	정신을 차려 보니
+caption/movie/v1ln4cap.bin|8|0	온갖 녀석들이\n그 녀석을 보고 있었어.
+caption/movie/v1ln4cap.bin|9|0	출격할 때마다 배웅하는\n사람이 늘어 갔지.
+caption/movie/v1ln4cap.bin|10|0	다른 용병도, 정비병까지도.
+caption/movie/v1ln4cap.bin|11|0	다들 그 녀석의 모습을\n눈에 새겨 두려 했어.
+caption/movie/v1ln4cap.bin|12|0	나도…
+caption/movie/v1ln4cap.bin|13|0	조금 더 보고 싶었지.
+caption/movie/v2aa1cap.bin|0|0	자네는 생각해 본 적이 있나?\n국가란 무엇인지.
+caption/movie/v2aa1cap.bin|1|0	그곳에 사는 한 사람 한 사람이\n국가를 이루고 있는 것이다.
+caption/movie/v2aa1cap.bin|2|0	선을 넘나들며 전쟁을 하는 용병에게\n지켜야 할 나라 따위는 없다.
+caption/movie/v2aa1cap.bin|3|0	그런 상대에게\n나는 왜 졌는가.
+caption/movie/v2aa1cap.bin|4|0	그저 강함만을\n추구하던 자에게.
+caption/movie/v2aa1cap.bin|5|0	나라를 짊어지지 않으면\n더 빨리 날 수 있다는 것인가.
 caption/movie/v2ba1cap.bin|0|0	전쟁이란 건 높으신 양반들이\n책상 위에서 하는 거야.
-caption/movie/v2ba1cap.bin|1|0	마지막에 이기기만 하면\n문제없지.
-caption/movie/v2ba1cap.bin|2|0	하지만 우리는\n살아남아야 의미가 있어.
-caption/movie/v2ba1cap.bin|3|0	그러려면 순식간에\n상황을 읽어 내는 눈이 필요해.
-caption/movie/v2ba1cap.bin|4|0	도시에서 사는 것도 똑같아.
-caption/movie/v2ba1cap.bin|5|0	이 조그만 도시의 규칙이\n저 넓은 하늘에서도 통하는 거지.
-caption/movie/v2ba1cap.bin|6|0	그 녀석한테서도 이 도시와\n같은 냄새가 났어.
+caption/movie/v2ba1cap.bin|1|0	마지막에 이기기만 하면 문제없지.
+caption/movie/v2ba1cap.bin|2|0	하지만 우리는\n살아남지 못하면 의미가 없어.
+caption/movie/v2ba1cap.bin|3|0	그러려면 순식간에\n상황을 꿰뚫어 보는 눈이 필요해.
+caption/movie/v2ba1cap.bin|4|0	이 거리에서도 마찬가지야.
+caption/movie/v2ba1cap.bin|5|0	이런 조그만 거리의 규칙이\n저 넓은 하늘에서도 통하는 거지.
+caption/movie/v2ba1cap.bin|6|0	그 녀석한테서도 이 거리와\n같은 냄새가 났어.
 caption/movie/v2ca1cap.bin|0|0	내 전투의 근본은\n기사도에 있다.
 caption/movie/v2ca1cap.bin|1|0	우리 군인은\n벨카 기사단의 후예니까.
 caption/movie/v2ca1cap.bin|2|0	약자를 지키고\n명예에 목숨을 거는 것.
-caption/movie/v2ca1cap.bin|3|0	하지만 기사도는\n무른 것이 아니다.
+caption/movie/v2ca1cap.bin|3|0	하지만 기사도는\n무른 것이 아니야.
 caption/movie/v2ca1cap.bin|4|0	무른 마음은 목숨을 앗아 가지.
 caption/movie/v2ca1cap.bin|5|0	그가 살아서\n종전을 맞이했다면
 caption/movie/v2ca1cap.bin|6|0	그 규칙을 끝까지\n지켜 냈다는 뜻이겠지.
-caption/movie/v2da2cap.bin|0|0	탈출해서 내려온 곳이 여기였어.\n대장은 보이지 않았지.
-caption/movie/v2da2cap.bin|1|0	그 뒤로 나는\n평온한 삶을 얻었어.
-caption/movie/v2da2cap.bin|2|0	어쩌면 그 사람 덕분일지도 몰라.
-caption/movie/v2da2cap.bin|3|0	이곳에선 수도 해방을 기념해\n해 질 녘에 종을 울려.
+caption/movie/v2da2cap.bin|0|0	나는 평온한 삶을 손에 넣었어.\n그 사람 덕분일지도 모르지.
+caption/movie/v2da2cap.bin|1|0	탈출해서 내려온 곳이\n바로 여기였거든.
+caption/movie/v2da2cap.bin|2|0	하지만 그곳에\n대장의 모습은 없었어.
+caption/movie/v2da2cap.bin|3|0	수도 해방을 기념해\n17시에 종이 울려.
 caption/movie/v2da2cap.bin|4|0	평화의 종이지.
 caption/movie/v2da2cap.bin|5|0	하지만 나에게는…
-caption/movie/v2da2cap.bin|6|0	죽음의 소리로 들려.
+caption/movie/v2da2cap.bin|6|0	조종으로 들려.
 caption/movie/v2ea3cap.bin|0|0	그놈은 아직 살아 있나?
 caption/movie/v2ea3cap.bin|1|0	하긴, 나쁜 놈은\n쉽게 죽지도 못하는 법이지.
 caption/movie/v2ea3cap.bin|2|0	진짜 영웅은\n언제나 먼저 죽는 거야.
-caption/movie/v2ea3cap.bin|3|0	그놈도, 외날개도, 나도
+caption/movie/v2ea3cap.bin|3|0	나도, 그놈도, 외날개도, 다들…
 caption/movie/v2ea3cap.bin|4|0	평생 지옥에서\n살아가는 수밖에 없어.
-caption/movie/v2ea3cap.bin|5|0	뭐, 그래도
-caption/movie/v2ea3cap.bin|6|0	살아 있다는 건\n강했다는 증거지.
+caption/movie/v2ea3cap.bin|5|0	뭐…
+caption/movie/v2ea3cap.bin|6|0	그것도 강자라는 증거지.
 caption/movie/v2fa3cap.bin|0|0	전투기라는 건\n떨어지면 그걸로 끝이야.
-caption/movie/v2fa3cap.bin|1|0	산산조각이 나서\n흔적도 없이 타 버리지.
-caption/movie/v2fa3cap.bin|2|0	무서운 일이야.
-caption/movie/v2fa3cap.bin|3|0	하지만 그곳에선\n살아 있다는 걸 느낄 수 있어.
-caption/movie/v2fa3cap.bin|4|0	난 군을 떠났지만\n지금도 하늘을 날고 있어.
-caption/movie/v2fa3cap.bin|5|0	그런데 혼자는 외롭더군.\n하늘이 너무 넓어서.
-caption/movie/v2fa3cap.bin|6|0	언젠가 다시 한번\n그 녀석과 날고 싶어…
+caption/movie/v2fa3cap.bin|1|0	산산조각으로 흩어져\n흔적도 없이 타 버리지.
+caption/movie/v2fa3cap.bin|2|0	그야 무섭지.
+caption/movie/v2fa3cap.bin|3|0	하지만 그곳에선\n살아 있다는 증거를 얻을 수 있어.
+caption/movie/v2fa3cap.bin|4|0	난 퇴역했지만\n지금도 하늘을 날고 있어.
+caption/movie/v2fa3cap.bin|5|0	하지만…
+caption/movie/v2fa3cap.bin|6|0	외롭더군. 너무 넓어서.
+caption/movie/v2fa3cap.bin|7|0	다시 그 녀석과 날고 싶어.
 caption/movie/v2ga3cap.bin|0|0	전장에 증오를\n가져와서는 안 되네.
-caption/movie/v2ga3cap.bin|1|0	헛된 죽음만\n늘어날 뿐이지.
-caption/movie/v2ga3cap.bin|2|0	나는 제자를 거의 다 잃었어.
-caption/movie/v2ga3cap.bin|3|0	모두 내 자식이자\n내 피와 살이었는데.
-caption/movie/v2ga3cap.bin|4|0	그 슬픔은 결코\n이겨 낼 수 없을 거야.
-caption/movie/v2ga3cap.bin|5|0	이제 누군가를 가르칠 일도
-caption/movie/v2ga3cap.bin|6|0	다시 하늘로 오를 일도\n없을 걸세.
-caption/movie/v2ga3cap.bin|7|0	모든 것은\n새로운 세대에 맡겼네.
-caption/movie/v2ga3cap.bin|8|0	나는 여기서 지켜보겠어.
+caption/movie/v2ga3cap.bin|1|0	그래서는 헛되이 죽는 자만\n늘어날 뿐이지.
+caption/movie/v2ga3cap.bin|2|0	그들 또한 증오에 삼켜졌네.
+caption/movie/v2ga3cap.bin|3|0	이보다 슬픈 일은 없어.
+caption/movie/v2ga3cap.bin|4|0	모두 내 자식이자 내 피였네.
+caption/movie/v2ga3cap.bin|5|0	나는 이제 누군가를\n가르칠 일도 없고
+caption/movie/v2ga3cap.bin|6|0	하늘로 오를 일도 없을 걸세.
+caption/movie/v2ga3cap.bin|7|0	모든 것은 새로운 세대에 맡겼네.\n그들의 시대야.
+caption/movie/v2ga3cap.bin|8|0	나는 여기서 바라보고 있겠네.
 caption/movie/v3hk1cap.bin|0|0	마르셀라 바스케스.
-caption/movie/v3hk1cap.bin|1|0	'에스파다 대' 2번기
-caption/movie/v3hk1cap.bin|2|0	전 사핀 공군 제9항공육전여단
-caption/movie/v3hk1cap.bin|3|0	제11전투비행대 소속
-caption/movie/v3hk1cap.bin|4|0	그 쿠데타군의 생존자로\n추정되는 여성.
-caption/movie/v3hk1cap.bin|5|0	현재는 무용수로\n생계를 꾸리고 있다.
-caption/movie/v3hk1cap.bin|6|0	그 귀신만 나타나지 않았다면
-caption/movie/v3hk1cap.bin|7|0	우리 인생도 달라졌을지 모르지.
-caption/movie/v3hk1cap.bin|8|0	내겐 비행이나 사상보다\n소중한 게 있었어.
-caption/movie/v3hk1cap.bin|9|0	무엇보다도 그이,
-caption/movie/v3hk1cap.bin|10|0	우리 편대의 1번기.
-caption/movie/v3hk1cap.bin|11|0	우리 임무는 조직을 실어 나를
-caption/movie/v3hk1cap.bin|12|0	중순항 관제기를\n호위하는 것이었어.
-caption/movie/v3hk1cap.bin|13|0	그런데 앞길을 가로막듯\n'귀신'이 나타났지.
-caption/movie/v3hk1cap.bin|14|0	그 압도적인 강함은\n평생 잊지 못할 거야.
-caption/movie/v3hk1cap.bin|15|0	동료들이 하나둘\n떨어져 나가고
-caption/movie/v3hk1cap.bin|16|0	지켜야 할 어미 새마저\n잃고 말았어.
-caption/movie/v3hk1cap.bin|17|0	그 전투에서 우리는 살아남았어.
-caption/movie/v3hk1cap.bin|18|0	조직을 떠나\n둘이서 땅으로 돌아왔지.
-caption/movie/v3hk1cap.bin|19|0	하지만 하늘에 마음을 빼앗긴 사람은\n다시 하늘로 돌아가 버려.
-caption/movie/v3hk1cap.bin|20|0	그이도 그렇게 떠났어.
-caption/movie/v3hk1cap.bin|21|0	상처가 채 낫지도 않았는데.
-caption/movie/v3hk1cap.bin|22|0	그리고 그 길로\n돌아오지 않았어.
-caption/movie/v3hk1cap.bin|23|0	하지만 누구도 원망하지 않아.
-caption/movie/v3hk1cap.bin|24|0	그 싸움의 후회도 고통도\n모두 그이가 남겨 준 것이니까.
-caption/movie/v3hk1cap.bin|25|0	난 그 소중한 유품을\n간직하며 살아갈 거야.
+caption/movie/v3hk1cap.bin|1|0	그 쿠데타군의 생존자로\n추정되는 여성.
+caption/movie/v3hk1cap.bin|2|0	전 사핀 공군 제9항공육전여단\n제11전투비행대
+caption/movie/v3hk1cap.bin|3|0	에스파다 대 2번기.
+caption/movie/v3hk1cap.bin|4|0	현재는 무용수로\n생계를 꾸리고 있다.
+caption/movie/v3hk1cap.bin|5|0	그 귀신만 나타나지 않았다면
+caption/movie/v3hk1cap.bin|6|0	우리 인생도\n달라졌을지 모르지.
+caption/movie/v3hk1cap.bin|7|0	내겐 비행이나 사상보다\n소중한 게 있었어.
+caption/movie/v3hk1cap.bin|8|0	우리 편대의 1번기…
+caption/movie/v3hk1cap.bin|9|0	그래, 그이야.
+caption/movie/v3hk1cap.bin|10|0	우리 임무는 조직의\n이동 수단이 될
+caption/movie/v3hk1cap.bin|11|0	중순항 관제기의 호위였어.
+caption/movie/v3hk1cap.bin|12|0	그런데 앞길을 가로막듯\n'귀신'이 나타났지.
+caption/movie/v3hk1cap.bin|13|0	그 압도적인 강함은\n기억에서 지워지지 않아.
+caption/movie/v3hk1cap.bin|14|0	하나둘 쓰러져\n떨어져 가는 동료들.
+caption/movie/v3hk1cap.bin|15|0	그리고 지켜야 할 어미 새마저.
+caption/movie/v3hk1cap.bin|16|0	그 싸움이 끝난 뒤에도\n우리는 살아남았어.
+caption/movie/v3hk1cap.bin|17|0	그리고 조직을 떠나\n둘이서 땅으로 내려왔지.
+caption/movie/v3hk1cap.bin|18|0	하지만 하늘에 마음을 빼앗긴 사람은\n다시 하늘로 돌아가 버려.
+caption/movie/v3hk1cap.bin|19|0	그이도 결국 돌아가고 말았어.
+caption/movie/v3hk1cap.bin|20|0	상처도 채 낫지 않았는데.
+caption/movie/v3hk1cap.bin|21|0	그 길로 돌아오지 않고
+caption/movie/v3hk1cap.bin|22|0	스러져 갔어.
+caption/movie/v3hk1cap.bin|23|0	하지만 증오는 없어.
+caption/movie/v3hk1cap.bin|24|0	그 싸움의 고통도, 후회도\n모두 그이가 남겨 준 것이니까.
+caption/movie/v3hk1cap.bin|25|0	난 그 소중한 유품을\n지켜 갈 거야.
 caption/movie/v3hm1cap.bin|0|0	마르셀라 바스케스.
-caption/movie/v3hm1cap.bin|1|0	'에스파다 대' 2번기
-caption/movie/v3hm1cap.bin|2|0	전 사핀 공군 제9항공육전여단
-caption/movie/v3hm1cap.bin|3|0	제11전투비행대 소속
-caption/movie/v3hm1cap.bin|4|0	그 쿠데타군의 생존자로\n추정되는 여성.
-caption/movie/v3hm1cap.bin|5|0	현재는 무용수로\n생계를 꾸리고 있다.
-caption/movie/v3hm1cap.bin|6|0	그 귀신만 나타나지 않았다면
-caption/movie/v3hm1cap.bin|7|0	우리 인생도 달라졌을지 모르지.
-caption/movie/v3hm1cap.bin|8|0	내겐 비행이나 사상보다\n소중한 게 있었어.
-caption/movie/v3hm1cap.bin|9|0	무엇보다도 그이,
-caption/movie/v3hm1cap.bin|10|0	우리 편대의 1번기.
-caption/movie/v3hm1cap.bin|11|0	우리 임무는 조직을 실어 나를
-caption/movie/v3hm1cap.bin|12|0	중순항 관제기를\n호위하는 것이었어.
-caption/movie/v3hm1cap.bin|13|0	그런데 앞길을 가로막듯\n'귀신'이 나타났지.
-caption/movie/v3hm1cap.bin|14|0	그 압도적인 강함은\n평생 잊지 못할 거야.
-caption/movie/v3hm1cap.bin|15|0	동료들이 하나둘\n떨어져 나가고
-caption/movie/v3hm1cap.bin|16|0	지켜야 할 어미 새마저\n잃고 말았어.
-caption/movie/v3hm1cap.bin|17|0	나는 그 전장에서 살아 돌아왔어.
-caption/movie/v3hm1cap.bin|18|0	내가 자란 이 도시로 말이야.
-caption/movie/v3hm1cap.bin|19|0	조직에서도 나왔지.
-caption/movie/v3hm1cap.bin|20|0	두 번 다시 하늘로는\n돌아가지 않았어.
-caption/movie/v3hm1cap.bin|21|0	그이가 없는 곳에는\n아무 의미도 없으니까.
-caption/movie/v3hm1cap.bin|22|0	그이는 그 전투에서 죽었어.
-caption/movie/v3hm1cap.bin|23|0	하지만 누구도 원망하지 않아.
-caption/movie/v3hm1cap.bin|24|0	그 싸움의 후회도 고통도\n모두 그이가 남겨 준 것이니까.
-caption/movie/v3hm1cap.bin|25|0	난 그 소중한 유품을\n간직하며 살아갈 거야.
+caption/movie/v3hm1cap.bin|1|0	그 쿠데타군의 생존자로\n추정되는 여성.
+caption/movie/v3hm1cap.bin|2|0	전 사핀 공군 제9항공육전여단\n제11전투비행대
+caption/movie/v3hm1cap.bin|3|0	에스파다 대 2번기.
+caption/movie/v3hm1cap.bin|4|0	현재는 무용수로\n생계를 꾸리고 있다.
+caption/movie/v3hm1cap.bin|5|0	그 귀신만 나타나지 않았다면
+caption/movie/v3hm1cap.bin|6|0	우리 인생도\n달라졌을지 모르지.
+caption/movie/v3hm1cap.bin|7|0	내겐 비행이나 사상보다\n소중한 게 있었어.
+caption/movie/v3hm1cap.bin|8|0	우리 편대의 1번기…
+caption/movie/v3hm1cap.bin|9|0	그래, 그이야.
+caption/movie/v3hm1cap.bin|10|0	우리 임무는 조직의\n이동 수단이 될
+caption/movie/v3hm1cap.bin|11|0	중순항 관제기의 호위였어.
+caption/movie/v3hm1cap.bin|12|0	그런데 앞길을 가로막듯\n'귀신'이 나타났지.
+caption/movie/v3hm1cap.bin|13|0	그 압도적인 강함은\n기억에서 지워지지 않아.
+caption/movie/v3hm1cap.bin|14|0	하나둘 쓰러져\n떨어져 가는 동료들.
+caption/movie/v3hm1cap.bin|15|0	그리고 지켜야 할 어미 새마저.
+caption/movie/v3hm1cap.bin|16|0	나는 그 전장에서 살아 돌아와
+caption/movie/v3hm1cap.bin|17|0	나고 자란 이 도시까지\n돌아왔어.
+caption/movie/v3hm1cap.bin|18|0	조직에서도 나왔지.
+caption/movie/v3hm1cap.bin|19|0	두 번 다시 하늘로는\n돌아가지 않아.
+caption/movie/v3hm1cap.bin|20|0	그이가 없는 곳에\n무슨 의미가 있겠어.
+caption/movie/v3hm1cap.bin|21|0	그이는 죽었어.
+caption/movie/v3hm1cap.bin|22|0	하지만 증오는 없어.
+caption/movie/v3hm1cap.bin|23|0	그 싸움의 고통도, 후회도\n모두 그이가 남겨 준 것이니까.
+caption/movie/v3hm1cap.bin|24|0	난 그 소중한 유품을\n지켜 갈 거야.
 caption/movie/v3hn1cap.bin|0|0	마르셀라 바스케스.
-caption/movie/v3hn1cap.bin|1|0	'에스파다 대' 2번기
-caption/movie/v3hn1cap.bin|2|0	전 사핀 공군 제9항공육전여단
-caption/movie/v3hn1cap.bin|3|0	제11전투비행대 소속
-caption/movie/v3hn1cap.bin|4|0	그 쿠데타군의 생존자로\n추정되는 여성.
-caption/movie/v3hn1cap.bin|5|0	현재는 무용수로\n생계를 꾸리고 있다.
-caption/movie/v3hn1cap.bin|6|0	그 귀신만 나타나지 않았다면
-caption/movie/v3hn1cap.bin|7|0	우리 인생도 달라졌을지 모르지.
-caption/movie/v3hn1cap.bin|8|0	내겐 비행이나 사상보다\n소중한 게 있었어.
-caption/movie/v3hn1cap.bin|9|0	무엇보다도 그이,
-caption/movie/v3hn1cap.bin|10|0	우리 편대의 1번기.
-caption/movie/v3hn1cap.bin|11|0	우리 임무는 조직을 실어 나를
-caption/movie/v3hn1cap.bin|12|0	중순항 관제기를\n호위하는 것이었어.
-caption/movie/v3hn1cap.bin|13|0	그런데 앞길을 가로막듯\n'귀신'이 나타났지.
-caption/movie/v3hn1cap.bin|14|0	그 압도적인 강함은\n평생 잊지 못할 거야.
-caption/movie/v3hn1cap.bin|15|0	동료들이 하나둘\n떨어져 나가고
-caption/movie/v3hn1cap.bin|16|0	지켜야 할 어미 새마저\n잃고 말았어.
-caption/movie/v3hn1cap.bin|17|0	그 전투에서 우리는 살아남았어.
-caption/movie/v3hn1cap.bin|18|0	우리는 조직을 떠나\n함께 땅으로 돌아왔어.
-caption/movie/v3hn1cap.bin|19|0	하지만 그이는 중상이었지.
-caption/movie/v3hn1cap.bin|20|0	곧 나만 남겨 두고\n떠나 버렸어.
-caption/movie/v3hn1cap.bin|21|0	둘이서 평온하게 보낸 시간은\n아주 잠깐뿐이었어.
-caption/movie/v3hn1cap.bin|22|0	하지만 누구도 원망하지 않아.
-caption/movie/v3hn1cap.bin|23|0	그 싸움의 후회도 고통도\n모두 그이가 남겨 준 것이니까.
-caption/movie/v3hn1cap.bin|24|0	난 그 소중한 유품을\n간직하며 살아갈 거야.
+caption/movie/v3hn1cap.bin|1|0	그 쿠데타군의 생존자로\n추정되는 여성.
+caption/movie/v3hn1cap.bin|2|0	전 사핀 공군 제9항공육전여단\n제11전투비행대
+caption/movie/v3hn1cap.bin|3|0	에스파다 대 2번기.
+caption/movie/v3hn1cap.bin|4|0	현재는 무용수로\n생계를 꾸리고 있다.
+caption/movie/v3hn1cap.bin|5|0	그 귀신만 나타나지 않았다면
+caption/movie/v3hn1cap.bin|6|0	우리 인생도\n달라졌을지 모르지.
+caption/movie/v3hn1cap.bin|7|0	내겐 비행이나 사상보다\n소중한 게 있었어.
+caption/movie/v3hn1cap.bin|8|0	우리 편대의 1번기…
+caption/movie/v3hn1cap.bin|9|0	그래, 그이야.
+caption/movie/v3hn1cap.bin|10|0	우리 임무는 조직의\n이동 수단이 될
+caption/movie/v3hn1cap.bin|11|0	중순항 관제기의 호위였어.
+caption/movie/v3hn1cap.bin|12|0	그런데 앞길을 가로막듯\n'귀신'이 나타났지.
+caption/movie/v3hn1cap.bin|13|0	그 압도적인 강함은\n기억에서 지워지지 않아.
+caption/movie/v3hn1cap.bin|14|0	하나둘 쓰러져\n떨어져 가는 동료들.
+caption/movie/v3hn1cap.bin|15|0	그리고 지켜야 할 어미 새마저.
+caption/movie/v3hn1cap.bin|16|0	그 싸움이 끝난 뒤에도\n우리는 살아남았어.
+caption/movie/v3hn1cap.bin|17|0	그리고 조직을 나와\n땅으로 내려왔어.
+caption/movie/v3hn1cap.bin|18|0	하지만 그이의 상처는 깊었지.
+caption/movie/v3hn1cap.bin|19|0	그리고 떠나 버렸어.\n나만 남겨 두고.
+caption/movie/v3hn1cap.bin|20|0	둘이서 보낸 평온한 시간은\n아주 잠깐뿐이었어.
+caption/movie/v3hn1cap.bin|21|0	하지만 증오는 없어.
+caption/movie/v3hn1cap.bin|22|0	그 싸움의 고통도, 후회도\n모두 그이가 남겨 준 것이니까.
+caption/movie/v3hn1cap.bin|23|0	난 그 소중한 유품을\n지켜 갈 거야.
 caption/movie/v3ia2cap.bin|0|0	앤서니 파머.
-caption/movie/v3ia2cap.bin|1|0	전 오시아 국방공군 중위\n제8항공단
-caption/movie/v3ia2cap.bin|2|0	제32전투비행대 소속
-caption/movie/v3ia2cap.bin|3|0	같은 부대의 브리스토 대위와 함께
-caption/movie/v3ia2cap.bin|4|0	'발트라이히 결전' 이후\n한동안 행방이 묘연했다.
-caption/movie/v3ia2cap.bin|5|0	브리스토 대위는\n'국경 없는 세계'의
-caption/movie/v3ia2cap.bin|6|0	창설 멤버로 소문난 인물.
-caption/movie/v3ia2cap.bin|7|0	대위와 행동을 함께했던 파머도
-caption/movie/v3ia2cap.bin|8|0	조직의 핵심 인물로\n여겨졌다.
-caption/movie/v3ia2cap.bin|9|0	현재는 오시아의 수도 오레드의\n보험 회사에서 일하고 있다.
-caption/movie/v3ia2cap.bin|10|0	'귀신'이라니, 말 한번 잘 지었어.
-caption/movie/v3ia2cap.bin|11|0	그놈이 손대는 건\n죄다 부서져 나갔지.
-caption/movie/v3ia2cap.bin|12|0	마치 마술을 보는 것 같았어.
-caption/movie/v3ia2cap.bin|13|0	나도 군에 있을 때는\n에이스라 불렸어.
-caption/movie/v3ia2cap.bin|14|0	각지의 전장에서 훈장도 받았지.
-caption/movie/v3ia2cap.bin|15|0	적에게 공포를 느낀 적은 없었어.
-caption/movie/v3ia2cap.bin|16|0	사상에 있어서도 마찬가지였고.
-caption/movie/v3ia2cap.bin|17|0	온 세상이 상대라 해도\n두렵지 않았지.
-caption/movie/v3ia2cap.bin|18|0	그런데 그놈과 싸우는 동안
-caption/movie/v3ia2cap.bin|19|0	무언가가 달라졌어.
-caption/movie/v3ia2cap.bin|20|0	처음엔 그게 뭔지 몰랐어.
-caption/movie/v3ia2cap.bin|21|0	조종간을 쥔 손이 떨리는 걸 보고\n그제야 깨달았지.
-caption/movie/v3ia2cap.bin|22|0	이건 공포라고.
-caption/movie/v3ia2cap.bin|23|0	한심한 얘기지만 사실이야.
-caption/movie/v3ia2cap.bin|24|0	그래서 더는 날 수 없었어.
-caption/movie/v3ia2cap.bin|25|0	당시 동료들에게는\n미안한 일이지.
-caption/movie/v3ia2cap.bin|26|0	전쟁은 늘 어딘가에서\n벌어지고 있으니
-caption/movie/v3ia2cap.bin|27|0	그놈은 지금도 어느 전장에서\n싸우고 있겠지.
-caption/movie/v3ia2cap.bin|28|0	놈이 있을 곳은\n사라지지 않을 거야.
+caption/movie/v3ia2cap.bin|1|0	전 오시아 국방공군 중위\n제8항공단 제32전투비행대
+caption/movie/v3ia2cap.bin|2|0	같은 부대의 브리스토 대위와 함께
+caption/movie/v3ia2cap.bin|3|0	'발트라이히 결전' 이후\n한동안 소식이 끊겼다.
+caption/movie/v3ia2cap.bin|4|0	'국경 없는 세계'의 창설 멤버로\n소문난 브리스토 대위.
+caption/movie/v3ia2cap.bin|5|0	그 대위와 행동을\n함께했기 때문에
+caption/movie/v3ia2cap.bin|6|0	조직의 핵심 인물 중 하나로\n소문이 났다.
+caption/movie/v3ia2cap.bin|7|0	현재는 오시아의 수도 오레드의\n보험 회사에서 일하고 있다.
+caption/movie/v3ia2cap.bin|8|0	'귀신'이라니,\n말 한번 잘 지었어.
+caption/movie/v3ia2cap.bin|9|0	그놈이 손댄 건\n모두 부서져 나갔지.
+caption/movie/v3ia2cap.bin|10|0	마치 마술 같았어.
+caption/movie/v3ia2cap.bin|11|0	나도 군에 있을 때는\n에이스라 불렸어.
+caption/movie/v3ia2cap.bin|12|0	각지의 전장에서 훈장도 받았지.
+caption/movie/v3ia2cap.bin|13|0	상대에게 공포를 느낀 적은 없었어.
+caption/movie/v3ia2cap.bin|14|0	사상에 있어서도 마찬가지야.
+caption/movie/v3ia2cap.bin|15|0	온 세상이 상대라 해도\n두렵지 않았지.
+caption/movie/v3ia2cap.bin|16|0	그런데 그놈과 싸우는 동안…
+caption/movie/v3ia2cap.bin|17|0	무언가가 싹텄어.
+caption/movie/v3ia2cap.bin|18|0	처음엔 그게 뭔지 몰랐지.
+caption/movie/v3ia2cap.bin|19|0	조종간을 쥔 손이\n떨리는 걸 깨닫고
+caption/movie/v3ia2cap.bin|20|0	그제야 알았어.
+caption/movie/v3ia2cap.bin|21|0	이건 공포라고.
+caption/movie/v3ia2cap.bin|22|0	한심한 얘기지만 사실이야.
+caption/movie/v3ia2cap.bin|23|0	그래서 내려온 거야.
+caption/movie/v3ia2cap.bin|24|0	당시 동료들에게는\n미안한 일이지만.
+caption/movie/v3ia2cap.bin|25|0	그래도 그놈은 지금도\n어느 전장에 있겠지.
+caption/movie/v3ia2cap.bin|26|0	전쟁은 어디서나 일어나고 있어.
+caption/movie/v3ia2cap.bin|27|0	놈이 있을 곳은\n사라지지 않아.
 caption/movie/v3ja2cap.bin|0|0	안톤 쿱첸코.
 caption/movie/v3ja2cap.bin|1|0	'국경 없는 세계'의 지도자로\n알려진 인물.
-caption/movie/v3ja2cap.bin|2|0	전 벨카 공군 제18항공사단
-caption/movie/v3ja2cap.bin|3|0	제5전투비행대 소속
-caption/movie/v3ja2cap.bin|4|0	한때 에이스로 활약했고
-caption/movie/v3ja2cap.bin|5|0	이후 병기 개발 부서의\n기술 고문이 되었다.
-caption/movie/v3ja2cap.bin|6|0	그러나 군은 그를 지휘관으로\n다시 전선에 보냈다.
-caption/movie/v3ja2cap.bin|7|0	1995년 3월
-caption/movie/v3ja2cap.bin|8|0	그가 지휘하던 부대와 함께\n홀연히 모습을 감췄고
-caption/movie/v3ja2cap.bin|9|0	이후 행방은 알려지지 않았다.
-caption/movie/v3ja2cap.bin|10|0	벨카 공군은\n그가 전사했다고 발표했다.
-caption/movie/v3ja2cap.bin|11|0	몇 달 뒤
-caption/movie/v3ja2cap.bin|12|0	벨카 국경 부근에서\n그의 시신이 발견되었다.
-caption/movie/v3ja2cap.bin|13|0	모든 것은 여전히\n수수께끼로 남아 있다.
-caption/movie/v3ja2cap.bin|14|0	"새로운 세계로 가는 문은 열렸다"
-caption/movie/v3ja2cap.bin|15|0	"내 영혼은 바람이 되어\n그 문으로 이끌리라"
+caption/movie/v3ja2cap.bin|2|0	전 벨카 공군 제18항공사단\n제5전투비행대
+caption/movie/v3ja2cap.bin|3|0	한때 에이스로 활약했고
+caption/movie/v3ja2cap.bin|4|0	이후 병기 개발 부서의\n기술 고문이 되었다.
+caption/movie/v3ja2cap.bin|5|0	그러나 군은 그를 지휘관으로\n다시 전선에 보냈다.
+caption/movie/v3ja2cap.bin|6|0	1995년 3월
+caption/movie/v3ja2cap.bin|7|0	그가 지휘하던 부대는\n홀연히 모습을 감춘다.
+caption/movie/v3ja2cap.bin|8|0	이후 행방은 불명.
+caption/movie/v3ja2cap.bin|9|0	벨카 공군은\n그가 전사했다고 발표했다.
+caption/movie/v3ja2cap.bin|10|0	몇 달 뒤
+caption/movie/v3ja2cap.bin|11|0	벨카 국경 부근에서\n그의 시신이 발견된다.
+caption/movie/v3ja2cap.bin|12|0	모든 것은 수수께끼로 남았다.
+caption/movie/v3ja2cap.bin|13|0	"새로운 세계로 가는 문은 열렸다"
+caption/movie/v3ja2cap.bin|14|0	"내 영혼은 바람이 되어"
+caption/movie/v3ja2cap.bin|15|0	"그 문으로 이끌리라"
 caption/movie/v3ja2cap.bin|16|0	"잠든 왕이 눈뜰 때"
 caption/movie/v3ja2cap.bin|17|0	"내 육신 또한 되살아나리라"
 caption/movie/v3ka2cap.bin|0|0	조슈아 브리스토.
-caption/movie/v3ka2cap.bin|1|0	전 오시아 국방공군 대위\n제8항공단
-caption/movie/v3ka2cap.bin|2|0	제32전투비행대 소속
-caption/movie/v3ka2cap.bin|3|0	벨카 전쟁 당시의 행적은\n수수께끼에 싸여 있다.
-caption/movie/v3ka2cap.bin|4|0	'국경 없는 세계'의 창설자 중\n한 명이라는 소문이 있다.
-caption/movie/v3ka2cap.bin|5|0	'발트라이히 결전' 이후\n행방이 끊겼으나
-caption/movie/v3ka2cap.bin|6|0	몇 년 뒤 테러 조직의\n지도자로 다시 나타났다.
-caption/movie/v3ka2cap.bin|7|0	현재는 교도소에 수감 중이다.
-caption/movie/v3ka2cap.bin|8|0	지금은 이 어둠과\n저 작은 창이 내 전부야.
+caption/movie/v3ka2cap.bin|1|0	전 오시아 국방공군 대위\n제8항공단 제32전투비행대
+caption/movie/v3ka2cap.bin|2|0	벨카 전쟁 당시의 행적에는\n수수께끼가 많으며
+caption/movie/v3ka2cap.bin|3|0	'국경 없는 세계'의 창설자 중\n한 명이라는 소문이 있다.
+caption/movie/v3ka2cap.bin|4|0	그의 소식은 '발트라이히 결전'에서\n한 번 끊긴다.
+caption/movie/v3ka2cap.bin|5|0	몇 년 뒤 다시 나타난 그는
+caption/movie/v3ka2cap.bin|6|0	테러 조직의\n지도자가 되어 있었다.
+caption/movie/v3ka2cap.bin|7|0	현재는 복역 중이다.
+caption/movie/v3ka2cap.bin|8|0	지금은 이 어둠과\n저 작은 하늘이 내 전부야.
 caption/movie/v3ka2cap.bin|9|0	꽤 마음에 들어.
-caption/movie/v3ka2cap.bin|10|0	어둠은 끝없는 세계를\n느끼게 해 주지.
+caption/movie/v3ka2cap.bin|10|0	어둠은 무한한 세계를\n느끼게 해 주지.
 caption/movie/v3ka2cap.bin|11|0	경계가 없는 세계를.
-caption/movie/v3ka2cap.bin|12|0	그가 있었기 때문에\n세계를 바꾸지 못한 게 아니야.
-caption/movie/v3ka2cap.bin|13|0	바라는 세계가 어떤 모습이든
-caption/movie/v3ka2cap.bin|14|0	사람이 지식을 얻고 변화를 원하면\n세계는 아직 바뀔 수 있어.
-caption/movie/v3ka2cap.bin|15|0	오늘의 세계도 이미\n그때와는 달라졌지 않나.
+caption/movie/v3ka2cap.bin|12|0	그가 있었기 때문에 세계를\n바꾸지 못한 게 아니야.
+caption/movie/v3ka2cap.bin|13|0	아직 바뀔 수 있어.
+caption/movie/v3ka2cap.bin|14|0	바라는 세계가 어떤 모습이든
+caption/movie/v3ka2cap.bin|15|0	사람이 지식을 얻고 변화를 원하면\n그걸로 충분하지.
+caption/movie/v3ka2cap.bin|16|0	지금의 세계도 이미\n그때부터 바뀌고 있어.
 caption/movie/v3la3cap.bin|0|0	'외날개 요정'\n본명 래리 폴크.
-caption/movie/v3la3cap.bin|1|0	'가름 대' 2번기
-caption/movie/v3la3cap.bin|2|0	우스티오 공군 제6항공사단
-caption/movie/v3la3cap.bin|3|0	제66비행대 소속
-caption/movie/v3la3cap.bin|4|0	그렇다. '그'의 파트너이자\n적이었던 남자.
-caption/movie/v3la3cap.bin|5|0	난 그날 죽었어야 했어.
-caption/movie/v3la3cap.bin|6|0	하지만 죽지 않았지.
-caption/movie/v3la3cap.bin|7|0	아픈 몸을 이끌고 도착한 곳은
-caption/movie/v3la3cap.bin|8|0	그 핵의 폭심지였어.
-caption/movie/v3la3cap.bin|9|0	아무것도 없는 풍경이었지.
-caption/movie/v3la3cap.bin|10|0	그걸 보고 있자니\n견딜 수 없이 슬펐어.
-caption/movie/v3la3cap.bin|11|0	그런데 그곳에도\n꿋꿋이 살아가는 사람들이 있었어.
-caption/movie/v3la3cap.bin|12|0	난 그 사람들 덕분에 살았지.
-caption/movie/v3la3cap.bin|13|0	세계에 경계선 따위는\n필요 없을지도 몰라.
-caption/movie/v3la3cap.bin|14|0	하지만 없애기만 하면\n정말 뭔가 달라질까?
-caption/movie/v3la3cap.bin|15|0	세계를 바꾸는 건\n사람을 믿는 힘이겠지.
-caption/movie/v3la3cap.bin|16|0	서로 믿으면 증오는 생기지 않아.
-caption/movie/v3la3cap.bin|17|0	하지만 그러지 못하는 것도\n사람이지.
-caption/movie/v3la3cap.bin|18|0	난 아직 전장에 있어.
-caption/movie/v3la3cap.bin|19|0	국경 근처야.
-caption/movie/v3la3cap.bin|20|0	확인하고 싶거든.\n국경의 의미를
-caption/movie/v3la3cap.bin|21|0	그리고 그곳에 사는\n사람들의 의지를.
-caption/movie/v3la3cap.bin|22|0	여기에 답이 없을지도 모르지만\n그래도 찾고 싶어.
-caption/movie/v3la3cap.bin|23|0	지금은 그렇게 생각해.\n그걸로 됐다고 봐.
-caption/movie/v3la3cap.bin|24|0	이 영상, 그 녀석도 보게 되나?
-caption/movie/v3la3cap.bin|25|0	만나면 전해 줘.
-caption/movie/v3la3cap.bin|26|0	여어, 파트너. 아직 살아 있나?
-caption/movie/v3la3cap.bin|27|0	고맙다, 전우여.
-caption/movie/v3la3cap.bin|28|0	또 보자.
+caption/movie/v3la3cap.bin|1|0	우스티오 공군 제6항공사단\n제66비행대 '가름 대' 2번기
+caption/movie/v3la3cap.bin|2|0	그렇다. '그'의 파트너이자\n적이었던 남자.
+caption/movie/v3la3cap.bin|3|0	난 죽었어야 했어.
+caption/movie/v3la3cap.bin|4|0	하지만 죽지 못했지.
+caption/movie/v3la3cap.bin|5|0	아픈 몸을 이끌고\n도착한 곳은
+caption/movie/v3la3cap.bin|6|0	그 핵의 폭심지였어.
+caption/movie/v3la3cap.bin|7|0	아무것도 없는 풍경.
+caption/movie/v3la3cap.bin|8|0	그게 왠지\n견딜 수 없이 슬펐어.
+caption/movie/v3la3cap.bin|9|0	하지만 그곳에\n꿋꿋이 살아가는 사람들이 있었지.
+caption/movie/v3la3cap.bin|10|0	난 그 사람들 덕분에 살았어.
+caption/movie/v3la3cap.bin|11|0	세계에 경계선 따위는\n필요 없을지도 몰라.
+caption/movie/v3la3cap.bin|12|0	하지만 없애기만 하면\n달라지는 걸까?
+caption/movie/v3la3cap.bin|13|0	세계를 바꾸는 건\n사람을 믿는 힘이겠지.
+caption/movie/v3la3cap.bin|14|0	서로 믿으면\n증오는 생기지 않아.
+caption/movie/v3la3cap.bin|15|0	하지만 그러지 못하는 것도\n사람이지.
+caption/movie/v3la3cap.bin|16|0	난 아직 전장에 있어.
+caption/movie/v3la3cap.bin|17|0	국경 근처야.
+caption/movie/v3la3cap.bin|18|0	확인하고 싶거든.\n국경의 의미를.
+caption/movie/v3la3cap.bin|19|0	그리고 그곳에 사는\n사람들의 의지를.
+caption/movie/v3la3cap.bin|20|0	여기에 답 같은 건\n없을지도 모르지.
+caption/movie/v3la3cap.bin|21|0	그래도 찾고 싶어.
+caption/movie/v3la3cap.bin|22|0	그래, 지금은 그렇게 생각해.\n그걸로 됐다고 봐.
+caption/movie/v3la3cap.bin|23|0	이 영상, 그 녀석도 보게 되나?
+caption/movie/v3la3cap.bin|24|0	만나면 전해 줘.
+caption/movie/v3la3cap.bin|25|0	여어, 파트너. 아직 살아 있나?
+caption/movie/v3la3cap.bin|26|0	고맙다, 전우여.
+caption/movie/v3la3cap.bin|27|0	또 보자.
 caption/movie/v4la3cap.bin|0|0	'외날개 요정'\n본명 래리 폴크.
-caption/movie/v4la3cap.bin|1|0	'가름 대' 2번기
-caption/movie/v4la3cap.bin|2|0	우스티오 공군 제6항공사단
-caption/movie/v4la3cap.bin|3|0	제66비행대 소속
-caption/movie/v4la3cap.bin|4|0	그렇다. '그'의 파트너이자\n적이었던 남자.
-caption/movie/v4la3cap.bin|5|0	난 그날 죽었어야 했어.
-caption/movie/v4la3cap.bin|6|0	하지만 죽지 않았지.
-caption/movie/v4la3cap.bin|7|0	아픈 몸을 이끌고 도착한 곳은
-caption/movie/v4la3cap.bin|8|0	그 핵의 폭심지였어.
-caption/movie/v4la3cap.bin|9|0	아무것도 없는 풍경이었지.
-caption/movie/v4la3cap.bin|10|0	그걸 보고 있자니\n견딜 수 없이 슬펐어.
-caption/movie/v4la3cap.bin|11|0	그런데 그곳에도\n꿋꿋이 살아가는 사람들이 있었어.
-caption/movie/v4la3cap.bin|12|0	난 그 사람들 덕분에 살았지.
-caption/movie/v4la3cap.bin|13|0	세계에 경계선 따위는\n필요 없을지도 몰라.
-caption/movie/v4la3cap.bin|14|0	하지만 없애기만 하면\n정말 뭔가 달라질까?
-caption/movie/v4la3cap.bin|15|0	세계를 바꾸는 건\n사람을 믿는 힘이겠지.
-caption/movie/v4la3cap.bin|16|0	서로 믿으면 증오는 생기지 않아.
-caption/movie/v4la3cap.bin|17|0	하지만 그러지 못하는 것도\n사람이지.
-caption/movie/v4la3cap.bin|18|0	난 아직 전장에 있어.
-caption/movie/v4la3cap.bin|19|0	국경 근처야.
-caption/movie/v4la3cap.bin|20|0	확인하고 싶거든.\n국경의 의미를
-caption/movie/v4la3cap.bin|21|0	그리고 그곳에 사는\n사람들의 의지를.
-caption/movie/v4la3cap.bin|22|0	여기에 답이 없을지도 모르지만\n그래도 찾고 싶어.
-caption/movie/v4la3cap.bin|23|0	지금은 그렇게 생각해.\n그걸로 됐다고 봐.
-caption/movie/v4la3cap.bin|24|0	이 영상, 그 녀석도 보게 되나?
-caption/movie/v4la3cap.bin|25|0	만나면 전해 줘.
-caption/movie/v4la3cap.bin|26|0	여어, 파트너. 아직 살아 있나?
-caption/movie/v4la3cap.bin|27|0	고맙다, 전우여.
-caption/movie/v4la3cap.bin|28|0	또 보자.
-caption/movie/v4la3cap.bin|29|0	'원탁의 귀신'
-caption/movie/v4la3cap.bin|30|0	벨카 전쟁을 누비며
-caption/movie/v4la3cap.bin|31|0	두려움과 경의 사이에서\n살았던 전사.
-caption/movie/v4la3cap.bin|32|0	'그'는 단 몇 달 동안만\n하늘에 존재했다.
-caption/movie/v4la3cap.bin|33|0	그 뒤의 소식은\n알려져 있지 않다.
-caption/movie/v4la3cap.bin|34|0	끝내 그가 어떤 사람이었는지는\n알아낼 수 없었다.
-caption/movie/v4la3cap.bin|35|0	다만 '그'의 이야기를 할 때면
-caption/movie/v4la3cap.bin|36|0	모두 조금 기쁜 듯한\n얼굴을 하고 있었다.
-caption/movie/v4la3cap.bin|37|0	어쩌면 그것이 답일지도 모른다.
+caption/movie/v4la3cap.bin|1|0	우스티오 공군 제6항공사단\n제66비행대 '가름 대' 2번기
+caption/movie/v4la3cap.bin|2|0	그렇다. '그'의 파트너이자\n적이었던 남자.
+caption/movie/v4la3cap.bin|3|0	난 죽었어야 했어.
+caption/movie/v4la3cap.bin|4|0	하지만 죽지 못했지.
+caption/movie/v4la3cap.bin|5|0	아픈 몸을 이끌고\n도착한 곳은
+caption/movie/v4la3cap.bin|6|0	그 핵의 폭심지였어.
+caption/movie/v4la3cap.bin|7|0	아무것도 없는 풍경.
+caption/movie/v4la3cap.bin|8|0	그게 왠지\n견딜 수 없이 슬펐어.
+caption/movie/v4la3cap.bin|9|0	하지만 그곳에\n꿋꿋이 살아가는 사람들이 있었지.
+caption/movie/v4la3cap.bin|10|0	난 그 사람들 덕분에 살았어.
+caption/movie/v4la3cap.bin|11|0	세계에 경계선 따위는\n필요 없을지도 몰라.
+caption/movie/v4la3cap.bin|12|0	하지만 없애기만 하면\n달라지는 걸까?
+caption/movie/v4la3cap.bin|13|0	세계를 바꾸는 건\n사람을 믿는 힘이겠지.
+caption/movie/v4la3cap.bin|14|0	서로 믿으면\n증오는 생기지 않아.
+caption/movie/v4la3cap.bin|15|0	하지만 그러지 못하는 것도\n사람이지.
+caption/movie/v4la3cap.bin|16|0	난 아직 전장에 있어.
+caption/movie/v4la3cap.bin|17|0	국경 근처야.
+caption/movie/v4la3cap.bin|18|0	확인하고 싶거든.\n국경의 의미를.
+caption/movie/v4la3cap.bin|19|0	그리고 그곳에 사는\n사람들의 의지를.
+caption/movie/v4la3cap.bin|20|0	여기에 답 같은 건\n없을지도 모르지.
+caption/movie/v4la3cap.bin|21|0	그래도 찾고 싶어.
+caption/movie/v4la3cap.bin|22|0	그래, 지금은 그렇게 생각해.\n그걸로 됐다고 봐.
+caption/movie/v4la3cap.bin|23|0	이 영상, 그 녀석도 보게 되나?
+caption/movie/v4la3cap.bin|24|0	만나면 전해 줘.
+caption/movie/v4la3cap.bin|25|0	여어, 파트너. 아직 살아 있나?
+caption/movie/v4la3cap.bin|26|0	고맙다, 전우여.
+caption/movie/v4la3cap.bin|27|0	또 보자.
+caption/movie/v4la3cap.bin|28|0	'원탁의 귀신'
+caption/movie/v4la3cap.bin|29|0	벨카 전쟁을 누비며
+caption/movie/v4la3cap.bin|30|0	두려움과 경의 사이에서\n살았던 전사.
+caption/movie/v4la3cap.bin|31|0	'그'는 단 몇 달 동안만\n하늘에 존재했다.
+caption/movie/v4la3cap.bin|32|0	이후 행방은 불명.
+caption/movie/v4la3cap.bin|33|0	끝내 그 인간성까지는\n다가갈 수 없었다.
+caption/movie/v4la3cap.bin|34|0	다만 '그'의 이야기를 할 때면
+caption/movie/v4la3cap.bin|35|0	모두 조금 기쁜 듯한\n얼굴을 하고 있었다.
+caption/movie/v4la3cap.bin|36|0	어쩌면 그것이 답일지도 모른다.
+caption/debri/m01acap.bin|0|0	제군의 활약으로 벨카의 발레 공군기지 공격은\n막아 냈다. 보수는 두둑이 챙겨 두겠다.
+caption/debri/m01acap.bin|1|0	제군의 활약이 벨카 전쟁의 승자를 결정할 것이다.\n앞으로의 분투도 기대하고 있겠다.
+caption/debri/m02acap.bin|0|0	작전은 성공했다.\n이로써 육로를 오갈 길이 확보되었다.
+caption/debri/m02acap.bin|1|0	이번 공적은 우스티오 반격의 초석이 될 것이다.
+caption/debri/m03kcap.bin|0|0	B7R의 방비는 예상보다 훨씬 견고한 듯하다.\n제군이 아니었다면 이번 양동 작전도\n성공하지 못했을 것이다.
+caption/debri/m03kcap.bin|1|0	앞으로도 행운을 빈다.
+caption/debri/m03mcap.bin|0|0	잘했다. 타이푼으로 편성된 적 정예부대를\n섬멸한 전과는 작전 사령본부에도 확실히 전해 두겠다.
+caption/debri/m03mcap.bin|1|0	다음 작전까지 푹 쉬도록.
+caption/debri/m03ncap.bin|0|0	작전 성공으로 벨카의 눈을 속일 수 있었다.\n작전 사령본부도 제군의 활약을 주목하고 있다.
+caption/debri/m04kcap.bin|0|0	코스트너 작전은 성공으로 끝나\n4101호 계획 성공의 견인차가 되었다.
+caption/debri/m04kcap.bin|1|0	무사히 운하를 통과한 오시아 함대는\n우리나라 반격의 증표가 되었다.
+caption/debri/m04mcap.bin|0|0	라운드 해머 작전은 성공으로 끝났다.\n이번 성공이 4101호 계획을 성공으로 이끌었음은\n말할 것도 없다.
+caption/debri/m04mcap.bin|1|0	이번 수로 확보는 아군에게 호기가 될 것이다.
+caption/debri/m04ncap.bin|0|0	겔니코스 작전은 훌륭한 성과를 올려\n4101호 계획 성공의 결정타가 되었다.
+caption/debri/m04ncap.bin|1|0	푸투로 운하는 앞으로 연합군의\n중요 거점으로 기능할 것이다.
+caption/debri/m05acap.bin|0|0	바시티 작전은 성공으로 끝났으며\n지상부대도 솔리스 오르투스로 이동을 시작했다.
+caption/debri/m05acap.bin|1|0	우스티오의 해방도 머지않았다.
+caption/debri/m06acap.bin|0|0	벨카의 우스티오 방면군 사령부는 함락되었고\n수도 디렉투스는 해방되었다.
+caption/debri/m06acap.bin|1|0	방금 가름 대 앞으로 샤토 볼루아즈 빈티지를 보냈다.\n구하기 힘든 카베르네다.\n승리를 음미하며 마시도록.
+caption/debri/m07acap.bin|0|0	작전은 성공으로 끝났고 글라티상은 함락되었다.\n연합군은 하드리안 라인을 돌파했다.\n앞으로의 주 전장은 벨카 국내로 옮겨 간다.
+caption/debri/m07acap.bin|1|0	또한 작전과 같은 시각, 우스티오 국경에서 진격한 부대가\n정체불명의 공격으로 괴멸했다는 보고가 있다.\n이 공격에 대해서는 현재 분석 중이다.
+caption/debri/m08kcap.bin|0|0	작전 목표는 달성했지만, 적 레이저 병기의 공격으로\n아군도 큰 타격을 입었다.
+caption/debri/m08kcap.bin|1|0	우리 손으로 전쟁에 종지부를 찍어야 한다.\n그러지 못하면 전쟁이 우리나라에 종지부를 찍을 것이다.
+caption/debri/m08mcap.bin|0|0	작전 목표는 달성했지만, 적 레이저 병기의 공격으로\n아군도 큰 희생을 치르게 되었다.
+caption/debri/m08mcap.bin|1|0	공격은 최대의 방어다. 앞으로의 작전에서도\n제군의 행동이 아군 승리의 열쇠가 될 것이다.
+caption/debri/m08ncap.bin|0|0	작전 목표는 달성했지만, 적 레이저 병기의 공격으로\n아군도 막대한 손실을 입었다.
+caption/debri/m08ncap.bin|1|0	예의를 잊은 전쟁은 살육만을 낳는다.\n제군의 행동은 그런 의미에서도 칭찬받을 만하다.
+caption/debri/m09acap.bin|0|0	핵시설은 발견하지 못했지만\n엑스칼리버의 위협은 사라졌다.\n우리에게는 큰 승리라 해도 과언이 아니다.
+caption/debri/m09acap.bin|1|0	작전 사령부도 제군을\n'이번 전쟁에 없어서는 안 될 존재'라 평하며\n최대의 경의와 감사를 표하고 있다.
+caption/debri/m10kcap.bin|0|0	B7R의 공중전은 우리의 승리로 끝났다.\n마침내 원탁도 함락되었다.
+caption/debri/m10kcap.bin|1|0	정보에 따르면 귀관이 교전한 F-4E의 조종사는\n사관학교 출신으로, 밑바닥부터 올라온\n에이스였다고 한다.
+caption/debri/m10kcap.bin|2|0	우리의 승리가 눈앞에 있다.
+caption/debri/m10mcap.bin|0|0	B7R의 공중전은 우리의 승리로 끝났다.\n마침내 원탁도 함락되었다.
+caption/debri/m10mcap.bin|1|0	조사에 따르면 폭스하운드를 모는 적 에이스 부대는\n탈주기 격추를 전담하는 부대였다고 한다.
+caption/debri/m10mcap.bin|2|0	제군의 활약으로 아군의 사기도 높아지고 있다.
+caption/debri/m10ncap.bin|0|0	B7R의 공중전은 우리의 승리로 끝났다.\n마침내 원탁도 함락되었다.
+caption/debri/m10ncap.bin|1|0	F-14D의 조종사는 적의 에이스였다고 한다.\n그에게 격추된 아군기는 수십 기가 넘는다.
+caption/debri/m10ncap.bin|2|0	벨카는 더 이상 위협이 되지 못한다.
+caption/debri/m11acap.bin|0|0	연합군에 쫓긴 벨카군은 호프눙을 완전히 포기하고\n도시에서 철수했다.
+caption/debri/m11acap.bin|1|0	공업 생산력을 잃은 벨카군은 이제 풍전등화다.
+caption/debri/m11acap.bin|2|0	또한 버려진 공장에서 적의 신병기로 보이는\n샘플을 압수했다. 위협을 미연에 막은 셈이다.
+caption/debri/m12acap.bin|0|0	제군이 교전한 적 항공부대가\n핵무기를 탑재했는지는 확인하지 못했다.
+caption/debri/m12acap.bin|1|0	자세한 내용은 조사 중이지만, 벨카 국내에서\n여러 발의 핵이 폭발한 것은 사실이다.
+caption/debri/m12acap.bin|2|0	작전 중 소식이 끊긴 가름 2의 생사도 아직 알 수 없다.\n수색은 계속하겠지만 생존 가능성은 희박하다.
+caption/debri/m12acap.bin|3|0	핵의 영향으로 통신망은 여전히 끊긴 상태다.\n상황이 회복될 때까지 대기하라.
+caption/debri/m13acap.bin|0|0	벨카 잔존 부대의 소탕 작전은 성공했다.\n보고에 있던 거대 격납고의 용도에 대해서는\n정보부가 계속 조사하고 있다.
+caption/debri/m14kcap.bin|0|0	제군의 활약으로 작전은 성공했으며\n조인식도 무사히 거행되었다.
+caption/debri/m14kcap.bin|1|0	본 작전의 성공으로 벨카 전쟁은 끝났다.\n앞으로 용병부대의 처우에 대해서는\n종전 협정에 따른 정부 간 협의에서 논의하게 된다.
+caption/debri/m14mcap.bin|0|0	제군의 활약으로 작전은 성공했으며\n조인식도 무사히 거행되었다.
+caption/debri/m14mcap.bin|1|0	적 세력이 대규모로 집결한 의도는 계속 조사하겠지만\n잔당군을 벨카군 본대와 떼어 놓는 데는 성공했다.
+caption/debri/m14ncap.bin|0|0	제군의 활약으로 작전은 성공했으며\n조인식도 무사히 거행되었다.
+caption/debri/m14ncap.bin|1|0	본 작전의 성공으로 벨카 전쟁도 끝났다.\n종전 처리에 대해서는 종전 협정에 따른\n앞으로의 정부 간 협의에서 결정된다.
+caption/debri/m15acap.bin|0|0	제군의 활약으로 XB-0를 격추했다.\nXB-0의 기습으로 인한 우리 기지의 피해는 막대하다.
+caption/debri/m15acap.bin|1|0	또한 귀관이 교전한 적 항공부대에는 사핀군기와\n오시아군기도 포함되어 있었다. 현재 상황을 조사 중이다.
+caption/debri/m15acap.bin|2|0	쿠데타 조직의 위치가 밝혀지는 대로\n진압 작전이 실행될 것이다.
+caption/debri/m16kcap.bin|0|0	방어망을 이렇게까지 굳혀 놓았을 줄이야…
+caption/debri/m16kcap.bin|1|0	다른 경로로 아발론을 향하는 연합군 항공부대도\n슬슬 집결 지점에 도착할 무렵이다.
+caption/debri/m16kcap.bin|2|0	쿠데타군도 장난은 아닌 모양이다.\n현재 방위를 유지하고 연합군과의 집결 지점으로 향하라!
+caption/debri/m16mcap.bin|0|0	어떻게든 돌파한 모양이군…
+caption/debri/m16mcap.bin|1|0	다른 경로로 아발론을 향하는 연합군 항공부대도\n슬슬 집결 지점에 도착할 무렵이다.
+caption/debri/m16mcap.bin|2|0	기지로 귀환할 여유는 없다.\n공중급유 후 아발론으로 밀고 들어간다!
+caption/debri/m16ncap.bin|0|0	아무래도 쿠데타군은 진심인 모양이군…
+caption/debri/m16ncap.bin|1|0	다른 경로로 아발론을 향하는 연합군 항공부대도\n슬슬 집결 지점에 도착할 무렵이다.
+caption/debri/m16ncap.bin|2|0	시간이 없다.\n공중급유 후 아발론으로 돌입한다!
+caption/debri/v00pcap.bin|0|0	무승부\n제군의 활약이 벨카 전쟁의 승자를 결정할 것이다.\n앞으로의 분투도 기대하고 있겠다.
+caption/debri/v01pcap.bin|0|0	1P 승리\n제군의 활약이 벨카 전쟁의 승자를 결정할 것이다.\n앞으로의 분투도 기대하고 있겠다.
+caption/debri/v02pcap.bin|0|0	2P 승리\n제군의 활약이 벨카 전쟁의 승자를 결정할 것이다.\n앞으로의 분투도 기대하고 있겠다.
